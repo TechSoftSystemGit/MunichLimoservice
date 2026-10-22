@@ -1,0 +1,1 @@
+export default function PlaybackIcon({paused}:{paused:boolean}){return <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">{paused?<path d="m8 5 11 7-11 7z"/>:<path d="M8 5v14M16 5v14"/>}</svg>}

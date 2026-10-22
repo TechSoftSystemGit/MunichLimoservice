@@ -1,0 +1,80 @@
+[
+  {
+    "width": 1440,
+    "samples": [
+      {
+        "name": "Business Class",
+        "height": 471.078125
+      },
+      {
+        "name": "First Class",
+        "height": 471.078125
+      },
+      {
+        "name": "Electric Premium",
+        "height": 471.078125
+      },
+      {
+        "name": "Business Van",
+        "height": 471.078125
+      },
+      {
+        "name": "Group Van",
+        "height": 471.078125
+      }
+    ],
+    "spread": 0
+  },
+  {
+    "width": 390,
+    "samples": [
+      {
+        "name": "Business Class",
+        "height": 722.171875
+      },
+      {
+        "name": "First Class",
+        "height": 722.171875
+      },
+      {
+        "name": "Electric Premium",
+        "height": 721.78125
+      },
+      {
+        "name": "Business Van",
+        "height": 722.171875
+      },
+      {
+        "name": "Group Van",
+        "height": 722.171875
+      }
+    ],
+    "spread": 0.390625
+  },
+  {
+    "width": 320,
+    "samples": [
+      {
+        "name": "Business Class",
+        "height": 710
+      },
+      {
+        "name": "First Class",
+        "height": 710
+      },
+      {
+        "name": "Electric Premium",
+        "height": 710
+      },
+      {
+        "name": "Business Van",
+        "height": 710
+      },
+      {
+        "name": "Group Van",
+        "height": 710
+      }
+    ],
+    "spread": 0
+  }
+]

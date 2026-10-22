@@ -1,0 +1,171 @@
+{
+  "cutouts": [
+    {
+      "name": "business-class",
+      "width": 1200,
+      "height": 640,
+      "alphaMin": 0,
+      "alphaMax": 255
+    },
+    {
+      "name": "first-class",
+      "width": 1200,
+      "height": 640,
+      "alphaMin": 0,
+      "alphaMax": 255
+    },
+    {
+      "name": "electric-premium",
+      "width": 1200,
+      "height": 640,
+      "alphaMin": 0,
+      "alphaMax": 255
+    },
+    {
+      "name": "business-van",
+      "width": 1200,
+      "height": 640,
+      "alphaMin": 0,
+      "alphaMax": 255
+    },
+    {
+      "name": "group-van",
+      "width": 1200,
+      "height": 640,
+      "alphaMin": 0,
+      "alphaMax": 255
+    }
+  ],
+  "services": [
+    {
+      "name": "airport",
+      "width": 627
+    },
+    {
+      "name": "hourly",
+      "width": 627
+    },
+    {
+      "name": "business",
+      "width": 627
+    },
+    {
+      "name": "city-to-city",
+      "width": 627
+    },
+    {
+      "name": "event",
+      "width": 627
+    },
+    {
+      "name": "roadshow",
+      "width": 627
+    },
+    {
+      "name": "group",
+      "width": 627
+    },
+    {
+      "name": "hotel",
+      "width": 627
+    },
+    {
+      "name": "messe",
+      "width": 627
+    },
+    {
+      "name": "wedding",
+      "width": 627
+    },
+    {
+      "name": "limousine",
+      "width": 627
+    },
+    {
+      "name": "chauffeur",
+      "width": 627
+    }
+  ],
+  "gallery": [
+    {
+      "name": "business-class",
+      "view": "front"
+    },
+    {
+      "name": "business-class",
+      "view": "rear"
+    },
+    {
+      "name": "business-class",
+      "view": "interior"
+    },
+    {
+      "name": "first-class",
+      "view": "front"
+    },
+    {
+      "name": "first-class",
+      "view": "rear"
+    },
+    {
+      "name": "first-class",
+      "view": "interior"
+    },
+    {
+      "name": "electric-premium",
+      "view": "front"
+    },
+    {
+      "name": "electric-premium",
+      "view": "rear"
+    },
+    {
+      "name": "electric-premium",
+      "view": "interior"
+    },
+    {
+      "name": "business-van",
+      "view": "front"
+    },
+    {
+      "name": "business-van",
+      "view": "rear"
+    },
+    {
+      "name": "business-van",
+      "view": "interior"
+    },
+    {
+      "name": "group-van",
+      "view": "front"
+    },
+    {
+      "name": "group-van",
+      "view": "rear"
+    },
+    {
+      "name": "group-van",
+      "view": "interior"
+    },
+    {
+      "name": "business-class",
+      "view": "side"
+    },
+    {
+      "name": "first-class",
+      "view": "side"
+    },
+    {
+      "name": "electric-premium",
+      "view": "side"
+    },
+    {
+      "name": "business-van",
+      "view": "side"
+    },
+    {
+      "name": "group-van",
+      "view": "side"
+    }
+  ]
+}

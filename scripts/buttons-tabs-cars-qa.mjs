@@ -1,0 +1,21 @@
+import {chromium} from '@playwright/test';
+import sharp from 'sharp';
+import fs from 'node:fs/promises';
+const browser=await chromium.launch({channel:'chrome'});const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});const output='docs/qa/buttons-tabs-cars';await fs.mkdir(output,{recursive:true});
+const assert=(value,message)=>{if(!value)throw Error(message)};
+try{
+ await page.goto('http://localhost:3107');
+ const buttons=await page.locator('.text-link').evaluateAll(nodes=>nodes.map(node=>{const css=getComputedStyle(node);return {text:node.textContent,border:css.borderTopWidth,radius:css.borderRadius,height:node.getBoundingClientRect().height}}));assert(buttons.every(button=>button.border==='1px'&&button.radius==='8px'&&button.height>=38),'Sleek CTA borders');
+ const viewportResults=[];
+ for(const width of [1440,768,390,320]){await page.setViewportSize({width,height:1000});await page.goto('http://localhost:3107');await page.locator('.hero-car:not(.car-exit)').evaluate(img=>img.decode());assert(await page.evaluate(()=>document.documentElement.scrollWidth===innerWidth),`Overflow ${width}`);await page.screenshot({path:`${output}/home-${width}.png`});viewportResults.push(width)}
+ await page.setViewportSize({width:390,height:1000});const vehicles=[];
+ for(const name of ['First Class','Business Class','Electric Premium','Business Van','Group Van']){
+  await page.getByRole('button',{name:`${name} anzeigen`,exact:true}).click();await page.locator('.hero-car:not(.car-exit)').evaluate(img=>img.decode());
+  const frame=page.locator('.hero-vehicle-window');const box=await frame.boundingBox();const screenshot=await frame.screenshot();await fs.writeFile(`${output}/car-${name.toLowerCase().replaceAll(' ','-')}.png`,screenshot);
+  const {data,info}=await sharp(screenshot).removeAlpha().raw().toBuffer({resolveWithObject:true});let left=info.width,right=0;for(let y=0;y<info.height;y++)for(let x=0;x<info.width;x++){const i=(y*info.width+x)*info.channels;if((data[i]+data[i+1]+data[i+2])/3<100){left=Math.min(left,x);right=Math.max(right,x)}}vehicles.push({name,frameWidth:box.width,frameHeight:box.height,visibleVehicleWidth:right-left+1});
+ }
+ const widths=vehicles.map(v=>v.visibleVehicleWidth);assert(Math.max(...widths)/Math.min(...widths)<1.04,'Consistent mobile subject widths');assert(vehicles.every(v=>Math.abs(v.frameWidth-vehicles[0].frameWidth)<1&&Math.abs(v.frameHeight-vehicles[0].frameHeight)<1),'Matching image frames');
+ const withMap=await page.locator('.hero-vehicle-window').screenshot();await page.locator('.premium-map').evaluate(map=>map.style.visibility='hidden');const withoutMap=await page.locator('.hero-vehicle-window').screenshot();await fs.writeFile(output+'/map-on.png',withMap);await fs.writeFile(output+'/map-off.png',withoutMap);const {width:w,height:h}=await sharp(withMap).metadata();const interior={left:1,top:1,width:w-2,height:h-2};const pixelsA=await sharp(withMap).extract(interior).raw().toBuffer(),pixelsB=await sharp(withoutMap).extract(interior).raw().toBuffer();assert(pixelsA.equals(pixelsB),'Map does not bleed through cars');
+ await page.emulateMedia({reducedMotion:'no-preference'});await page.setViewportSize({width:1440,height:1000});await page.goto('http://localhost:3107/fuhrpark/');const indicator=page.locator('.fleet-tab-indicator');await indicator.waitFor();await page.getByRole('tab',{name:'Business Class',exact:true}).focus();const before=await indicator.evaluate(e=>getComputedStyle(e).transform);await page.getByRole('tab',{name:'First Class',exact:true}).click();await page.waitForTimeout(100);const during=await indicator.evaluate(e=>getComputedStyle(e).transform);await page.waitForTimeout(650);const after=await indicator.evaluate(e=>getComputedStyle(e).transform);assert(before!==during&&during!==after,'Indicator slides through intermediate frames');await page.locator('.fleet-tabs').screenshot({path:output+'/tabs.png'});
+ await fs.writeFile(output+'/results.json',JSON.stringify({buttons,viewports:viewportResults,vehicles,mapBleed:'none',indicator:{before,during,after}},null,2));console.log('PASS: bordered CTAs, smooth moving tab indicator, opaque cars, consistent mobile widths and responsive layouts.');
+}finally{await browser.close()}

@@ -1,0 +1,3 @@
+import {chromium} from '@playwright/test';
+const b=await chromium.launch({channel:'chrome',headless:true});
+try{const p=await b.newPage({viewport:{width:1440,height:900}});await p.goto('https://darkseagreen-camel-277855.hostingersite.com/',{waitUntil:'domcontentloaded'});await p.screenshot({path:'.tools/reference-header-top.png'});await p.evaluate(()=>scrollTo(0,650));await p.waitForTimeout(800);await p.screenshot({path:'.tools/reference-header-scroll.png'});await p.getByRole('button',{name:/Choose language/}).click();await p.screenshot({path:'.tools/reference-header-language.png'});console.log(await p.locator('.language-selector').innerText());}finally{await b.close()}

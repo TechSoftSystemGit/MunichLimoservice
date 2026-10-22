@@ -1,0 +1,47 @@
+{
+  "hero": [
+    {
+      "opacity": 0.911121,
+      "transform": "none",
+      "animation": "car-fade-out"
+    },
+    {
+      "opacity": 0.0888793,
+      "transform": "none",
+      "animation": "car-fade-in"
+    }
+  ],
+  "glass": {
+    "background": "rgba(10, 12, 12, 0.84)",
+    "blur": "blur(22px) saturate(1.15)",
+    "shadow": "rgba(0, 0, 0, 0.14) 0px 10px 30px 0px",
+    "radius": "999px"
+  },
+  "top": {
+    "shadow": "none",
+    "background": "rgb(255, 255, 255)",
+    "blur": "none"
+  },
+  "fleet": [
+    {
+      "opacity": 0.339884,
+      "transform": "none",
+      "hidden": "true",
+      "inert": true
+    },
+    {
+      "opacity": 0.660116,
+      "transform": "none",
+      "hidden": "false",
+      "inert": false
+    }
+  ],
+  "viewports": [
+    1440,
+    768,
+    390,
+    320
+  ],
+  "reducedMotion": "passed",
+  "errors": []
+}

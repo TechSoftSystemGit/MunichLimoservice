@@ -1,0 +1,37 @@
+[
+  {
+    "name": "business-class",
+    "width": 1200,
+    "height": 640,
+    "vehicleFrameWidth": 1080,
+    "baseline": 580
+  },
+  {
+    "name": "first-class",
+    "width": 1200,
+    "height": 640,
+    "vehicleFrameWidth": 1080,
+    "baseline": 580
+  },
+  {
+    "name": "electric-premium",
+    "width": 1200,
+    "height": 640,
+    "vehicleFrameWidth": 1080,
+    "baseline": 580
+  },
+  {
+    "name": "business-van",
+    "width": 1200,
+    "height": 640,
+    "vehicleFrameWidth": 1080,
+    "baseline": 580
+  },
+  {
+    "name": "group-van",
+    "width": 1200,
+    "height": 640,
+    "vehicleFrameWidth": 1080,
+    "baseline": 580
+  }
+]

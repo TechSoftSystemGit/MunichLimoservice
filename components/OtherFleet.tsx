@@ -1,0 +1,3 @@
+import {fleet} from '@/lib/fleet';
+import CardCarousel from './CardCarousel';
+export default function OtherFleet({exclude}:{exclude:string}){return <section className="section other-fleet"><div className="section-heading"><div><p className="eyebrow">ENTDECKEN SIE DIE WEITEREN KLASSEN</p><h2>Other Fleet</h2></div><p>Die passende Fleet für Ihren nächsten Anlass.</p></div><CardCarousel label="Other Fleet" items={fleet.filter(f=>f.image!==exclude).map(f=>({name:f.name,href:`/fuhrpark/${f.image}/`,image:`/images/fleet-${f.image}-cutout.webp`,alt:`Illustrative ${f.name} Fleet`,description:f.model}))}/></section>}

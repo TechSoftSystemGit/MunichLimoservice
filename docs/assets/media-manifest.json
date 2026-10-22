@@ -1,0 +1,12 @@
+{
+  "cutouts": "docs/assets/cutouts-source.png",
+  "gallery-business-class": "docs/assets/gallery-business-class-source.png",
+  "gallery-first-class": "docs/assets/gallery-first-class-source.png",
+  "gallery-electric-premium": "docs/assets/gallery-electric-premium-source.png",
+  "gallery-business-van": "docs/assets/gallery-business-van-source.png",
+  "gallery-group-van": "docs/assets/gallery-group-van-source.png",
+  "gallery-sides": "docs/assets/gallery-sides-source.png",
+  "services-1": "docs/assets/services-1-source.png",
+  "services-2": "docs/assets/services-2-source.png",
+  "services-3": "docs/assets/services-3-source.png"
+}

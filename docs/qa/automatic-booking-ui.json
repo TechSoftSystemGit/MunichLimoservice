@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Pending submission disabled",
+    "Server payload Abholort",
+    "Server payload Ziel",
+    "Server payload Datum",
+    "Server payload Uhrzeit",
+    "Server payload Personen",
+    "Server payload Gepäckstücke",
+    "Server payload Flugnummer",
+    "Server payload Name",
+    "Server payload Telefon",
+    "Server payload E-Mail",
+    "Server payload Nachricht",
+    "Fleet and consent sent",
+    "No duplicate manual send after acceptance",
+    "Both channel states visible",
+    "Editing clears prior success",
+    "Changed payload receives new reference",
+    "Partial failure shown",
+    "Automatic form accessibility",
+    "Mobile form fits"
+  ]
+}

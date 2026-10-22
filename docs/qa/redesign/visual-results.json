@@ -1,0 +1,52 @@
+{
+  "viewports": [
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "offscreen": []
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "offscreen": []
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "offscreen": []
+    },
+    {
+      "width": 820,
+      "scrollWidth": 820,
+      "offscreen": []
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "offscreen": []
+    },
+    {
+      "width": 600,
+      "scrollWidth": 600,
+      "offscreen": []
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "offscreen": []
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "offscreen": []
+    }
+  ],
+  "fleetImages": 5,
+  "fleetChoiceHandoff": "passed",
+  "hover": {
+    "content": "\"\"",
+    "transition": "0.75s",
+    "transform": "matrix(1, 0, -0.36397, 1, 306.805, 0)"
+  },
+  "reducedMotion": "passed"
+}

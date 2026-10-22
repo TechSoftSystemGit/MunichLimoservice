@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "2s hero loop",
+    "fixed hero text and map",
+    "left-swipe CSS",
+    "hero pause",
+    "sticky pill geometry",
+    "language dropdown and Escape",
+    "2s fleet loop with matching image and details",
+    "fleet pause",
+    "8 responsive widths",
+    "mobile navigation",
+    "reduced motion"
+  ],
+  "errors": []
+}

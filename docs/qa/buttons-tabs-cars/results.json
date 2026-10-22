@@ -1,0 +1,84 @@
+{
+  "buttons": [
+    {
+      "text": "FAHRZEUGKLASSEN ENTDECKEN ",
+      "border": "1px",
+      "radius": "8px",
+      "height": 38
+    },
+    {
+      "text": "Lernen Sie MRD Drive kennen ",
+      "border": "1px",
+      "radius": "8px",
+      "height": 46
+    },
+    {
+      "text": "Mehr erfahren ",
+      "border": "1px",
+      "radius": "8px",
+      "height": 46
+    },
+    {
+      "text": "Mehr erfahren ",
+      "border": "1px",
+      "radius": "8px",
+      "height": 46
+    },
+    {
+      "text": "Mehr erfahren ",
+      "border": "1px",
+      "radius": "8px",
+      "height": 46
+    },
+    {
+      "text": "Fahrzeugklassen entdecken ",
+      "border": "1px",
+      "radius": "8px",
+      "height": 46
+    }
+  ],
+  "viewports": [
+    1440,
+    768,
+    390,
+    320
+  ],
+  "vehicles": [
+    {
+      "name": "First Class",
+      "frameWidth": 354.890625,
+      "frameHeight": 189.265625,
+      "visibleVehicleWidth": 311
+    },
+    {
+      "name": "Business Class",
+      "frameWidth": 354.890625,
+      "frameHeight": 189.265625,
+      "visibleVehicleWidth": 311
+    },
+    {
+      "name": "Electric Premium",
+      "frameWidth": 354.890625,
+      "frameHeight": 189.265625,
+      "visibleVehicleWidth": 311
+    },
+    {
+      "name": "Business Van",
+      "frameWidth": 354.890625,
+      "frameHeight": 189.265625,
+      "visibleVehicleWidth": 311
+    },
+    {
+      "name": "Group Van",
+      "frameWidth": 354.890625,
+      "frameHeight": 189.265625,
+      "visibleVehicleWidth": 310
+    }
+  ],
+  "mapBleed": "none",
+  "indicator": {
+    "before": "matrix(1, 0, 0, 1, 0, 0)",
+    "during": "matrix(1, 0, 0, 1, 59.8571, 0)",
+    "after": "matrix(1, 0, 0, 1, 127, 0)"
+  }
+}

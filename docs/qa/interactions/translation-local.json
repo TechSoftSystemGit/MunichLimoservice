@@ -1,0 +1,13 @@
+{
+  "type": "Mocked SDK contract; no live translation or text transmission",
+  "lazyLoading": true,
+  "arguments": {
+    "source": "de",
+    "target": "en"
+  },
+  "originalLanguageReset": true,
+  "externalRequestsIntercepted": [
+    "https://cdn.gtranslate.net/widgets/latest/dropdown.js",
+    "https://cdn.gtranslate.net/widgets/latest/lib.min.js"
+  ]
+}

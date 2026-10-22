@@ -1,0 +1,2 @@
+import {chromium} from '@playwright/test';
+const b=await chromium.launch({channel:'chrome'});try{const p=await b.newPage();for(const [name,url]of [['swiss','https://swiss-transfers.com/fleet/1'],['pinterest','https://www.pinterest.com/pin/709105903877076122/']]){try{await p.goto(url,{timeout:25000});console.log(name,(await p.locator('body').innerText()).slice(0,7000));await p.screenshot({path:`docs/qa/${name}-reference.png`,fullPage:true})}catch(e){console.log(name,e.message)}}}finally{await b.close()}

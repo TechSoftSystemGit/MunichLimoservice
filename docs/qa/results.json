@@ -1,0 +1,164 @@
+{
+  "pages": [
+    {
+      "route": "/fuhrpark/business-class/",
+      "title": "Business Class Berlin | Fleet | MRD Drive",
+      "description": "Business Class für Ihre Chauffeurfahrt in Berlin: Mercedes-Benz E-Klasse oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "accessibility": []
+    },
+    {
+      "route": "/fuhrpark/first-class/",
+      "title": "First Class Berlin | Fleet | MRD Drive",
+      "description": "First Class für Ihre Chauffeurfahrt in Berlin: Mercedes-Benz S-Klasse oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "accessibility": []
+    },
+    {
+      "route": "/fuhrpark/electric-premium/",
+      "title": "Electric Premium Berlin | Fleet | MRD Drive",
+      "description": "Electric Premium für Ihre Chauffeurfahrt in Berlin: Mercedes-Benz EQS oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "accessibility": []
+    },
+    {
+      "route": "/fuhrpark/business-van/",
+      "title": "Business Van Berlin | Fleet | MRD Drive",
+      "description": "Business Van für Ihre Chauffeurfahrt in Berlin: Mercedes-Benz V-Klasse oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "accessibility": []
+    },
+    {
+      "route": "/fuhrpark/group-van/",
+      "title": "Group Van Berlin | Fleet | MRD Drive",
+      "description": "Group Van für Ihre Chauffeurfahrt in Berlin: Mercedes-Benz Sprinter oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "accessibility": []
+    },
+    {
+      "route": "/",
+      "title": "Limousinenservice Berlin | MRD Drive",
+      "description": "Limousinenservice und Chauffeurservice in Berlin: Flughafentransfers am BER, Businessfahrten und individuelle Routen. Fragen Sie Ihre Fahrt persönlich bei MRD Drive an.",
+      "accessibility": []
+    },
+    {
+      "route": "/limousinenservice-berlin/",
+      "title": "Limousine mit Fahrer Berlin | MRD Drive",
+      "description": "Limousinenservice in Berlin für private Anlässe, repräsentative Fahrten und besondere Termine. Fragen Sie Ihre Fahrt und die passende Fleet bei MRD Drive an.",
+      "accessibility": []
+    },
+    {
+      "route": "/chauffeurservice-berlin/",
+      "title": "Chauffeurservice Berlin | MRD Drive",
+      "description": "Chauffeurservice in Berlin für private und geschäftliche Termine. Stimmen Sie Route, Zeitplan und Fahrzeugwunsch persönlich mit MRD Drive ab und fragen Sie Ihre Fahrt an.",
+      "accessibility": []
+    },
+    {
+      "route": "/flughafentransfer-berlin/",
+      "title": "Flughafentransfer Berlin BER | MRD Drive",
+      "description": "Flughafentransfer Berlin BER für Geschäftsreisen, Familien und Gruppen. Fragen Sie Ihre Abholung am Flughafen oder die Fahrt zum Abflug bei MRD Drive individuell an.",
+      "accessibility": []
+    },
+    {
+      "route": "/chauffeur-stundenweise-berlin/",
+      "title": "Chauffeur stundenweise Berlin | MRD Drive",
+      "description": "Chauffeur stundenweise in Berlin anfragen: für mehrere Meetings, Shopping, Events oder private Termine. Stimmen Sie Dauer und Route individuell mit MRD Drive ab.",
+      "accessibility": []
+    },
+    {
+      "route": "/business-chauffeur-berlin/",
+      "title": "Business Chauffeur Berlin | MRD Drive",
+      "description": "Business Chauffeur Berlin für Meetings, Geschäftsreisen und Kundentransporte. Planen Sie Hotel-, Büro- und Flughafentransfers individuell mit MRD Drive.",
+      "accessibility": []
+    },
+    {
+      "route": "/city-to-city-transfer-berlin/",
+      "title": "City to City Transfer Berlin | MRD Drive",
+      "description": "City-to-City Transfer ab Berlin für private Reisen und Geschäftstermine. Fragen Sie Fernfahrten etwa nach Hamburg, Leipzig oder Dresden bei MRD Drive an.",
+      "accessibility": []
+    },
+    {
+      "route": "/vip-event-transfer-berlin/",
+      "title": "VIP Transfer Berlin | MRD Drive",
+      "description": "VIP- und Event-Transfer in Berlin für Empfänge, Kulturveranstaltungen und private Anlässe. Fragen Sie Gästefahrten und die passende Fleet bei MRD Drive an.",
+      "accessibility": []
+    },
+    {
+      "route": "/roadshow-chauffeur-berlin/",
+      "title": "Roadshow Chauffeur Berlin | MRD Drive",
+      "description": "Roadshow Chauffeur Berlin für Investorentermine, Unternehmensbesuche und Fahrten mit mehreren Stopps. Stimmen Sie Ihren Zeitplan individuell mit MRD Drive ab.",
+      "accessibility": []
+    },
+    {
+      "route": "/gruppentransfer-berlin/",
+      "title": "Gruppentransfer Berlin | MRD Drive",
+      "description": "Gruppentransfer Berlin für Teams, Familien und Veranstaltungsgäste. Fragen Sie Van-Klassen mit Platz für Ihre Gruppe und Ihr Gepäck individuell bei MRD Drive an.",
+      "accessibility": []
+    },
+    {
+      "route": "/hotel-transfer-berlin/",
+      "title": "Hotel Transfer Berlin | MRD Drive",
+      "description": "Hoteltransfer Berlin zum BER, zum Geschäftstermin oder zur Veranstaltung. Fragen Sie Ihre Fahrt ab oder zu Ihrem Hotel persönlich bei MRD Drive an.",
+      "accessibility": []
+    },
+    {
+      "route": "/messe-chauffeur-berlin/",
+      "title": "Messe Chauffeur Berlin | MRD Drive",
+      "description": "Messe Chauffeur Berlin für Besucher, Aussteller und Geschäftspartner. Planen Sie Fahrten zwischen BER, Hotel und Messe Berlin individuell mit MRD Drive.",
+      "accessibility": []
+    },
+    {
+      "route": "/hochzeitschauffeur-berlin/",
+      "title": "Hochzeitschauffeur Berlin | MRD Drive",
+      "description": "Hochzeitschauffeur Berlin für Fahrten zum Standesamt, zur Trauung und zur Feier. Fragen Sie Ihr Wunschfahrzeug und den Tagesablauf individuell bei MRD Drive an.",
+      "accessibility": []
+    },
+    {
+      "route": "/fuhrpark/",
+      "title": "Fleet Berlin | MRD Drive",
+      "description": "Entdecken Sie die Fleet für Chauffeurfahrten in Berlin. Vergleichen Sie illustrative Modellbeispiele und informieren Sie sich über Ihre Wunschklasse.",
+      "accessibility": []
+    },
+    {
+      "route": "/ueber-uns/",
+      "title": "Über uns Berlin | MRD Drive",
+      "description": "Lernen Sie MRD Drive kennen: Chauffeur- und Transferanfragen in Berlin mit persönlicher Abstimmung. Für Geschäftsreisen, private Wege und besondere Anlässe.",
+      "accessibility": []
+    },
+    {
+      "route": "/kontakt/",
+      "title": "Kontakt Berlin | MRD Drive",
+      "description": "Kontaktieren Sie MRD Drive in Berlin. Fragen Sie Ihren Chauffeurservice, Flughafentransfer oder eine individuelle Fahrt mit Ihren Reisedaten per WhatsApp an.",
+      "accessibility": []
+    },
+    {
+      "route": "/impressum/",
+      "title": "Impressum Berlin | MRD Drive",
+      "description": "Anbieterinformationen und ausstehende Unternehmensangaben für MRD Drive in Berlin.",
+      "accessibility": []
+    },
+    {
+      "route": "/datenschutz/",
+      "title": "Datenschutz Berlin | MRD Drive",
+      "description": "Informationen zur lokalen Anfragevorbereitung und zur externen Weiterleitung über WhatsApp auf der Website von MRD Drive.",
+      "accessibility": []
+    }
+  ],
+  "linksChecked": 28,
+  "viewports": [
+    1440,
+    1024,
+    820,
+    768,
+    390,
+    320
+  ],
+  "errors": [],
+  "checks": [
+    "form conditional fields",
+    "form validation and WhatsApp handoff",
+    "keyboard fleet tabs",
+    "single H1",
+    "unique metadata",
+    "JSON-LD parses",
+    "internal links",
+    "responsive overflow",
+    "404",
+    "robots and sitemap"
+  ]
+}

@@ -1,0 +1,28 @@
+import { chromium } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import fs from 'node:fs/promises';
+const base = process.env.QA_URL || 'http://localhost:3000';
+const browser = await chromium.launch({channel:'chrome',headless:true});
+const context = await browser.newContext();
+let page = await context.newPage();
+const errors=[];
+page.on('pageerror',e=>errors.push(e.message));
+const routes=['/fuhrpark/business-class/','/fuhrpark/first-class/','/fuhrpark/electric-premium/','/fuhrpark/business-van/','/fuhrpark/group-van/','/','/limousinenservice-berlin/','/chauffeurservice-berlin/','/flughafentransfer-berlin/','/chauffeur-stundenweise-berlin/','/business-chauffeur-berlin/','/city-to-city-transfer-berlin/','/vip-event-transfer-berlin/','/roadshow-chauffeur-berlin/','/gruppentransfer-berlin/','/hotel-transfer-berlin/','/messe-chauffeur-berlin/','/hochzeitschauffeur-berlin/','/fuhrpark/','/ueber-uns/','/kontakt/','/impressum/','/datenschutz/'];
+await fs.mkdir('docs/qa',{recursive:true});
+const titles=new Set(),descriptions=new Set(),results=[];
+const assert=(condition,message)=>{if(!condition)throw Error(message)};
+for(const route of routes){const response=await page.goto(base+route);assert(response.status()===200,`${route}: HTTP ${response.status()}`);assert(await page.locator('h1').count()===1,`${route}: H1`);const title=await page.title(),description=await page.locator('meta[name="description"]').getAttribute('content');assert(!titles.has(title),'Duplicate title');assert(!descriptions.has(description),'Duplicate description');titles.add(title);descriptions.add(description);for(const text of await page.locator('script[type="application/ld+json"]').allTextContents())JSON.parse(text);const findings=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();results.push({route,title,description,accessibility:findings.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))});console.log(`Checked ${route}`);await page.close();page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));}
+const links=new Set();
+for(const route of routes){await page.goto(base+route);for(const href of await page.locator('a[href^="/"]').evaluateAll(as=>as.map(a=>a.getAttribute('href'))))links.add(href.split('#')[0]||'/');}
+for(const href of links){const response=await page.request.get(base+href);assert(response.ok(),`Broken link ${href}`)}
+for(const width of [1440,1024,820,768,390,320]){await page.setViewportSize({width,height:960});for(const route of ['/','/kontakt/','/fuhrpark/','/flughafentransfer-berlin/']){await page.goto(base+route);const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);assert(!overflow,`Overflow ${route} at ${width}`);if(route==='/')await page.screenshot({path:`docs/qa/home-${width}.png`,fullPage:true});}}
+await page.setViewportSize({width:1280,height:900});
+await page.goto(base+'/kontakt/');
+await page.getByRole('combobox',{name:/^Service/}).selectOption('Stundenbuchung');assert(await page.getByLabel('Gewünschte Stunden').isVisible(),'Hourly conditional field');assert(await page.getByLabel('Flugnummer',{exact:true}).count()===0,'Hidden airport field');
+await page.getByRole('combobox',{name:/^Service/}).selectOption('Flughafentransfer');assert(await page.getByLabel('Flugnummer',{exact:true}).isVisible(),'Airport field');
+await page.getByLabel('Abholort',{exact:true}).fill('Flughafen BER');await page.getByLabel('Ziel',{exact:true}).fill('Hotel in Berlin');await page.getByLabel('Datum',{exact:true}).fill('2027-01-10');await page.getByLabel('Uhrzeit',{exact:true}).fill('13:00');await page.getByLabel('Ihr Name',{exact:true}).fill('Test Gast');await page.getByLabel('Telefon',{exact:true}).fill('+491234567890');await page.getByLabel('E-Mail',{exact:true}).fill('test@example.org');await page.getByRole('checkbox').check();await page.getByRole('button',{name:'Anfrage vorbereiten'}).click();assert(await page.getByText('Ihre Anfrage ist vorbereitet.').isVisible(),'Enquiry summary');const wa=await page.getByRole('link',{name:'In WhatsApp öffnen'}).getAttribute('href');assert(wa.startsWith('https://wa.me/4915777779110?text='),'WhatsApp destination');assert(decodeURIComponent(wa).includes('Flughafen BER'),'WhatsApp contents');
+await page.goto(base+'/fuhrpark/');await page.getByRole('tab',{name:'Business Class',exact:true}).focus();await page.keyboard.press('End');assert(await page.getByRole('tab',{name:'Group Van',exact:true}).getAttribute('aria-selected')==='true','Keyboard tab End');await page.keyboard.press('ArrowRight');assert(await page.getByRole('tab',{name:'Business Class',exact:true}).getAttribute('aria-selected')==='true','Keyboard tab wraps');
+for(const path of ['/robots.txt','/sitemap.xml','/images/limousinenservice-berlin.webp','/favicon.svg'])assert((await page.request.get(base+path)).ok(),`Missing ${path}`);
+assert((await page.request.get(base+'/does-not-exist/')).status()===404,'404 route');
+await fs.writeFile('docs/qa/results.json',JSON.stringify({pages:results,linksChecked:links.size,viewports:[1440,1024,820,768,390,320],errors,checks:['form conditional fields','form validation and WhatsApp handoff','keyboard fleet tabs','single H1','unique metadata','JSON-LD parses','internal links','responsive overflow','404','robots and sitemap']},null,2));await browser.close();assert(errors.length===0,'Browser errors: '+errors.join(','));assert(results.every(r=>r.accessibility.length===0),'Accessibility issues; see docs/qa/results.json');console.log(`PASS: ${routes.length} pages, ${links.size} internal links, 6 viewports, form, tabs, metadata and axe accessibility checks.`);
+
