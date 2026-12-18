@@ -1,0 +1,1036 @@
+{
+  "generatedAt": "2026-12-18T14:32:20.767Z",
+  "base": "http://127.0.0.1:3001",
+  "homeWithoutScroll": {
+    "route": "/",
+    "thirdPartyHosts": [],
+    "requests": [],
+    "cookies": [],
+    "hostStorage": {
+      "local": [],
+      "session": []
+    },
+    "frameStorages": [],
+    "iframes": []
+  },
+  "homeScrolledToBookingNoConsent": {
+    "route": "/",
+    "thirdPartyHosts": [],
+    "requests": [],
+    "cookies": [],
+    "hostStorage": {
+      "local": [],
+      "session": []
+    },
+    "frameStorages": [],
+    "iframes": []
+  },
+  "homeBookingAfterConsent": {
+    "route": "/",
+    "thirdPartyHosts": [
+      "app.munichlimoservice.com",
+      "fonts.googleapis.com",
+      "maps.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "requests": [
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/iframe-resizer/iframeResizer.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "host": "app.munichlimoservice.com",
+        "type": "document",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap/bootstrap.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/font-awesome/font-awesome.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/ionicons/ionicons.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/AdminLTE.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/sweetalert2/sweetalert2.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-webui-popover/jquery.webui-popover.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/widget-tracking.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery/jquery.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery/jquery-migrate.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap/bootstrap.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/iframe-resizer/iframeResizer.contentWindow.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-loading-overlay/loadingoverlay.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap-datetimepicker/bootstrap-datetimepicker.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-intl-tel-input/css/intlTelInput.min.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/phone-country-search.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/form-validation/formValidation.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css?family=Roboto:300,400",
+        "host": "fonts.googleapis.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/booking.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/public-page.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/public-page.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-cookie/jquery.cookie.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/logo/fb74edc73a0d47c01003500a8f2ee361.jpeg",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/en-GB.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/es-ES.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/pt-PT.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/pt-BR.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/fr-FR.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/it-IT.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/el-GR.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/nl-NL.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/fi-FI.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/de-DE.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/pl-PL.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/cs-CZ.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/sk-SK.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/hu-HU.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/sr-RS.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/ru-RU.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/ar-EG.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/moment/moment-with-locales.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/moment/moment-timezone-with-data.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/typeahead/typeahead.bundle.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap-datetimepicker/bootstrap-datetimepicker.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/combodate/combodate.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/phone-number-utils/utils.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/international-phone-number.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-intl-tel-input/js/intlTelInput-jquery.min.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/phone-country-search.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/phone-number-widget.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/user-phone-form.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/form-validation/formValidation.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/form-validation/formValidation-bootstrap.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://maps.googleapis.com/maps/api/js?v=3&key=AIzaSyDqpe3Mcc77M8p1Y05flDNKAkJiH2lzNEQ&libraries=places,geometry&language=en-GB",
+        "host": "maps.googleapis.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/password-utils.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/booking-payment-return.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/booking.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+        "host": "maps.googleapis.com",
+        "type": "xhr",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/vehicle_types/cc412f35d227fd50b27476236d3e671b.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/vehicle_types/af0e4827b8673ca1b0ab3e75ba966167.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/vehicle_types/42570ef4d9071749d2a3a5642dffce40.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/font-awesome/fonts/fontawesome-webfont.woff2?v=4.7.0",
+        "host": "app.munichlimoservice.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/ionicons/fonts/ionicons.ttf?v=2.0.0",
+        "host": "app.munichlimoservice.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+        "host": "fonts.gstatic.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-intl-tel-input/img/flags.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap/fonts/glyphicons-halflings-regular.woff2",
+        "host": "app.munichlimoservice.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/icons/passengers.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/icons/luggage.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/icons/hand_luggage.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "XSRF-TOKEN",
+        "domain": "app.munichlimoservice.com",
+        "httpOnly": false,
+        "secure": true,
+        "expires": 1797611549.867432
+      },
+      {
+        "name": "app_session",
+        "domain": "app.munichlimoservice.com",
+        "httpOnly": true,
+        "secure": true,
+        "expires": 1797613349.868381
+      },
+      {
+        "name": "app_url_b_5",
+        "domain": "app.munichlimoservice.com",
+        "httpOnly": false,
+        "secure": true,
+        "expires": -1
+      }
+    ],
+    "hostStorage": {
+      "local": [],
+      "session": []
+    },
+    "frameStorages": [
+      {
+        "url": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "local": [],
+        "session": [
+          "booking-payment-return:%2Fbooking:b10456207da2cb6b8e871581f8dd27b2"
+        ]
+      }
+    ],
+    "iframes": [
+      {
+        "id": "eto-booking-frame",
+        "src": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "title": "Online-Buchung von Munich Limo Service bei ETO"
+      }
+    ]
+  },
+  "bookOnlineWithoutConsent": {
+    "route": "/book-online/",
+    "thirdPartyHosts": [],
+    "requests": [],
+    "cookies": [],
+    "hostStorage": {
+      "local": [],
+      "session": []
+    },
+    "frameStorages": [],
+    "iframes": []
+  },
+  "bookOnlineAfterConsent": {
+    "route": "/book-online/",
+    "thirdPartyHosts": [
+      "app.munichlimoservice.com",
+      "fonts.googleapis.com",
+      "maps.googleapis.com",
+      "fonts.gstatic.com"
+    ],
+    "requests": [
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/iframe-resizer/iframeResizer.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "host": "app.munichlimoservice.com",
+        "type": "document",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap/bootstrap.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/font-awesome/font-awesome.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/ionicons/ionicons.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/AdminLTE.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/sweetalert2/sweetalert2.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-webui-popover/jquery.webui-popover.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/widget-tracking.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery/jquery.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery/jquery-migrate.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap/bootstrap.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/iframe-resizer/iframeResizer.contentWindow.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-loading-overlay/loadingoverlay.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap-datetimepicker/bootstrap-datetimepicker.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-intl-tel-input/css/intlTelInput.min.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/phone-country-search.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/form-validation/formValidation.min.css",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://fonts.googleapis.com/css?family=Roboto:300,400",
+        "host": "fonts.googleapis.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/booking.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/css/public-page.css?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "stylesheet",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/public-page.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-cookie/jquery.cookie.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/logo/fb74edc73a0d47c01003500a8f2ee361.jpeg",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/en-GB.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/es-ES.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/pt-PT.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/pt-BR.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/fr-FR.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/it-IT.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/el-GR.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/nl-NL.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/fi-FI.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/de-DE.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/pl-PL.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/cs-CZ.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/sk-SK.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/hu-HU.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/sr-RS.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/ru-RU.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/flags/ar-EG.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/moment/moment-with-locales.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/moment/moment-timezone-with-data.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/typeahead/typeahead.bundle.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap-datetimepicker/bootstrap-datetimepicker.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/combodate/combodate.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/phone-number-utils/utils.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/international-phone-number.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-intl-tel-input/js/intlTelInput-jquery.min.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/phone-country-search.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/phone-number-widget.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/user-phone-form.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/form-validation/formValidation.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/form-validation/formValidation-bootstrap.min.js",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://maps.googleapis.com/maps/api/js?v=3&key=AIzaSyDqpe3Mcc77M8p1Y05flDNKAkJiH2lzNEQ&libraries=places,geometry&language=en-GB",
+        "host": "maps.googleapis.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/password-utils.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/booking-payment-return.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/js/booking.js?_dc=1792593345",
+        "host": "app.munichlimoservice.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+        "host": "maps.googleapis.com",
+        "type": "xhr",
+        "method": "GET"
+      },
+      {
+        "url": "https://maps.googleapis.com/maps-api-v3/api/js/66/13d/intl/en_gb/log.js",
+        "host": "maps.googleapis.com",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/vehicle_types/cc412f35d227fd50b27476236d3e671b.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/vehicle_types/af0e4827b8673ca1b0ab3e75ba966167.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/storage/vehicle_types/42570ef4d9071749d2a3a5642dffce40.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/font-awesome/fonts/fontawesome-webfont.woff2?v=4.7.0",
+        "host": "app.munichlimoservice.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/ionicons/fonts/ionicons.ttf?v=2.0.0",
+        "host": "app.munichlimoservice.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+        "host": "fonts.gstatic.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/jquery-intl-tel-input/img/flags.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/plugins/bootstrap/fonts/glyphicons-halflings-regular.woff2",
+        "host": "app.munichlimoservice.com",
+        "type": "font",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/icons/passengers.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/icons/luggage.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://app.munichlimoservice.com/assets/images/icons/hand_luggage.png",
+        "host": "app.munichlimoservice.com",
+        "type": "image",
+        "method": "GET"
+      },
+      {
+        "url": "https://maps.googleapis.com/maps_api_js_slo/log?hasfast=true",
+        "host": "maps.googleapis.com",
+        "type": "xhr",
+        "method": "POST"
+      }
+    ],
+    "cookies": [
+      {
+        "name": "XSRF-TOKEN",
+        "domain": "app.munichlimoservice.com",
+        "httpOnly": false,
+        "secure": true,
+        "expires": 1797611558.806734
+      },
+      {
+        "name": "app_session",
+        "domain": "app.munichlimoservice.com",
+        "httpOnly": true,
+        "secure": true,
+        "expires": 1797613358.806829
+      },
+      {
+        "name": "app_url_b_5",
+        "domain": "app.munichlimoservice.com",
+        "httpOnly": false,
+        "secure": true,
+        "expires": -1
+      }
+    ],
+    "hostStorage": {
+      "local": [],
+      "session": []
+    },
+    "frameStorages": [
+      {
+        "url": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "local": [],
+        "session": [
+          "booking-payment-return:%2Fbooking:b10456207da2cb6b8e871581f8dd27b2"
+        ]
+      }
+    ],
+    "iframes": [
+      {
+        "id": "eto-booking-frame",
+        "src": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "title": "Online-Buchung von Munich Limo Service bei ETO"
+      }
+    ]
+  },
+  "languageEnglish": {
+    "route": "/",
+    "thirdPartyHosts": [
+      "cdn.gtranslate.net",
+      "translate-pa.googleapis.com"
+    ],
+    "requests": [
+      {
+        "url": "https://cdn.gtranslate.net/widgets/latest/dropdown.js",
+        "host": "cdn.gtranslate.net",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://cdn.gtranslate.net/widgets/latest/lib.min.js",
+        "host": "cdn.gtranslate.net",
+        "type": "script",
+        "method": "GET"
+      },
+      {
+        "url": "https://translate-pa.googleapis.com/v1/translateHtml",
+        "host": "translate-pa.googleapis.com",
+        "type": "xhr",
+        "method": "POST"
+      }
+    ],
+    "cookies": [],
+    "hostStorage": {
+      "local": [
+        "__GT_TRANSLATE_LANGS"
+      ],
+      "session": []
+    },
+    "frameStorages": [],
+    "iframes": []
+  }
+}

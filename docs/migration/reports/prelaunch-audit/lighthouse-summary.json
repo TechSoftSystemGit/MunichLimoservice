@@ -1,0 +1,90 @@
+[
+  {
+    "name": "mobile-home",
+    "mode": "mobile",
+    "route": "/",
+    "scores": {
+      "performance": 73,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "metrics": {
+      "first-contentful-paint": "1.1 s",
+      "largest-contentful-paint": "2.5 s",
+      "cumulative-layout-shift": "0",
+      "total-blocking-time": "1,220 ms",
+      "speed-index": "2.5 s"
+    },
+    "lcpMs": 2484.2329,
+    "cls": 0.0003217436050602361,
+    "tbtMs": 1219.558225,
+    "inpNote": "INP is a field metric and is not measured by Lighthouse lab runs."
+  },
+  {
+    "name": "desktop-home",
+    "mode": "desktop",
+    "route": "/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 66
+    },
+    "metrics": {
+      "first-contentful-paint": "0.3 s",
+      "largest-contentful-paint": "0.6 s",
+      "cumulative-layout-shift": "0",
+      "total-blocking-time": "0 ms",
+      "speed-index": "0.5 s"
+    },
+    "lcpMs": 571.3618,
+    "cls": 5.136736421212385e-7,
+    "tbtMs": 0,
+    "inpNote": "INP is a field metric and is not measured by Lighthouse lab runs."
+  },
+  {
+    "name": "mobile-book-online",
+    "mode": "mobile",
+    "route": "/book-online/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 63
+    },
+    "metrics": {
+      "first-contentful-paint": "0.8 s",
+      "largest-contentful-paint": "1.5 s",
+      "cumulative-layout-shift": "0",
+      "total-blocking-time": "60 ms",
+      "speed-index": "0.8 s"
+    },
+    "lcpMs": 1520.0322,
+    "cls": 0,
+    "tbtMs": 60,
+    "inpNote": "INP is a field metric and is not measured by Lighthouse lab runs."
+  },
+  {
+    "name": "desktop-limousinenservice-flughafen-munchen",
+    "mode": "desktop",
+    "route": "/limousinenservice-flughafen-munchen/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "metrics": {
+      "first-contentful-paint": "0.3 s",
+      "largest-contentful-paint": "0.5 s",
+      "cumulative-layout-shift": "0",
+      "total-blocking-time": "0 ms",
+      "speed-index": "0.3 s"
+    },
+    "lcpMs": 534.0375,
+    "cls": 0,
+    "tbtMs": 0,
+    "inpNote": "INP is a field metric and is not measured by Lighthouse lab runs."
+  }
+]

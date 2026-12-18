@@ -1,0 +1,632 @@
+{
+  "generated": "2026-12-11T13:25:45.320Z",
+  "images": 38,
+  "posts": [
+    {
+      "slug": "chauffeurservice-wartezeit",
+      "title": "Chauffeurservice Wartezeit",
+      "date": "2026-12-10T14:30:22",
+      "author": "TeamSEOTSS",
+      "words": 781,
+      "category": "Planung & Buchung",
+      "image": "/images/blog/97fe25c09399fc10.jpg",
+      "toc": 14
+    },
+    {
+      "slug": "fahrservice-fur-mehrere-termine",
+      "title": "Fahrservice für mehrere Termine",
+      "date": "2026-12-10T14:27:53",
+      "author": "TeamSEOTSS",
+      "words": 735,
+      "category": "Planung & Buchung",
+      "image": "/images/blog/835b8f5610f30d55.jpg",
+      "toc": 10
+    },
+    {
+      "slug": "chauffeur-stundenbuchung",
+      "title": "Chauffeur Stundenbuchung",
+      "date": "2026-12-09T09:27:03",
+      "author": "TeamSEOTSS",
+      "words": 719,
+      "category": "Planung & Buchung",
+      "image": "/images/blog/38cf6ce6a4311cb1.jpg",
+      "toc": 14
+    },
+    {
+      "slug": "chauffeur-auf-stundenbasis",
+      "title": "Chauffeur auf Stundenbasis",
+      "date": "2026-12-09T09:22:58",
+      "author": "TeamSEOTSS",
+      "words": 712,
+      "category": "Planung & Buchung",
+      "image": "/images/blog/e33c2d52662d081f.jpg",
+      "toc": 13
+    },
+    {
+      "slug": "chauffeur-kosten-pro-stunde",
+      "title": "Chauffeur Kosten pro Stunde",
+      "date": "2026-12-07T13:18:38",
+      "author": "TeamSEOTSS",
+      "words": 754,
+      "category": "Preise & Kosten",
+      "image": "/images/blog/751ee2bd105428d8.jpg",
+      "toc": 10
+    },
+    {
+      "slug": "firmenfahrservice-oder-mietwagen",
+      "title": "Firmenfahrservice oder Mietwagen",
+      "date": "2026-12-07T13:11:53",
+      "author": "TeamSEOTSS",
+      "words": 593,
+      "category": "Business",
+      "image": "/images/service-chauffeur.webp",
+      "toc": 13
+    },
+    {
+      "slug": "chauffeurservice-fur-fuhrungskrafte",
+      "title": "Chauffeurservice für Führungskräfte",
+      "date": "2026-12-07T13:07:41",
+      "author": "TeamSEOTSS",
+      "words": 774,
+      "category": "Business",
+      "image": "/images/blog/7255886b5b07f92d.jpg",
+      "toc": 14
+    },
+    {
+      "slug": "messe-munchen-anreise",
+      "title": "Messe München Anreise",
+      "date": "2026-12-07T13:01:43",
+      "author": "TeamSEOTSS",
+      "words": 620,
+      "category": "München & Anreise",
+      "image": "/images/blog/6327042a3886883e.png",
+      "toc": 12
+    },
+    {
+      "slug": "transport-fur-geschaftsgaste",
+      "title": "Transport für Geschäftsgäste",
+      "date": "2026-12-02T15:29:37",
+      "author": "TeamSEOTSS",
+      "words": 746,
+      "category": "Business",
+      "image": "/images/blog/bc946b6bf0e2088b.png",
+      "toc": 13
+    },
+    {
+      "slug": "geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise",
+      "title": "Geschäftsreise nach München: Tipps für eine stressfreie Anreise",
+      "date": "2026-12-02T15:20:07",
+      "author": "TeamSEOTSS",
+      "words": 908,
+      "category": "Business",
+      "image": "/images/blog/8e71c7145e06addc.webp",
+      "toc": 11
+    },
+    {
+      "slug": "wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt",
+      "title": "Wie kommt man am besten vom Flughafen München in die Innenstadt?",
+      "date": "2026-12-01T09:47:23",
+      "author": "TeamSEOTSS",
+      "words": 1472,
+      "category": "München & Anreise",
+      "image": "/images/blog/9b4bf6c76e4a797c.png",
+      "toc": 8
+    },
+    {
+      "slug": "wie-funktioniert-die-buchung-eines-limousinenservices",
+      "title": "Wie funktioniert die Buchung eines Limousinenservices?",
+      "date": "2026-12-01T09:39:33",
+      "author": "TeamSEOTSS",
+      "words": 1522,
+      "category": "Planung & Buchung",
+      "image": "/images/blog/8b19d59482ede837.jpg",
+      "toc": 11
+    },
+    {
+      "slug": "fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen",
+      "title": "Für welche Anlässe lohnt sich ein Limousinenservice in München?",
+      "date": "2026-11-30T10:26:31",
+      "author": "TeamSEOTSS",
+      "words": 1459,
+      "category": "Anlässe",
+      "image": "/images/blog/5bfbaccb3c76e51a.png",
+      "toc": 12
+    },
+    {
+      "slug": "woran-erkennt-man-einen-professionellen-limousinenservice",
+      "title": "Woran erkennt man einen professionellen Limousinenservice?",
+      "date": "2026-11-30T10:14:49",
+      "author": "TeamSEOTSS",
+      "words": 1368,
+      "category": "Ratgeber",
+      "image": "/images/blog/78feab1cb2dcd120.webp",
+      "toc": 11
+    },
+    {
+      "slug": "taxi-oder-limousinenservice-was-sind-die-unterschiede",
+      "title": "Taxi oder Limousinenservice: Was sind die Unterschiede?",
+      "date": "2026-11-30T10:08:45",
+      "author": "TeamSEOTSS",
+      "words": 1290,
+      "category": "Ratgeber",
+      "image": "/images/blog/9fe22844e011e6ec.webp",
+      "toc": 10
+    },
+    {
+      "slug": "was-kostet-ein-limousinenservice-in-munchen",
+      "title": "Was kostet ein Limousinenservice in München?",
+      "date": "2026-11-30T09:36:34",
+      "author": "TeamSEOTSS",
+      "words": 1255,
+      "category": "Preise & Kosten",
+      "image": "/images/blog/8e71c7145e06addc.webp",
+      "toc": 8
+    },
+    {
+      "slug": "oktoberfest-munchen-termine-tipps-infos",
+      "title": "Oktoberfest München 2025 | Termine, Tipps, Infos",
+      "date": "2025-05-21T07:24:24",
+      "author": "tdim8",
+      "words": 1418,
+      "category": "München & Anreise",
+      "image": "/images/blog/f14bd5a33c3ce82a.jpg",
+      "toc": 8
+    },
+    {
+      "slug": "wie-man-munchen-wie-ein-promi-bereist",
+      "title": "Wie man München wie ein Promi bereist",
+      "date": "2025-03-25T07:47:56",
+      "author": "tdim8",
+      "words": 1360,
+      "category": "München & Anreise",
+      "image": "/images/blog/d06a25506934f0ad.jpg",
+      "toc": 8
+    },
+    {
+      "slug": "wie-man-eine-hochzeit-in-munchen-plant",
+      "title": "Wie man eine Hochzeit in München plant",
+      "date": "2025-03-18T06:50:05",
+      "author": "tdim8",
+      "words": 2255,
+      "category": "Anlässe",
+      "image": "/images/blog/5425a87b9b0c9be1.jpg",
+      "toc": 11
+    },
+    {
+      "slug": "die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub",
+      "title": "Die besten Strandresorts in München für Ihren Kurzurlaub",
+      "date": "2025-03-05T09:18:35",
+      "author": "tdim8",
+      "words": 1266,
+      "category": "München & Anreise",
+      "image": "/images/blog/7bcb7d682b3b8445.jpg",
+      "toc": 7
+    },
+    {
+      "slug": "privater-chauffeurservice-fur-geschaftsreisen-in-munchen",
+      "title": "Privater Chauffeurservice für Geschäftsreisen in München",
+      "date": "2025-01-22T13:38:20",
+      "author": "tdim8",
+      "words": 1122,
+      "category": "Business",
+      "image": "/images/blog/3bbf751b768c936e.png",
+      "toc": 7
+    },
+    {
+      "slug": "so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen",
+      "title": "So sorgen Sie für einen reibungslosen Flughafentransfer in München",
+      "date": "2024-10-29T11:50:09",
+      "author": "tdim8",
+      "words": 1361,
+      "category": "München & Anreise",
+      "image": "/images/blog/7cd73d08a68bb966.jpg",
+      "toc": 12
+    },
+    {
+      "slug": "top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen",
+      "title": "Top 5 Anlässe für die Buchung einer Limousine in München",
+      "date": "2024-10-19T07:21:09",
+      "author": "tdim8",
+      "words": 1074,
+      "category": "Anlässe",
+      "image": "/images/blog/056d8e8d711a6fc8.jpg",
+      "toc": 5
+    }
+  ],
+  "log": [
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1400&q=85",
+      "local": "/images/blog/97fe25c09399fc10.jpg",
+      "bytes": 215590
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/c10fa23cf5806a60.jpg",
+      "bytes": 209006
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/df30c7ed1c486fd2.jpg",
+      "bytes": 100741
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/0d3df04f3ba2ed28.jpg",
+      "bytes": 153750
+    },
+    {
+      "action": "post",
+      "slug": "chauffeurservice-wartezeit",
+      "words": 781,
+      "images": 4,
+      "toc": 14
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1400&q=85",
+      "local": "/images/blog/835b8f5610f30d55.jpg",
+      "bytes": 206139
+    },
+    {
+      "action": "download-failed",
+      "url": "https://images.unsplash.com/photo-1524666041070-9c876879e5c9?auto=format&fit=crop&w=1200&q=85",
+      "error": "HTTP 404"
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/2b1f3e54f2601d59.jpg",
+      "bytes": 262490
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/748c8c9c19f64d98.jpg",
+      "bytes": 132458
+    },
+    {
+      "action": "post",
+      "slug": "fahrservice-fur-mehrere-termine",
+      "words": 735,
+      "images": 3,
+      "toc": 10
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/38cf6ce6a4311cb1.jpg",
+      "bytes": 106986
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/cfe445d946e8ef03.jpg",
+      "bytes": 147865
+    },
+    {
+      "action": "post",
+      "slug": "chauffeur-stundenbuchung",
+      "words": 719,
+      "images": 3,
+      "toc": 14
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/e33c2d52662d081f.jpg",
+      "bytes": 277800
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/5c387c833bc20ded.jpg",
+      "bytes": 158936
+    },
+    {
+      "action": "download",
+      "url": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=85",
+      "local": "/images/blog/f2c45c3ce390edcf.jpg",
+      "bytes": 274929
+    },
+    {
+      "action": "post",
+      "slug": "chauffeur-auf-stundenbasis",
+      "words": 712,
+      "images": 3,
+      "toc": 13
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/03/Munchen-wie-ein-Promi-bereist.jpg",
+      "local": "/images/blog/751ee2bd105428d8.jpg",
+      "bytes": 33746
+    },
+    {
+      "action": "post",
+      "slug": "chauffeur-kosten-pro-stunde",
+      "words": 754,
+      "images": 1,
+      "toc": 10
+    },
+    {
+      "action": "post",
+      "slug": "firmenfahrservice-oder-mietwagen",
+      "words": 593,
+      "images": 0,
+      "toc": 13
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/05/Limousine-von-Munchen-nach-Augsburg.jpg",
+      "local": "/images/blog/7255886b5b07f92d.jpg",
+      "bytes": 31153
+    },
+    {
+      "action": "post",
+      "slug": "chauffeurservice-fur-fuhrungskrafte",
+      "words": 774,
+      "images": 1,
+      "toc": 14
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2026/07/ChatGPT-Image-Jul-11-2026-11_46_07-PM.png",
+      "local": "/images/blog/6327042a3886883e.png",
+      "bytes": 1590946
+    },
+    {
+      "action": "post",
+      "slug": "messe-munchen-anreise",
+      "words": 620,
+      "images": 1,
+      "toc": 12
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/09/Gallery13-1.png",
+      "local": "/images/blog/bc946b6bf0e2088b.png",
+      "bytes": 321568
+    },
+    {
+      "action": "post",
+      "slug": "transport-fur-geschaftsgaste",
+      "words": 746,
+      "images": 1,
+      "toc": 13
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2026/11/generated-image.webp",
+      "local": "/images/blog/8e71c7145e06addc.webp",
+      "bytes": 96244
+    },
+    {
+      "action": "post",
+      "slug": "geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise",
+      "words": 908,
+      "images": 1,
+      "toc": 11
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/09/Untitled-design-2025-09-04T150512.538.png",
+      "local": "/images/blog/9b4bf6c76e4a797c.png",
+      "bytes": 996329
+    },
+    {
+      "action": "post",
+      "slug": "wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt",
+      "words": 1472,
+      "images": 1,
+      "toc": 8
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/11/verfugbar-work-img-2.jpg",
+      "local": "/images/blog/8b19d59482ede837.jpg",
+      "bytes": 45236
+    },
+    {
+      "action": "post",
+      "slug": "wie-funktioniert-die-buchung-eines-limousinenservices",
+      "words": 1522,
+      "images": 1,
+      "toc": 11
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/11/020ebdf2-2935-4d75-9456-ab118ec6ea68.png",
+      "local": "/images/blog/5bfbaccb3c76e51a.png",
+      "bytes": 425024
+    },
+    {
+      "action": "post",
+      "slug": "fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen",
+      "words": 1459,
+      "images": 1,
+      "toc": 12
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/11/home-limous.webp",
+      "local": "/images/blog/78feab1cb2dcd120.webp",
+      "bytes": 75512
+    },
+    {
+      "action": "post",
+      "slug": "woran-erkennt-man-einen-professionellen-limousinenservice",
+      "words": 1368,
+      "images": 1,
+      "toc": 11
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/11/3-1.webp",
+      "local": "/images/blog/9fe22844e011e6ec.webp",
+      "bytes": 145126
+    },
+    {
+      "action": "post",
+      "slug": "taxi-oder-limousinenservice-was-sind-die-unterschiede",
+      "words": 1290,
+      "images": 1,
+      "toc": 10
+    },
+    {
+      "action": "post",
+      "slug": "was-kostet-ein-limousinenservice-in-munchen",
+      "words": 1255,
+      "images": 1,
+      "toc": 8
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/05/Ochsenbraterei-auf-dem-Oktoberfest.jpg",
+      "local": "/images/blog/f14bd5a33c3ce82a.jpg",
+      "bytes": 38257
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/05/tents-at-Oktoberfest-Munchen.jpg",
+      "local": "/images/blog/708a10f1c3422ea3.jpg",
+      "bytes": 41649
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/05/Bierpreise-auf-dem-Oktoberfest-2025.jpg",
+      "local": "/images/blog/e0a7648c39ef9815.jpg",
+      "bytes": 63400
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/05/ride-at-Oktoberfest-Munchen.jpg",
+      "local": "/images/blog/49428c7cbbd5bfa5.jpg",
+      "bytes": 37157
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/05/skyfall-at-Oktoberfest-Munchen.jpg",
+      "local": "/images/blog/6c298bf13a1e02bd.jpg",
+      "bytes": 19353
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/05/Trachten-und-Schutzenzug.jpg",
+      "local": "/images/blog/bba04e58ec2dc8aa.jpg",
+      "bytes": 50634
+    },
+    {
+      "action": "post",
+      "slug": "oktoberfest-munchen-termine-tipps-infos",
+      "words": 1418,
+      "images": 6,
+      "toc": 8
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/03/The-Charles-Hotel-in-Munich.jpg",
+      "local": "/images/blog/d06a25506934f0ad.jpg",
+      "bytes": 40813
+    },
+    {
+      "action": "post",
+      "slug": "wie-man-munchen-wie-ein-promi-bereist",
+      "words": 1360,
+      "images": 2,
+      "toc": 8
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/03/Schlosser-und-Burgen.jpg",
+      "local": "/images/blog/5425a87b9b0c9be1.jpg",
+      "bytes": 48937
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/03/Hochzeit-in-Munchen.jpg",
+      "local": "/images/blog/ca5ce3f09c6fc2c7.jpg",
+      "bytes": 59792
+    },
+    {
+      "action": "post",
+      "slug": "wie-man-eine-hochzeit-in-munchen-plant",
+      "words": 2255,
+      "images": 2,
+      "toc": 11
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/03/Strandresorts-in-Munchen.jpg",
+      "local": "/images/blog/7bcb7d682b3b8445.jpg",
+      "bytes": 31371
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/03/Lake-Chiemsee.jpg",
+      "local": "/images/blog/9ee696738bb91155.jpg",
+      "bytes": 35998
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/03/Tegernsee-in-munich.jpg",
+      "local": "/images/blog/885bb242c0298b4c.jpg",
+      "bytes": 49791
+    },
+    {
+      "action": "post",
+      "slug": "die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub",
+      "words": 1266,
+      "images": 3,
+      "toc": 7
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/01/Munich-Airport-Transfer.png",
+      "local": "/images/blog/3bbf751b768c936e.png",
+      "bytes": 446933
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2025/01/Privater-Chauffeurservice-fur-Geschaftsreisen-in-Munchen-2-1024x682.jpg",
+      "local": "/images/blog/894dee2a20617c61.jpg",
+      "bytes": 93263
+    },
+    {
+      "action": "post",
+      "slug": "privater-chauffeurservice-fur-geschaftsreisen-in-munchen",
+      "words": 1122,
+      "images": 2,
+      "toc": 7
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2024/10/VIP-Flughafentransfer-in-Munchen.jpg",
+      "local": "/images/blog/7cd73d08a68bb966.jpg",
+      "bytes": 182532
+    },
+    {
+      "action": "post",
+      "slug": "so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen",
+      "words": 1361,
+      "images": 1,
+      "toc": 12
+    },
+    {
+      "action": "download",
+      "url": "https://munichlimoservice.com/wp-content/uploads/2024/10/Anlasse-fur-die-Buchung-einer-Limousine-in-Munchen-1.jpg",
+      "local": "/images/blog/056d8e8d711a6fc8.jpg",
+      "bytes": 182532
+    },
+    {
+      "action": "post",
+      "slug": "top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen",
+      "words": 1074,
+      "images": 1,
+      "toc": 5
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+path,classification,matches_in_path_and_text
+MIGRATION_PROGRESS.md,Recovery notes,1
+MunichLimoservice/README.md,Nested baseline,1
+MunichLimoservice/app/[slug]/page.tsx,Nested baseline,4
+MunichLimoservice/app/fuhrpark/[vehicle]/page.tsx,Nested baseline,5
+MunichLimoservice/app/fuhrpark/page.tsx,Nested baseline,3
+MunichLimoservice/app/globals.css,Nested baseline,3
+MunichLimoservice/app/layout.tsx,Nested baseline,1
+MunichLimoservice/app/page.tsx,Nested baseline,11
+MunichLimoservice/components/BerlinMap.tsx,Nested baseline,4
+MunichLimoservice/components/Hero.tsx,Nested baseline,6
+MunichLimoservice/components/StickyHeader.tsx,Nested baseline,2
+MunichLimoservice/components/ui.tsx,Nested baseline,6
+MunichLimoservice/docs/BOOKING-DELIVERY.md,Nested baseline,1
+MunichLimoservice/docs/EXPANDED-FLEET-SERVICES.md,Nested baseline,1
+MunichLimoservice/docs/HANDOFF.md,Nested baseline,50
+MunichLimoservice/docs/INTERACTIONS.md,Nested baseline,1
+MunichLimoservice/docs/REDESIGN.md,Nested baseline,3
+MunichLimoservice/docs/qa/booking-email-preview.html,Nested baseline,3
+MunichLimoservice/docs/qa/buttons-tabs-cars/results.json,Nested baseline,1
+MunichLimoservice/docs/qa/expanded/lighthouse-desktop.json,Nested baseline,2
+MunichLimoservice/docs/qa/expanded/lighthouse-mobile.json,Nested baseline,7
+MunichLimoservice/docs/qa/gallery-loop-whatsapp.json,Nested baseline,2
+MunichLimoservice/docs/qa/interactions/lighthouse-desktop.json,Nested baseline,11
+MunichLimoservice/docs/qa/interactions/lighthouse-mobile.json,Nested baseline,15
+MunichLimoservice/docs/qa/lighthouse-desktop.json,Nested baseline,18
+MunichLimoservice/docs/qa/lighthouse-mobile.json,Nested baseline,18
+MunichLimoservice/docs/qa/redesign/lighthouse-desktop.json,Nested baseline,11
+MunichLimoservice/docs/qa/redesign/lighthouse-mobile.json,Nested baseline,15
+MunichLimoservice/docs/qa/results.json,Nested baseline,103
+MunichLimoservice/lib/seo.ts,Nested baseline,1
+MunichLimoservice/lib/service-media.ts,Nested baseline,22
+MunichLimoservice/lib/services.ts,Nested baseline,93
+MunichLimoservice/package-lock.json,Nested baseline,2
+MunichLimoservice/public/mrd-drive-logo-light.svg,Nested baseline,1
+MunichLimoservice/public/mrd-drive-logo.svg,Nested baseline,1
+MunichLimoservice/scripts/add-automatic-delivery.mjs,Nested baseline,2
+MunichLimoservice/scripts/automatic-booking-ui-qa.mjs,Nested baseline,2
+MunichLimoservice/scripts/booking-delivery-tests.mjs,Nested baseline,3
+MunichLimoservice/scripts/delivery-privacy.mjs,Nested baseline,1
+MunichLimoservice/scripts/expanded-features-qa.mjs,Nested baseline,2
+MunichLimoservice/scripts/gallery-loop-whatsapp-qa.mjs,Nested baseline,3
+MunichLimoservice/scripts/prepare-redesign-assets.mjs,Nested baseline,1
+MunichLimoservice/scripts/qa.mjs,Nested baseline,17
+MunichLimoservice/scripts/update-contact-layout.mjs,Nested baseline,1
+MunichLimoservice/scripts/update-whatsapp.mjs,Nested baseline,1
+README.md,Historical documentation,1
+app/chauffeurservice-stundenweise-munchen/page.tsx,Asset filename,1
+app/globals.css,Unused style or comment,2
+docs/BOOKING-DELIVERY.md,Historical documentation,1
+docs/EXPANDED-FLEET-SERVICES.md,Historical documentation,1
+docs/HANDOFF.md,Historical documentation,50
+docs/INTERACTIONS.md,Historical documentation,1
+docs/REDESIGN.md,Historical documentation,3
+docs/qa/booking-email-preview.html,Historical QA,3
+docs/qa/buttons-tabs-cars/results.json,Historical QA,1
+docs/qa/expanded/lighthouse-desktop.json,Historical QA,2
+docs/qa/expanded/lighthouse-mobile.json,Historical QA,7
+docs/qa/gallery-loop-whatsapp.json,Historical QA,2
+docs/qa/interactions/lighthouse-desktop.json,Historical QA,11
+docs/qa/interactions/lighthouse-mobile.json,Historical QA,15
+docs/qa/lighthouse-desktop.json,Historical QA,18
+docs/qa/lighthouse-mobile.json,Historical QA,18
+docs/qa/redesign/lighthouse-desktop.json,Historical QA,11
+docs/qa/redesign/lighthouse-mobile.json,Historical QA,15
+docs/qa/results.json,Historical QA,103
+lib/redirects.ts,Legacy redirect source,12
+lib/services.ts,Code comment,1
+package-lock.json,Legacy lock metadata,2
+public/mrd-drive-logo-light.svg,Legacy asset filename,1
+public/mrd-drive-logo.svg,Legacy asset filename,1
+scripts/add-automatic-delivery.mjs,Historical tooling - review before reuse,2
+scripts/automatic-booking-ui-qa.mjs,Historical tooling - review before reuse,2
+scripts/booking-delivery-tests.mjs,Historical tooling - review before reuse,3
+scripts/delivery-privacy.mjs,Historical tooling - review before reuse,1
+scripts/expanded-features-qa.mjs,Historical tooling - review before reuse,2
+scripts/gallery-loop-whatsapp-qa.mjs,Historical tooling - review before reuse,3
+scripts/prepare-redesign-assets.mjs,Historical tooling - review before reuse,1
+scripts/qa.mjs,Historical tooling - review before reuse,17
+scripts/update-contact-layout.mjs,Historical tooling - review before reuse,1
+scripts/update-whatsapp.mjs,Historical tooling - review before reuse,1

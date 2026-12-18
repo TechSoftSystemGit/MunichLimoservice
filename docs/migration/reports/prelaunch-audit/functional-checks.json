@@ -1,0 +1,184 @@
+{
+  "homeHero": {
+    "ctas": [
+      {
+        "href": "#anfrage",
+        "text": "Fahrt anfragen"
+      },
+      {
+        "href": "https://wa.me/4915777779110?text=Hallo%20Munich%20Limo%20Service%2C%20ich%20m%C3%B6chte%20eine%20Fahrt%20anfragen.",
+        "text": "WhatsApp"
+      },
+      {
+        "href": "/fuhrpark/",
+        "text": "FLEET ENTDECKEN"
+      }
+    ],
+    "targetExists": true
+  },
+  "faq": {
+    "openBefore": null,
+    "openAfter": ""
+  },
+  "fleetTabs": {
+    "endSelectsGroupVan": "true",
+    "wrapsToBusiness": "true"
+  },
+  "klassePrefill": {
+    "fleetSelect": "First Class",
+    "selectedClassText": "Gewünschte Fleet: First Class"
+  },
+  "formStructure": {
+    "controls": [
+      {
+        "name": "Fleet",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "Service",
+        "type": "select-one",
+        "required": false
+      },
+      {
+        "name": "Abholort",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "Ziel",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "Datum",
+        "type": "date",
+        "required": true
+      },
+      {
+        "name": "Uhrzeit",
+        "type": "time",
+        "required": true
+      },
+      {
+        "name": "Personen",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "Gepäckstücke",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "Flugnummer",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "Name",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "Telefon",
+        "type": "tel",
+        "required": true
+      },
+      {
+        "name": "E-Mail",
+        "type": "email",
+        "required": true
+      },
+      {
+        "name": "Nachricht",
+        "type": "textarea",
+        "required": false
+      },
+      {
+        "name": "website",
+        "type": "text",
+        "required": false
+      },
+      {
+        "name": "Datenschutz",
+        "type": "checkbox",
+        "required": true
+      }
+    ],
+    "serviceOptions": [
+      "Flughafentransfer",
+      "Chauffeurservice",
+      "Stundenbuchung",
+      "Businessfahrt",
+      "City-to-City",
+      "Event / VIP",
+      "Roadshow",
+      "Gruppentransfer",
+      "Hoteltransfer",
+      "Messe",
+      "Hochzeit"
+    ],
+    "submitText": "Anfrage vorbereiten"
+  },
+  "preparedForm": {
+    "title": "Ihre Anfrage ist vorbereitet.",
+    "summaryVisible": true,
+    "waHref": "https://wa.me/4915777779110?text=*Munich%20Limo%20Service%20%C2%B7%20Fahrtanfrage*%0AHallo%20Munich%20Limo%20Service%2C%20ich%20m%C3%B6chte%20folgende%20Fahrt%20anfragen%3A%0A%0A*REISEDETAILS*%0AService%3A%20Flughafentransfer%0AAbholort%3A%20Flughafen%20M%C3%BCnchen%20Terminalsstra%C3%9Fe%201%0AZiel%3A%20Hotel%20Bayerischer%20Hof%2C%20M%C3%BCnchen%0ADatum%3A%202027-02-10%0AUhrzeit%3A%2013%3A00%0APersonen%3A%201%0AGep%C3%A4ckst%C3%BCcke%3A%200%0AFlugnummer%3A%20LH%20192%0A%0A*KONTAKTDATEN*%0AName%3A%20Test%20Gast%0ATelefon%3A%20%2B491234567890%0AE-Mail%3A%20test%40example.org%0A%0ABitte%20best%C3%A4tigen%20Sie%20Verf%C3%BCgbarkeit%20und%20Preis.%20Vielen%20Dank!",
+    "summaryText": "Ihre Anfrage ist vorbereitet.\n\nSie können die vollständige Anfrage alternativ über WhatsApp senden. Eine Fahrt gilt erst nach persönlicher Bestätigung als gebucht.\n\n*Munich Limo Service · Fahrtanfrage*\nHallo Munich Limo Service, ich möchte folgende Fahrt anfragen:\n\n*REISEDETAILS*\nService: Flughafentransfer\nAbholort: Flughafen München Terminalsstraße 1\nZiel: Hotel Bayerischer Hof, München\nDatum: 2027-02-10\nUhrzeit: 13:00\nPersonen: 1\nGepäckstücke: 0\nFlugnummer: LH 192\n\n*KONTAKTDATEN*\nName: Test Ga",
+    "consentProviderNote": "Bereiten Sie Ihre Anfrage vor und öffnen Sie sie anschließend in WhatsApp."
+  },
+  "kontakt320": {
+    "scrollW": 320,
+    "innerW": 320
+  },
+  "languageSelector": {
+    "present": true,
+    "ariaLabel": "DE – Sprache wählen. Aktuell: Deutsch",
+    "text": "DE",
+    "expanded": "false",
+    "optionsOpened": 7,
+    "expandedAfterEscape": "false"
+  },
+  "mobileMenu": {
+    "links": 12,
+    "expanded": "true",
+    "menuVisible": true
+  },
+  "eto": [
+    {
+      "route": "/",
+      "sized": true,
+      "framePresent": true,
+      "frameSrc": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+      "frameHeight": 309,
+      "stageOverflow": false,
+      "privacyLink": true,
+      "fallbackLink": true
+    },
+    {
+      "route": "/limousinenservice-flughafen-munchen/",
+      "sized": true,
+      "framePresent": true,
+      "frameSrc": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+      "frameHeight": 316,
+      "stageOverflow": false,
+      "privacyLink": true,
+      "fallbackLink": true
+    },
+    {
+      "route": "/book-online/",
+      "sized": true,
+      "framePresent": true,
+      "frameSrc": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+      "frameHeight": 370,
+      "stageOverflow": false,
+      "privacyLink": true,
+      "fallbackLink": true
+    }
+  ],
+  "notFound": {
+    "status": 404,
+    "h1": "Hier geht eszurück auf Ihren Weg."
+  }
+}

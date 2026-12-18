@@ -1,0 +1,68 @@
+{
+  "route": "/book-online/",
+  "scannedAt": "2026-12-18T12:05:31.146Z",
+  "hostPageViolations": [],
+  "etoIframeViolations": [
+    {
+      "id": "aria-required-attr",
+      "impact": "critical",
+      "nodes": 2,
+      "targets": [
+        "#eto-booking-frame #etoRoute1CategoryStartTypeahead",
+        "#eto-booking-frame #etoRoute1CategoryEndTypeahead"
+      ]
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "impact": "critical",
+      "nodes": 2,
+      "targets": [
+        "#eto-booking-frame #etoRoute1CategoryStartTypeahead",
+        "#eto-booking-frame #etoRoute1CategoryEndTypeahead"
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "nodes": 1,
+      "targets": [
+        "#eto-booking-frame .dropdown-toggle > .language-flag"
+      ]
+    },
+    {
+      "id": "label-title-only",
+      "impact": "serious",
+      "nodes": 2,
+      "targets": [
+        "#eto-booking-frame #etoRoute1CategoryStartTypeahead",
+        "#eto-booking-frame #etoRoute1CategoryEndTypeahead"
+      ]
+    },
+    {
+      "id": "label",
+      "impact": "critical",
+      "nodes": 2,
+      "targets": [
+        "#eto-booking-frame #etoRoute1CategoryStartContainer > .etoInnerContainer > .twitter-typeahead > .input-group > .typeahead-wrap > .tt-hint[readonly=\"\"][dir=\"ltr\"]",
+        "#eto-booking-frame #etoRoute1CategoryEndContainer > .etoInnerContainer > .twitter-typeahead > .input-group > .typeahead-wrap > .tt-hint[readonly=\"\"][dir=\"ltr\"]"
+      ]
+    },
+    {
+      "id": "link-name",
+      "impact": "serious",
+      "nodes": 1,
+      "targets": [
+        "#eto-booking-frame #etoRoute1SwapLocationsButton"
+      ]
+    },
+    {
+      "id": "select-name",
+      "impact": "critical",
+      "nodes": 2,
+      "targets": [
+        "#eto-booking-frame #etoRoute1DateGhostTimeBox > .combodate > .hour",
+        "#eto-booking-frame #etoRoute1DateGhostTimeBox > .combodate > .minute"
+      ]
+    }
+  ]
+}

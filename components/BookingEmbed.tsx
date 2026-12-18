@@ -1,0 +1,170 @@
+'use client';
+
+import {useEffect, useRef, useState} from 'react';
+
+export const providerUrl = 'https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2';
+
+// Official iframe-resizer parent script used by the ETO booking page (v3.6.2 content script).
+const resizerScriptUrl = 'https://app.munichlimoservice.com/assets/plugins/iframe-resizer/iframeResizer.min.js';
+const frameId = 'eto-booking-frame';
+
+type FrameResizer = (options: Record<string, unknown>, target: string) => void;
+
+declare global {
+  interface Window {
+    iFrameResize?: FrameResizer;
+  }
+}
+
+let resizerPromise: Promise<void> | null = null;
+
+function loadResizer() {
+  if (window.iFrameResize) return Promise.resolve();
+  if (resizerPromise) return resizerPromise;
+  resizerPromise = new Promise<void>((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = resizerScriptUrl;
+    script.async = true;
+    script.onload = () => resolve();
+    script.onerror = () => {
+      resizerPromise = null;
+      reject(new Error('ETO resizer script failed to load'));
+    };
+    document.head.appendChild(script);
+  });
+  return resizerPromise;
+}
+
+export default function BookingEmbed({compact = false}: {compact?: boolean} = {}) {
+  const [ready, setReady] = useState(false);
+  const [active, setActive] = useState(false);
+  // Consent-aware loading: ETO, Google Fonts and Google Maps are only requested after
+  // the visitor chooses to load the external booking system. No third-party request
+  // or cookie is created on page load or on scroll before that choice.
+  const [consented, setConsented] = useState(false);
+  const [sized, setSized] = useState(false);
+  const container = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const node = container.current;
+    if (!node || active) return;
+    if (!('IntersectionObserver' in window)) {
+      setActive(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          setActive(true);
+          observer.disconnect();
+        }
+      },
+      {rootMargin: '150px 0px'},
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [active]);
+
+  useEffect(() => {
+    if (!active || !consented) return;
+    loadResizer().catch(() => {
+      // Keep the responsive fixed-height fallback with normal iframe scrolling.
+    });
+  }, [active, consented]);
+
+  useEffect(() => {
+    if (!active || !consented || !ready) return;
+    let cancelled = false;
+    const markSized = () => {
+      if (!cancelled) setSized(true);
+    };
+    loadResizer()
+      .then(() => {
+        if (cancelled || !window.iFrameResize) return;
+        window.iFrameResize(
+          {
+            checkOrigin: true,
+            autoResize: true,
+            minHeight: 180,
+            heightCalculationMethod: 'bodyOffset',
+            initCallback: markSized,
+            resizedCallback: markSized,
+          },
+          `#${frameId}`,
+        );
+      })
+      .catch(() => {
+        // Keep the responsive fixed-height fallback with normal iframe scrolling.
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [active, consented, ready]);
+
+  return (
+    <div ref={container} className={`booking-embed ${compact ? 'booking-embed-compact' : ''} ${sized ? 'is-sized' : ''}`.trim()}>
+      <div className="booking-embed-note">
+        <span>Buchungssystem von ETO · Externer Anbieter</span>
+        <a href={providerUrl} target="_blank" rel="noopener noreferrer">
+          In neuem Fenster öffnen
+        </a>
+      </div>
+      <div className={`booking-embed-stage ${sized ? 'is-sized' : ''}`.trim()}>
+        {!active && (
+          <div className="booking-embed-placeholder">Buchungssystem wird geladen, sobald Sie diesen Bereich erreichen.</div>
+        )}
+        {active && !consented && (
+          <div className="booking-embed-gate">
+            <h3>Buchungssystem von ETO laden</h3>
+            <p>
+              Das Buchungssystem ist ein externer Dienst von ETO. Beim Laden werden Daten an ETO sowie an Google
+              (Fonts und Maps) übertragen und Cookies von ETO gesetzt. Erst nach Ihrer Auswahl wird das System
+              geladen.
+            </p>
+            <div className="actions">
+              <button type="button" className="button" onClick={() => setConsented(true)}>
+                Buchungssystem laden
+              </button>
+              <a className="text-link" href="/kontakt/#anfrage">
+                Ohne externes System anfragen
+              </a>
+            </div>
+            <p className="booking-embed-gate-note">
+              Weitere Hinweise finden Sie in unserer <a href="/datenschutz/">Datenschutzerklärung</a>. Sie können
+              Ihre Fahrt auch direkt bei ETO in einem neuen Fenster öffnen.
+            </p>
+          </div>
+        )}
+        {active && consented && (
+          <>
+            {!ready && (
+              <div className="booking-embed-loading" aria-hidden="true">
+                <span aria-hidden="true" />
+                Buchungssystem wird geladen …
+              </div>
+            )}
+            <iframe
+              id={frameId}
+              className="booking-embed-frame"
+              src={providerUrl}
+              title="Online-Buchung von Munich Limo Service bei ETO"
+              loading="lazy"
+              allow="payment; clipboard-write"
+              referrerPolicy="strict-origin-when-cross-origin"
+              onLoad={() => setReady(true)}
+            />
+          </>
+        )}
+      </div>
+      <p className="booking-embed-privacy">
+        Beim Laden werden Daten an ETO sowie an Google (Fonts, Maps) übertragen und Cookies von ETO gesetzt. Es
+        gelten die Bedingungen der Anbieter. Weitere Hinweise finden Sie in unserer{' '}
+        <a href="/datenschutz/">Datenschutzerklärung</a>. Falls das Formular nicht lädt:{' '}
+        <a href={providerUrl} target="_blank" rel="noopener noreferrer">
+          direkt bei ETO öffnen
+        </a>{' '}
+        oder <a href="/kontakt/#anfrage">Fahrt anfragen</a>.
+      </p>
+    </div>
+  );
+}

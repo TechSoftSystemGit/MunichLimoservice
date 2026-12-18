@@ -1,0 +1,115 @@
+--- a/lib/redirects.ts
++++ b/lib/redirects.ts
+@@ -118,7 +118,6 @@
+   {source:"/flughafentransfer-munchen-chauffeur/",destination:"/limousinenservice-flughafen-munchen/",statusCode:301},
+   {source:"/hochzeitslimousine-munchen/",destination:"/event-chauffeur-munchen/",statusCode:301},
+   {source:"/dehnen-limousineservice-in-munchen/",destination:"/limousine-mieten-munchen/",statusCode:301},
+-  {source:"/privater-fahrer-munchen/",destination:"/limousine-mieten-munchen/",statusCode:301},
+   {source:"/fahrdienst-munchen/",destination:"/chauffeurservice-stundenweise-munchen/",statusCode:301},
+   {source:"/special-event-transfer-in-munich/",destination:"/event-chauffeur-munchen/",statusCode:301},
+   {source:"/group-transportation-in-munich/",destination:"/fuhrpark/group-van/",statusCode:301},
+
+--- a/app/sitemap.ts
++++ b/app/sitemap.ts
+@@ -8,7 +8,7 @@
+   if (!ready) return [];
+ 
+   const paths = ['/', ...services.map(service => `/${service.slug}/`), '/book-online/', '/fuhrpark/',
+-    ...fleet.map(item => `/fuhrpark/${item.image}/`), '/ueber-uns/', '/kontakt/', '/blog/',
++    ...fleet.map(item => `/fuhrpark/${item.image}/`), '/ueber-uns/', '/kontakt/', '/privater-fahrer-munchen/', '/blog/',
+     ...posts.map(post => `/blog/${post.slug}/`)];
+ 
+   if (totalPages > 1) {
+
+--- a/app/page.tsx
++++ b/app/page.tsx
+@@ -202,7 +202,7 @@
+             <h3>Private Chauffeurfahrten</h3>
+             <div className="editorial-text">
+               <p>Nicht jede Fahrt ist für die Arbeit. Vielleicht haben Sie eine Hochzeit, möchten das Oktoberfest München erleben oder das Deutsche Museum besuchen. Unser Event-Chauffeur München sorgt für eine stilvolle und entspannte Anreise und holt Sie direkt an der Hoteltür ab, zum Beispiel im Hotel Bayerischer Hof, im Mandarin Oriental Munich oder im The Charles Hotel Munich.</p>
+-              <p>Ein privater Fahrer in München lässt Sie die Stadt in Ihrem eigenen Tempo erleben, etwa den Viktualienmarkt oder die Frauenkirche München. Auch Tagesausflüge zu Schloss Neuschwanstein oder in die Altstadt von Salzburg sind möglich. Familien reisen bei uns mit Platz für Gepäck und Kindersitze. Wenn Sie eine <a href="/limousine-mieten-munchen/">Limousine in München mieten</a> möchten, stehen Ihnen verschiedene Mercedes-Modelle zur Verfügung. Bei Fernfahrten bleibt ein Fahrer die ganze Zeit bei Ihnen.</p>
++              <p>Ein <a href="/privater-fahrer-munchen/">privater Fahrer in München</a> lässt Sie die Stadt in Ihrem eigenen Tempo erleben, etwa den Viktualienmarkt oder die Frauenkirche München. Auch Tagesausflüge zu Schloss Neuschwanstein oder in die Altstadt von Salzburg sind möglich. Familien reisen bei uns mit Platz für Gepäck und Kindersitze. Wenn Sie eine <a href="/limousine-mieten-munchen/">Limousine in München mieten</a> möchten, stehen Ihnen verschiedene Mercedes-Modelle zur Verfügung. Bei Fernfahrten bleibt ein Fahrer die ganze Zeit bei Ihnen.</p>
+             </div>
+           </article>
+           <article className="service-editorial-panel service-editorial-event">
+
+--- a/components/ui.tsx
++++ b/components/ui.tsx
+@@ -8,8 +8,8 @@
+ export function Arrow({diagonal=false}:{diagonal?:boolean}) {return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">{diagonal?<path d="M6 18 18 6M6 6h12v12"/>:<path d="M4 12h15m-6-6 6 6-6 6"/>}</svg>}
+ export function Icon({type='route'}:{type?:string}) {return <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{type==='plane'?<path d="m3 13 7 1 6 7 2-1-3-8 6-6c2-2 0-4-2-2l-6 6-8-3-1 2 7 6-1 7"/>:type==='clock'?<><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></>:type==='case'?<><rect x="3" y="7" width="18" height="14" rx="1"/><path d="M8 7V3h8v4M3 12h18M10 12v3h4v-3"/></>:<><circle cx="6" cy="5" r="2"/><circle cx="18" cy="19" r="2"/><path d="M6 7v7a4 4 0 0 0 4 4h6M8 5h6a4 4 0 0 1 0 8h-3"/></>}</svg>}
+ export function Logo(){return <span className="logo"><svg viewBox="0 0 46 42" width="42" height="40" aria-hidden="true"><g fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 33V10l10 12 10-12v23"/><path d="M24 16v17h10" stroke="#b9a07b" strokeWidth="2"/><path d="M42 14c-3-3-8-2-8 3 0 5 9 4 9 9 0 5-5 6-9 4" stroke="#b9a07b" strokeWidth="1.8"/></g><path d="M2 39h42" stroke="#b9a07b" strokeWidth="2" strokeLinecap="round"/></svg><span>MUNICH <b>LIMO SERVICE</b><small>EXECUTIVE CHAUFFEUR SERVICE</small></span></span>}
+-export function Header(){return <StickyHeader logo={<Logo/>} serviceItems={services.map(({name,slug})=>({name,slug}))}/>}
+-export function Footer(){return <footer className="footer"><div className="footer-top"><div><Link href="/" title="Startseite"><Logo/></Link><p>Ihr Weg. Unser Anspruch.<br/>Chauffeurservice in München und darüber hinaus.</p><a className="button button-call" href={`tel:${business.phoneInternational}`}>{business.phoneDisplay} <Arrow diagonal/></a><address className="footer-address">{business.name} · {business.legalName}<br/>{business.street}<br/>{business.postalCode} {business.locality}<br/><a href={`mailto:${business.email}`}>{business.email}</a><br/><a href={googleDirectionsUrl} target="_blank" rel="noopener noreferrer">Route auf Google Maps</a></address><div className="footer-actions"><a className="footer-whatsapp" href={whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp schreiben <WhatsAppIcon/></a></div></div><div><span className="eyebrow">ENTDECKEN</span><Link href="/limousinenservice-flughafen-munchen/">Flughafentransfer</Link><Link href="/fuhrpark/">Flotte</Link><Link href="/book-online/">Online buchen</Link><Link href="/ueber-uns/">Über Munich Limo Service</Link><Link href="/blog/">Blog</Link><Link href="/kontakt/">Kontakt &amp; Anfrage</Link><a href={googlePlaceUrl} target="_blank" rel="noopener noreferrer">Google-Bewertungen</a><a href={googleWriteReviewUrl} target="_blank" rel="noopener noreferrer">Bewertung schreiben</a></div><div className="footer-services"><span className="eyebrow">UNSERE LEISTUNGEN</span>{services.map(service=><Link href={`/${service.slug}/`} key={service.slug}>{service.name}</Link>)}</div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} {business.legalName} · Munich Limo Service</span><div><Link href="/agb/">AGB</Link><Link href="/impressum/">Impressum</Link><Link href="/datenschutz/">Datenschutz</Link></div><a className="developer-credit" href="https://techsoftsystem.com/" target="_blank" rel="noopener noreferrer">Developed by TechSoftSystem</a></div></footer>}
++export function Header(){return <StickyHeader logo={<Logo/>} serviceItems={[...services.map(({name,slug})=>({name,slug})), {name:'Privater Fahrer',slug:'privater-fahrer-munchen'}]}/>}
++export function Footer(){return <footer className="footer"><div className="footer-top"><div><Link href="/" title="Startseite"><Logo/></Link><p>Ihr Weg. Unser Anspruch.<br/>Chauffeurservice in München und darüber hinaus.</p><a className="button button-call" href={`tel:${business.phoneInternational}`}>{business.phoneDisplay} <Arrow diagonal/></a><address className="footer-address">{business.name} · {business.legalName}<br/>{business.street}<br/>{business.postalCode} {business.locality}<br/><a href={`mailto:${business.email}`}>{business.email}</a><br/><a href={googleDirectionsUrl} target="_blank" rel="noopener noreferrer">Route auf Google Maps</a></address><div className="footer-actions"><a className="footer-whatsapp" href={whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp schreiben <WhatsAppIcon/></a></div></div><div><span className="eyebrow">ENTDECKEN</span><Link href="/limousinenservice-flughafen-munchen/">Flughafentransfer</Link><Link href="/fuhrpark/">Flotte</Link><Link href="/book-online/">Online buchen</Link><Link href="/ueber-uns/">Über Munich Limo Service</Link><Link href="/privater-fahrer-munchen/">Privater Fahrer</Link><Link href="/blog/">Blog</Link><Link href="/kontakt/">Kontakt &amp; Anfrage</Link><a href={googlePlaceUrl} target="_blank" rel="noopener noreferrer">Google-Bewertungen</a><a href={googleWriteReviewUrl} target="_blank" rel="noopener noreferrer">Bewertung schreiben</a></div><div className="footer-services"><span className="eyebrow">UNSERE LEISTUNGEN</span>{services.map(service=><Link href={`/${service.slug}/`} key={service.slug}>{service.name}</Link>)}</div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} {business.legalName} · Munich Limo Service</span><div><Link href="/agb/">AGB</Link><Link href="/impressum/">Impressum</Link><Link href="/datenschutz/">Datenschutz</Link></div><a className="developer-credit" href="https://techsoftsystem.com/" target="_blank" rel="noopener noreferrer">Developed by TechSoftSystem</a></div></footer>}
+ export function Breadcrumbs({name}:{name:string}){return <nav className="breadcrumbs" aria-label="Brotkrumennavigation"><Link href="/">Startseite</Link><span aria-hidden="true">/</span><span aria-current="page">{name}</span></nav>}
+ export function FAQ({items, heading}:{items:[string,string][]; heading?:ReactNode}){return <section id="faq" aria-labelledby="faq-heading" className="section faq"><div><p className="eyebrow">GUT ZU WISSEN</p><h2 id="faq-heading">{heading ?? <>Ihre Fragen.<br/><em>Klare Antworten.</em></>}</h2><p>Weitere Fragen? Wir stimmen die Details Ihrer Fahrt persönlich mit Ihnen ab.</p></div><div>{items.map(([q,a])=><details key={q}><summary><h3>{q}</h3><span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div></section>}
+ export function CTA({children}:{children?:ReactNode} = {}){return <section className="cta"><p className="eyebrow">DIE NÄCHSTE FAHRT BEGINNT HIER</p><h2>Wohin darf es<br/><em>für Sie gehen?</em></h2>{children}<div className="actions"><Link className="button" href="/kontakt/#anfrage">Fahrt anfragen <Arrow diagonal/></Link><a className="button button-whatsapp" href={whatsappUrl} target="_blank" rel="noopener noreferrer">Per WhatsApp anfragen <WhatsAppIcon/></a></div></section>}
+
+--- a/scripts/qa.mjs
++++ b/scripts/qa.mjs
+@@ -50,7 +50,7 @@
+ assert(services.length === 6, `Expected 6 services, found ${services.length}`);
+ assert(vehicles.length === 5, `Expected 5 fleet vehicles, found ${vehicles.length}`);
+ assert(posts.length === 23, `Expected 23 blog posts, found ${posts.length}`);
+-assert(redirects.length === 174, `Expected 174 redirects, found ${redirects.length}`);
++assert(redirects.length === 173, `Expected 173 redirects, found ${redirects.length}`);
+ 
+ const legalRoutes = ['/impressum/', '/datenschutz/', '/agb/'];
+ const blogPages = Math.max(1, Math.ceil(posts.length / 9));
+@@ -62,6 +62,7 @@
+   ...vehicles.map(slug => `/fuhrpark/${slug}/`),
+   '/ueber-uns/',
+   '/kontakt/',
++  '/privater-fahrer-munchen/',
+   ...legalRoutes,
+   '/blog/',
+   ...Array.from({ length: Math.max(0, blogPages - 1) }, (_, index) => `/blog/seite/${index + 2}/`),
+@@ -73,10 +74,11 @@
+   ...vehicles.map(slug => [`/fuhrpark/${slug}/`, 'fleet-detail']),
+   ...legalRoutes.map(route => [route, 'legal']),
+   ...posts.map(post => [`/blog/${post.slug}/`, 'blog-post']),
++  ['/privater-fahrer-munchen/', 'service'],
+ ]);
+ assert(new Set(canonicalRoutes).size === canonicalRoutes.length, 'Duplicate canonical route in inventory');
+-assert(canonicalRoutes.length === 45, `Expected 45 canonical routes, found ${canonicalRoutes.length}`);
+-assert(indexableRoutes.length === 42, `Expected 42 indexable routes, found ${indexableRoutes.length}`);
++assert(canonicalRoutes.length === 46, `Expected 46 canonical routes, found ${canonicalRoutes.length}`);
++assert(indexableRoutes.length === 43, `Expected 43 indexable routes, found ${indexableRoutes.length}`);
+ const redirectSources = new Set(redirects.map(item => item.source));
+ assert(redirectSources.size === redirects.length, 'Duplicate redirect source');
+ assert(!canonicalRoutes.some(route => redirectSources.has(route)), 'A canonical route is also a redirect source');
+@@ -126,13 +128,6 @@
+     results.redirects.passed += 1;
+   }
+   results.redirects.checked = redirects.length;
+-  const privateRedirect = await raw('/privater-fahrer-munchen/');
+-  assert(privateRedirect.status() === 301, `Private driver redirect: expected 301, got ${privateRedirect.status()}`);
+-  assert(
+-    new URL(pathOf(privateRedirect.headers()['location'], '/privater-fahrer-munchen/'), base).pathname === '/limousine-mieten-munchen/',
+-    'Private driver redirect must point to /limousine-mieten-munchen/',
+-  );
+-  results.redirects.productionDestination = privateRedirect.headers()['location'] || null;
+ 
+   // 3. Robots and sitemap consistency (gated preview vs production-index mode).
+   console.log('Checking robots.txt and sitemap.xml consistency...');
+@@ -168,7 +163,7 @@
+     assert(indexableRoutes.every(route => sitemapPaths.includes(route)), 'Sitemap is missing an indexable canonical route');
+     assert(sitemapPaths.includes('/book-online/'), 'Sitemap must include /book-online/');
+     assert(!legalRoutes.some(route => sitemapPaths.includes(route)), 'Sitemap must exclude legal pages');
+-    assert(!sitemapPaths.includes('/privater-fahrer-munchen/'), 'Sitemap must exclude the redirected private driver route');
++    assert(sitemapPaths.includes('/privater-fahrer-munchen/'), 'Sitemap must include /privater-fahrer-munchen/');
+     assert(lastmods.length === posts.length, `Sitemap lastmod count ${lastmods.length}, expected ${posts.length}`);
+     results.sitemap.siteOrigin = siteOrigin;
+   }
+@@ -458,7 +453,7 @@
+   const menuButton = functionalPage.getByRole('button', { name: 'Navigation öffnen' });
+   await menuButton.click();
+   assert(await functionalPage.locator('#mobile-site-menu').isVisible(), 'Mobile menu did not open');
+-  assert((await functionalPage.locator('#mobile-site-menu a').count()) === 12, 'Mobile menu must contain 12 links');
++  assert((await functionalPage.locator('#mobile-site-menu a').count()) === 13, 'Mobile menu must contain 13 links');
+   await functionalPage.keyboard.press('Escape');
+   assert((await functionalPage.locator('#mobile-site-menu').count()) === 0, 'Mobile menu did not close on Escape');
+   assert(await menuButton.evaluate(node => node === document.activeElement), 'Mobile menu focus did not return');
+

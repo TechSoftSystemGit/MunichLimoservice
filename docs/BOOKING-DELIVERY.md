@@ -19,7 +19,7 @@ Documentation: https://www.twilio.com/docs/whatsapp/tutorial/send-whatsapp-notif
 Create a German utility template with these exact numbered variables and matching static labels (submit to the provider for approval):
 
 ```text
-MRD Drive – Neue Fahrtanfrage
+Munich Limo Service – Neue Fahrtanfrage
 Referenz: {{1}}
 
 REISEDETAILS

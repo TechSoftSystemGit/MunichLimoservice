@@ -1,0 +1,5594 @@
+{
+  "base": "http://127.0.0.1:3001",
+  "generatedAt": "2026-12-18T11:50:01.927Z",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "Limousinenservice | Munich Limo Service",
+      "titleLen": 39,
+      "desc": "Limousinenservice und Chauffeurservice in München: Flughafentransfers, Businessfahrten und individuelle Routen. Fragen Sie Ihre Fahrt persönlich an.",
+      "descLen": 148,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Limousinenservice München"
+      ],
+      "h2Count": 14,
+      "firstH2": [
+        "Ihre Fahrt direkt online buchen",
+        "Was Fahrgäste über uns sagen",
+        "Ihr Chauffeurservice in München"
+      ],
+      "ogTitle": "Limousinenservice | Munich Limo Service",
+      "ogDesc": "Limousinenservice und Chauffeurservice in München und darüber hinaus: Flughafentransfers, Businessfahrten und individuelle Routen. Fragen Sie Ihre Fahrt persönlich bei Munich Limo Service an.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage",
+            "FAQPage",
+            "Question",
+            "Answer"
+          ]
+        }
+      ],
+      "imgCount": 4,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/limousinenservice-flughafen-munchen/",
+      "status": 200,
+      "title": "Limousinenservice Flughafen München | 24/7 Transfer",
+      "titleLen": 51,
+      "desc": "Buchen Sie Ihren Limousinenservice Flughafen München mit erfahrenen Chauffeuren, Mercedes-Flotte, Flugüberwachung und Meet & Greet. Rund um die Uhr.",
+      "descLen": 148,
+      "canonical": "https://munichlimoservice.com/limousinenservice-flughafen-munchen/",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Limousinenservice Flughafen München – Exklusiver Flughafentransfer"
+      ],
+      "h2Count": 11,
+      "firstH2": [
+        "Flughafentransfer online buchen",
+        "Was Fahrgäste über uns sagen",
+        "Premium Limousinenservice für den Flughafen München"
+      ],
+      "ogTitle": "Limousinenservice Flughafen München | 24/7 Transfer",
+      "ogDesc": "Buchen Sie Ihren Limousinenservice Flughafen München mit erfahrenen Chauffeuren, Mercedes-Flotte, Flugüberwachung und Meet & Greet. Rund um die Uhr.",
+      "ogUrl": "https://munichlimoservice.com/limousinenservice-flughafen-munchen/",
+      "ogImage": "https://munichlimoservice.com/images/service-chauffeur.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/service-chauffeur.webp",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "WebPage",
+            "Service",
+            "City"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/business-chauffeur-munchen/",
+      "status": 200,
+      "title": "Business Chauffeur München | Executive & VIP Service",
+      "titleLen": 52,
+      "desc": "Ihr Business Chauffeur München für Geschäftsreisen, Meetings und Messen. Exklusiver Executive- und VIP-Chauffeurservice mit Mercedes-Flotte.",
+      "descLen": 140,
+      "canonical": "https://munichlimoservice.com/business-chauffeur-munchen/",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Business Chauffeur München – Exklusiver Chauffeurservice für Geschäftsreisen"
+      ],
+      "h2Count": 12,
+      "firstH2": [
+        "Geschäftsfahrt online buchen",
+        "Was Fahrgäste über uns sagen",
+        "Unsere Business-Chauffeurservices in München"
+      ],
+      "ogTitle": "Business Chauffeur München | Executive & VIP Service",
+      "ogDesc": "Ihr Business Chauffeur München für Geschäftsreisen, Meetings und Messen. Exklusiver Executive- und VIP-Chauffeurservice mit Mercedes-Flotte.",
+      "ogUrl": "https://munichlimoservice.com/business-chauffeur-munchen/",
+      "ogImage": "https://munichlimoservice.com/images/service-business.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/service-business.webp",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "WebPage",
+            "Service",
+            "City",
+            "AdministrativeArea"
+          ]
+        }
+      ],
+      "imgCount": 6,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/chauffeurservice-stundenweise-munchen/",
+      "status": 200,
+      "title": "Chauffeurservice stundenweise München | Flexibel buchen",
+      "titleLen": 55,
+      "desc": "Buchen Sie Ihren Chauffeurservice stundenweise in München. Individuelle Fahrten, flexible Zwischenstopps und komfortable Mercedes-Fahrzeuge. Jetzt anfragen.",
+      "descLen": 156,
+      "canonical": "https://munichlimoservice.com/chauffeurservice-stundenweise-munchen/",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Chauffeurservice stundenweise München"
+      ],
+      "h2Count": 14,
+      "firstH2": [
+        "Ihren Tag vorbereiten.",
+        "Stundenweise Fahrt online buchen",
+        "Was Fahrgäste über uns sagen"
+      ],
+      "ogTitle": "Chauffeurservice stundenweise München | Flexibel buchen",
+      "ogDesc": "Buchen Sie Ihren Chauffeurservice stundenweise in München. Individuelle Fahrten, flexible Zwischenstopps und komfortable Mercedes-Fahrzeuge. Jetzt anfragen.",
+      "ogUrl": "https://munichlimoservice.com/chauffeurservice-stundenweise-munchen/",
+      "ogImage": "https://munichlimoservice.com/images/service-hourly.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/service-hourly.webp",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "WebPage",
+            "Service",
+            "City",
+            "AdministrativeArea"
+          ]
+        }
+      ],
+      "imgCount": 2,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/limousine-mieten-munchen/",
+      "status": 200,
+      "title": "Limousine mieten München | Luxus mit Chauffeur",
+      "titleLen": 46,
+      "desc": "Limousine mieten in München mit professionellem Chauffeur. Entdecken Sie unsere Mercedes-Flotte für Geschäftsreisen, Hochzeiten und private Anlässe.",
+      "descLen": 148,
+      "canonical": "https://munichlimoservice.com/limousine-mieten-munchen/",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Limousine mieten München – Exklusiver Chauffeurservice für jeden Anlass"
+      ],
+      "h2Count": 14,
+      "firstH2": [
+        "Welche Fahrt planen Sie?",
+        "Limousine online reservieren",
+        "Was Fahrgäste über uns sagen"
+      ],
+      "ogTitle": "Limousine mieten München | Luxus mit Chauffeur",
+      "ogDesc": "Limousine mieten in München mit professionellem Chauffeur. Entdecken Sie unsere Mercedes-Flotte für Geschäftsreisen, Hochzeiten und private Anlässe.",
+      "ogUrl": "https://munichlimoservice.com/limousine-mieten-munchen/",
+      "ogImage": "https://munichlimoservice.com/images/hero-first-class.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/hero-first-class.webp",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "WebPage",
+            "Service",
+            "City",
+            "AdministrativeArea"
+          ]
+        }
+      ],
+      "imgCount": 4,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/limousinenservice-munchen-salzburg/",
+      "status": 200,
+      "title": "Limousinenservice München Salzburg | Privater Chauffeur",
+      "titleLen": 55,
+      "desc": "Privater Limousinenservice von München nach Salzburg und zurück. Reisen Sie mit erfahrenen Chauffeuren und komfortablen Mercedes-Fahrzeugen. Jetzt anfragen.",
+      "descLen": 156,
+      "canonical": "https://munichlimoservice.com/limousinenservice-munchen-salzburg/",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Limousinenservice München Salzburg"
+      ],
+      "h2Count": 14,
+      "firstH2": [
+        "München – Salzburg online buchen",
+        "Was Fahrgäste über uns sagen",
+        "Von München nach Salzburg in drei Etappen"
+      ],
+      "ogTitle": "Limousinenservice München Salzburg | Privater Chauffeur",
+      "ogDesc": "Privater Limousinenservice von München nach Salzburg und zurück. Reisen Sie mit erfahrenen Chauffeuren und komfortablen Mercedes-Fahrzeugen. Jetzt anfragen.",
+      "ogUrl": "https://munichlimoservice.com/limousinenservice-munchen-salzburg/",
+      "ogImage": "https://munichlimoservice.com/images/hero-first-class.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/hero-first-class.webp",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "WebPage",
+            "Service",
+            "City",
+            "AdministrativeArea"
+          ]
+        }
+      ],
+      "imgCount": 4,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/event-chauffeur-munchen/",
+      "status": 200,
+      "title": "Event Chauffeur München | Business, Hochzeit & VIP",
+      "titleLen": 50,
+      "desc": "Event Chauffeur München für Hochzeiten, Messen, Galas und VIP-Veranstaltungen. Entdecken Sie unseren professionellen Chauffeurservice in München.",
+      "descLen": 145,
+      "canonical": "https://munichlimoservice.com/event-chauffeur-munchen/",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Event ChauffeurMünchen"
+      ],
+      "h2Count": 15,
+      "firstH2": [
+        "Eventfahrt online buchen",
+        "Was Fahrgäste über uns sagen",
+        "Fünf Anlässe, ein Anspruch"
+      ],
+      "ogTitle": "Event Chauffeur München | Business, Hochzeit & VIP",
+      "ogDesc": "Event Chauffeur München für Hochzeiten, Messen, Galas und VIP-Veranstaltungen. Entdecken Sie unseren professionellen Chauffeurservice in München.",
+      "ogUrl": "https://munichlimoservice.com/event-chauffeur-munchen/",
+      "ogImage": "https://munichlimoservice.com/images/og-event-chauffeur.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/og-event-chauffeur.webp",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "WebPage",
+            "Service",
+            "City",
+            "AdministrativeArea",
+            "Country"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/book-online/",
+      "status": 200,
+      "title": "Online buchen | Munich Limo Service",
+      "titleLen": 35,
+      "desc": "Buchen Sie Ihre Fahrt mit Munich Limo Service online über das Buchungssystem von ETO oder fragen Sie telefonisch und per Formular an.",
+      "descLen": 133,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Ihre Fahrt.In wenigen Schritten."
+      ],
+      "h2Count": 4,
+      "firstH2": [
+        "Fahrt beschreiben",
+        "Verfügbarkeit prüfen",
+        "Bestätigung erhalten"
+      ],
+      "ogTitle": "Online buchen | Munich Limo Service",
+      "ogDesc": "Buchen Sie Ihre Fahrt mit Munich Limo Service online über das Buchungssystem von ETO oder fragen Sie telefonisch und per Formular an.",
+      "ogUrl": "",
+      "ogImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "jsonLd": [],
+      "imgCount": 0,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/fuhrpark/",
+      "status": 200,
+      "title": "Flotte München | Munich Limo Service",
+      "titleLen": 36,
+      "desc": "Entdecken Sie die Flotte für Chauffeurfahrten in München. Vergleichen Sie illustrative Modellbeispiele und informieren Sie sich über Ihre Wunschklasse.",
+      "descLen": 151,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Der passende Rahmen für Ihre Reise."
+      ],
+      "h2Count": 2,
+      "firstH2": [
+        "Für jeden Reiseanlass die passende Anfrage.",
+        "Wohin darf esfür Sie gehen?"
+      ],
+      "ogTitle": "Flotte München | Munich Limo Service",
+      "ogDesc": "Entdecken Sie die Flotte für Chauffeurfahrten in München. Vergleichen Sie illustrative Modellbeispiele und informieren Sie sich über Ihre Wunschklasse.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 1,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/fuhrpark/business-class/",
+      "status": 200,
+      "title": "Business Class München | Flotte | Munich Limo Service",
+      "titleLen": 53,
+      "desc": "Business Class für Ihre Chauffeurfahrt in München: Mercedes-Benz E-Klasse oder vergleichbar. Illustrative Ansichten und persönliche Anfrage.",
+      "descLen": 140,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Business Class"
+      ],
+      "h2Count": 5,
+      "firstH2": [
+        "Ihre Reise.Ihre Klasse.",
+        "Was Ihre Fahrtfür Sie passend macht.",
+        "Other Fleet"
+      ],
+      "ogTitle": "Business Class München | Flotte | Munich Limo Service",
+      "ogDesc": "Business Class für Ihre Chauffeurfahrt in München: Mercedes-Benz E-Klasse oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 28,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/",
+        "/fuhrpark/",
+        "/fuhrpark/business-class/",
+        "/fuhrpark/first-class/",
+        "/fuhrpark/electric-premium/",
+        "/fuhrpark/business-van/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/fuhrpark/first-class/",
+      "status": 200,
+      "title": "First Class München | Flotte | Munich Limo Service",
+      "titleLen": 50,
+      "desc": "First Class für Ihre Chauffeurfahrt in München: Mercedes-Benz S-Klasse oder vergleichbar. Illustrative Ansichten und persönliche Anfrage.",
+      "descLen": 137,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "First Class"
+      ],
+      "h2Count": 5,
+      "firstH2": [
+        "Ihre Reise.Ihre Klasse.",
+        "Was Ihre Fahrtfür Sie passend macht.",
+        "Other Fleet"
+      ],
+      "ogTitle": "First Class München | Flotte | Munich Limo Service",
+      "ogDesc": "First Class für Ihre Chauffeurfahrt in München: Mercedes-Benz S-Klasse oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 28,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/",
+        "/fuhrpark/",
+        "/fuhrpark/business-class/",
+        "/fuhrpark/first-class/",
+        "/fuhrpark/electric-premium/",
+        "/fuhrpark/business-van/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/fuhrpark/electric-premium/",
+      "status": 200,
+      "title": "Electric Premium München | Flotte | Munich Limo Service",
+      "titleLen": 55,
+      "desc": "Electric Premium für Ihre Chauffeurfahrt in München: Mercedes-Benz EQS oder vergleichbar. Illustrative Ansichten und persönliche Anfrage.",
+      "descLen": 137,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Electric Premium"
+      ],
+      "h2Count": 5,
+      "firstH2": [
+        "Ihre Reise.Ihre Klasse.",
+        "Was Ihre Fahrtfür Sie passend macht.",
+        "Other Fleet"
+      ],
+      "ogTitle": "Electric Premium München | Flotte | Munich Limo Service",
+      "ogDesc": "Electric Premium für Ihre Chauffeurfahrt in München: Mercedes-Benz EQS oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 28,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/",
+        "/fuhrpark/",
+        "/fuhrpark/business-class/",
+        "/fuhrpark/first-class/",
+        "/fuhrpark/electric-premium/",
+        "/fuhrpark/business-van/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/fuhrpark/business-van/",
+      "status": 200,
+      "title": "Business Van München | Flotte | Munich Limo Service",
+      "titleLen": 51,
+      "desc": "Business Van für Ihre Chauffeurfahrt in München: Mercedes-Benz V-Klasse oder vergleichbar. Illustrative Ansichten und persönliche Anfrage.",
+      "descLen": 138,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Business Van"
+      ],
+      "h2Count": 5,
+      "firstH2": [
+        "Ihre Reise.Ihre Klasse.",
+        "Was Ihre Fahrtfür Sie passend macht.",
+        "Other Fleet"
+      ],
+      "ogTitle": "Business Van München | Flotte | Munich Limo Service",
+      "ogDesc": "Business Van für Ihre Chauffeurfahrt in München: Mercedes-Benz V-Klasse oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 28,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/",
+        "/fuhrpark/",
+        "/fuhrpark/business-class/",
+        "/fuhrpark/first-class/",
+        "/fuhrpark/electric-premium/",
+        "/fuhrpark/business-van/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/fuhrpark/group-van/",
+      "status": 200,
+      "title": "Group Van München | Flotte | Munich Limo Service",
+      "titleLen": 48,
+      "desc": "Group Van für Ihre Chauffeurfahrt in München: Mercedes-Benz Sprinter oder vergleichbar. Illustrative Ansichten und persönliche Anfrage.",
+      "descLen": 135,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Group Van"
+      ],
+      "h2Count": 5,
+      "firstH2": [
+        "Ihre Reise.Ihre Klasse.",
+        "Was Ihre Fahrtfür Sie passend macht.",
+        "Other Fleet"
+      ],
+      "ogTitle": "Group Van München | Flotte | Munich Limo Service",
+      "ogDesc": "Group Van für Ihre Chauffeurfahrt in München: Mercedes-Benz Sprinter oder vergleichbar. Entdecken Sie illustrative Ansichten und fragen Sie die Klasse persönlich an.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 28,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/",
+        "/fuhrpark/",
+        "/fuhrpark/business-class/",
+        "/fuhrpark/first-class/",
+        "/fuhrpark/electric-premium/",
+        "/fuhrpark/business-van/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/ueber-uns/",
+      "status": 200,
+      "title": "Über uns | Munich Limo Service",
+      "titleLen": 30,
+      "desc": "Lernen Sie Munich Limo Service kennen: Chauffeur- und Transferanfragen mit persönlicher Abstimmung. Für Geschäftsreisen, private Wege und besondere Anlässe.",
+      "descLen": 156,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Persönlich unterwegs. Mit Munich Limo Service."
+      ],
+      "h2Count": 3,
+      "firstH2": [
+        "Aufmerksamkeit beginntvor der Abfahrt.",
+        "Ihr Weg zur nächsten Fahrt.",
+        "Wohin darf esfür Sie gehen?"
+      ],
+      "ogTitle": "Über uns | Munich Limo Service",
+      "ogDesc": "Lernen Sie Munich Limo Service kennen: Chauffeur- und Transferanfragen mit persönlicher Abstimmung. Für Geschäftsreisen, private Wege und besondere Anlässe.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "AboutPage"
+          ]
+        }
+      ],
+      "imgCount": 0,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/kontakt/",
+      "status": 200,
+      "title": "Kontakt | Munich Limo Service",
+      "titleLen": 29,
+      "desc": "Kontaktieren Sie Munich Limo Service. Fragen Sie Ihren Chauffeurservice, Flughafentransfer oder eine individuelle Fahrt mit Ihren Reisedaten an.",
+      "descLen": 144,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Kontakt. Ihre Fahrt beginnt hier."
+      ],
+      "h2Count": 2,
+      "firstH2": [
+        "Wir freuen unsauf Ihre Pläne.",
+        "Fahrt anfragen."
+      ],
+      "ogTitle": "Kontakt | Munich Limo Service",
+      "ogDesc": "Kontaktieren Sie Munich Limo Service. Fragen Sie Ihren Chauffeurservice, Flughafentransfer oder eine individuelle Fahrt mit Ihren Reisedaten an.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "ContactPage"
+          ]
+        }
+      ],
+      "imgCount": 0,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/impressum/",
+      "status": 200,
+      "title": "Impressum | Munich Limo Service",
+      "titleLen": 31,
+      "desc": "Anbieterinformationen und Unternehmensangaben für Munich Limo Service.",
+      "descLen": 70,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Impressum"
+      ],
+      "h2Count": 1,
+      "firstH2": [
+        "Impressum"
+      ],
+      "ogTitle": "Impressum | Munich Limo Service",
+      "ogDesc": "Anbieterinformationen und Unternehmensangaben für Munich Limo Service.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 0,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/datenschutz/",
+      "status": 200,
+      "title": "Datenschutz | Munich Limo Service",
+      "titleLen": 33,
+      "desc": "Informationen zur Verarbeitung personenbezogener Daten bei Munich Limo Service.",
+      "descLen": 79,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Datenschutzhinweise"
+      ],
+      "h2Count": 22,
+      "firstH2": [
+        "Datenschutzerklärung",
+        "1. Datenschutz auf einen Blick",
+        "2. Allgemeine Rechtsgrundlagen"
+      ],
+      "ogTitle": "Datenschutz | Munich Limo Service",
+      "ogDesc": "Informationen zur Verarbeitung personenbezogener Daten bei Munich Limo Service.",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Organization",
+            "LocalBusiness",
+            "PostalAddress",
+            "City",
+            "WebSite",
+            "WebPage"
+          ]
+        }
+      ],
+      "imgCount": 0,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/agb/",
+      "status": 200,
+      "title": "Allgemeine Geschäftsbedingungen | Munich Limo Service",
+      "titleLen": 53,
+      "desc": "Allgemeine Geschäftsbedingungen der HeyDriver GmbH für Personenbeförderung, Flughafentransfers und Chauffeurservice.",
+      "descLen": 116,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Allgemeine Geschäftsbedingungen"
+      ],
+      "h2Count": 37,
+      "firstH2": [
+        "Anbieter und Vertragspartner",
+        "1. Geltungsbereich",
+        "2. Leistungen"
+      ],
+      "ogTitle": "Allgemeine Geschäftsbedingungen | Munich Limo Service",
+      "ogDesc": "Allgemeine Geschäftsbedingungen der HeyDriver GmbH für Personenbeförderung, Flughafentransfers und Chauffeurservice.",
+      "ogUrl": "",
+      "ogImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "jsonLd": [],
+      "imgCount": 0,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/",
+      "status": 200,
+      "title": "Blog | Munich Limo Service",
+      "titleLen": 26,
+      "desc": "Der Blog von Munich Limo Service: Hinweise zu Flughafentransfers, Businessfahrten, Anlässen und Limousinenservice in München.",
+      "descLen": 125,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "München lesen. Entspannt ankommen."
+      ],
+      "h2Count": 2,
+      "firstH2": [
+        "Chauffeurservice Wartezeit",
+        "Alle Beiträge"
+      ],
+      "ogTitle": "Blog | Munich Limo Service",
+      "ogDesc": "Der Blog von Munich Limo Service: Hinweise zu Flughafentransfers, Businessfahrten, Anlässen und Limousinenservice in München.",
+      "ogUrl": "",
+      "ogImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "Blog",
+            "Organization"
+          ]
+        }
+      ],
+      "imgCount": 9,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 45,
+      "inboundSources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/",
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/",
+        "/limousinenservice-munchen-salzburg/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/seite/2/",
+      "status": 200,
+      "title": "Blog – Seite 2 | Munich Limo Service",
+      "titleLen": 36,
+      "desc": "Weitere Beiträge aus dem Journal von Munich Limo Service – Seite 2.",
+      "descLen": 67,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "München lesen. Entspannt ankommen."
+      ],
+      "h2Count": 1,
+      "firstH2": [
+        "Seite 2"
+      ],
+      "ogTitle": "Blog – Seite 2 | Munich Limo Service",
+      "ogDesc": "Weitere Beiträge aus dem Journal von Munich Limo Service – Seite 2.",
+      "ogUrl": "",
+      "ogImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "jsonLd": [],
+      "imgCount": 9,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 3,
+      "inboundSources": [
+        "/blog/",
+        "/blog/seite/2/",
+        "/blog/seite/3/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/seite/3/",
+      "status": 200,
+      "title": "Blog – Seite 3 | Munich Limo Service",
+      "titleLen": 36,
+      "desc": "Weitere Beiträge aus dem Journal von Munich Limo Service – Seite 3.",
+      "descLen": 67,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "München lesen. Entspannt ankommen."
+      ],
+      "h2Count": 1,
+      "firstH2": [
+        "Seite 3"
+      ],
+      "ogTitle": "Blog – Seite 3 | Munich Limo Service",
+      "ogDesc": "Weitere Beiträge aus dem Journal von Munich Limo Service – Seite 3.",
+      "ogUrl": "",
+      "ogImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "ogType": "website",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "https://munichlimoservice.com/images/chauffeur-munich-studio.webp",
+      "jsonLd": [],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 3,
+      "inboundSources": [
+        "/blog/",
+        "/blog/seite/2/",
+        "/blog/seite/3/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/chauffeurservice-wartezeit/",
+      "status": 200,
+      "title": "Chauffeurservice Wartezeit | Munich Limo Service",
+      "titleLen": 48,
+      "desc": "Wie funktionieren Wartezeiten bei einem Chauffeurservice? Wartezeit ist die Zeit, in der der Fahrer für Sie bereitsteht, ohne zu fahren. Wie sie berechnet wird, ist von Anbieter zu Anbieter verschieden. Manche rechnen eine…",
+      "descLen": 223,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Chauffeurservice Wartezeit"
+      ],
+      "h2Count": 16,
+      "firstH2": [
+        "Was bedeutet Wartezeit überhaupt?",
+        "Warum Wartezeit etwas kostet",
+        "Zwei Wege der Abrechnung"
+      ],
+      "ogTitle": "Chauffeurservice Wartezeit | Munich Limo Service",
+      "ogDesc": "Wie funktionieren Wartezeiten bei einem Chauffeurservice? Wartezeit ist die Zeit, in der der Fahrer für Sie bereitsteht, ohne zu fahren. Wie sie berechnet wird, ist von Anbieter zu Anbieter verschieden. Manche rechnen eine…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 7,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 13,
+      "inboundSources": [
+        "/blog/",
+        "/blog/chauffeurservice-wartezeit/",
+        "/blog/fahrservice-fur-mehrere-termine/",
+        "/blog/chauffeur-stundenbuchung/",
+        "/blog/chauffeur-auf-stundenbasis/",
+        "/blog/chauffeur-kosten-pro-stunde/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/fahrservice-fur-mehrere-termine/",
+      "status": 200,
+      "title": "Fahrservice für mehrere Termine | Munich Limo Service",
+      "titleLen": 53,
+      "desc": "Mehrere Termine in München: So planen Sie Ihre Fahrten effizient Wer mehrere Termine an einem Tag hat, sollte die Orte in einer sinnvollen Reihenfolge ordnen, genug Pufferzeit einplanen und die Fahrten mit dem Fahrer vorher…",
+      "descLen": 224,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Fahrservice für mehrere Termine"
+      ],
+      "h2Count": 12,
+      "firstH2": [
+        "Warum Planung so viel ausmacht",
+        "So organisieren Sie Ihren Tag Schritt für Schritt",
+        "Den Fahrer früh informieren"
+      ],
+      "ogTitle": "Fahrservice für mehrere Termine | Munich Limo Service",
+      "ogDesc": "Mehrere Termine in München: So planen Sie Ihre Fahrten effizient Wer mehrere Termine an einem Tag hat, sollte die Orte in einer sinnvollen Reihenfolge ordnen, genug Pufferzeit einplanen und die Fahrten mit dem Fahrer vorher…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 6,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 10,
+      "inboundSources": [
+        "/blog/",
+        "/blog/chauffeurservice-wartezeit/",
+        "/blog/fahrservice-fur-mehrere-termine/",
+        "/blog/chauffeur-stundenbuchung/",
+        "/blog/chauffeur-auf-stundenbasis/",
+        "/blog/chauffeur-kosten-pro-stunde/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/chauffeur-stundenbuchung/",
+      "status": 200,
+      "title": "Chauffeur Stundenbuchung | Munich Limo Service",
+      "titleLen": 46,
+      "desc": "Stundenbuchung oder Einzelfahrt: Welche Option passt zu Ihnen? Wählen Sie die Einzelfahrt, wenn Sie nur von einem Ort zu einem anderen müssen. Wählen Sie die Stundenbuchung, wenn Sie mehrere Stopps haben oder das Auto…",
+      "descLen": 218,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Chauffeur Stundenbuchung"
+      ],
+      "h2Count": 16,
+      "firstH2": [
+        "Was ist eine Einzelfahrt?",
+        "Was ist eine Stundenbuchung?",
+        "Der Hauptunterschied"
+      ],
+      "ogTitle": "Chauffeur Stundenbuchung | Munich Limo Service",
+      "ogDesc": "Stundenbuchung oder Einzelfahrt: Welche Option passt zu Ihnen? Wählen Sie die Einzelfahrt, wenn Sie nur von einem Ort zu einem anderen müssen. Wählen Sie die Stundenbuchung, wenn Sie mehrere Stopps haben oder das Auto…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 6,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 6,
+      "inboundSources": [
+        "/blog/",
+        "/blog/chauffeurservice-wartezeit/",
+        "/blog/fahrservice-fur-mehrere-termine/",
+        "/blog/chauffeur-stundenbuchung/",
+        "/blog/chauffeur-auf-stundenbasis/",
+        "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/chauffeur-auf-stundenbasis/",
+      "status": 200,
+      "title": "Chauffeur auf Stundenbasis | Munich Limo Service",
+      "titleLen": 48,
+      "desc": "Wann lohnt sich ein Chauffeur auf Stundenbasis? Ein Chauffeur auf Stundenbasis lohnt sich, wenn Sie mehr als eine Fahrt haben oder nicht genau wissen, wie lange etwas dauert. Er bleibt den ganzen gebuchten Zeitraum für Sie da.…",
+      "descLen": 227,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Chauffeur auf Stundenbasis"
+      ],
+      "h2Count": 15,
+      "firstH2": [
+        "Die Grundidee in einfachen Worten",
+        "Wenn Sie viele Termine haben",
+        "Wenn Sie Gäste begleiten"
+      ],
+      "ogTitle": "Chauffeur auf Stundenbasis | Munich Limo Service",
+      "ogDesc": "Wann lohnt sich ein Chauffeur auf Stundenbasis? Ein Chauffeur auf Stundenbasis lohnt sich, wenn Sie mehr als eine Fahrt haben oder nicht genau wissen, wie lange etwas dauert. Er bleibt den ganzen gebuchten Zeitraum für Sie da.…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 6,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 5,
+      "inboundSources": [
+        "/blog/",
+        "/blog/chauffeurservice-wartezeit/",
+        "/blog/fahrservice-fur-mehrere-termine/",
+        "/blog/chauffeur-stundenbuchung/",
+        "/blog/chauffeur-auf-stundenbasis/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/chauffeur-kosten-pro-stunde/",
+      "status": 200,
+      "title": "Chauffeur Kosten pro Stunde | Munich Limo Service",
+      "titleLen": 49,
+      "desc": "Was kostet ein Chauffeur pro Stunde in München? The hourly rate for a chauffeur varies. It depends on the vehicle, the duration of the service, the time of day, and your specific requirements. Therefore, there’s no single…",
+      "descLen": 222,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Chauffeur Kosten pro Stunde"
+      ],
+      "h2Count": 12,
+      "firstH2": [
+        "Why there is no single price",
+        "What determines the price",
+        "What is often included in the price"
+      ],
+      "ogTitle": "Chauffeur Kosten pro Stunde | Munich Limo Service",
+      "ogDesc": "Was kostet ein Chauffeur pro Stunde in München? The hourly rate for a chauffeur varies. It depends on the vehicle, the duration of the service, the time of day, and your specific requirements. Therefore, there’s no single…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 3,
+      "inboundSources": [
+        "/blog/",
+        "/blog/chauffeur-kosten-pro-stunde/",
+        "/blog/was-kostet-ein-limousinenservice-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/firmenfahrservice-oder-mietwagen/",
+      "status": 200,
+      "title": "Firmenfahrservice oder Mietwagen | Munich Limo Service",
+      "titleLen": 54,
+      "desc": "Firmenfahrservice oder Mietwagen: Was lohnt sich für Geschäftsreisen? Ein Mietwagen lohnt sich, wenn Sie viel selbst fahren wollen und die Gegend kennen. Ein Firmenfahrservice lohnt sich, wenn Zeit, Ruhe und Pünktlichkeit…",
+      "descLen": 222,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Firmenfahrservice oder Mietwagen"
+      ],
+      "h2Count": 15,
+      "firstH2": [
+        "Was ist der Unterschied?",
+        "Der Mietwagen: Vorteile",
+        "Der Mietwagen: Nachteile"
+      ],
+      "ogTitle": "Firmenfahrservice oder Mietwagen | Munich Limo Service",
+      "ogDesc": "Firmenfahrservice oder Mietwagen: Was lohnt sich für Geschäftsreisen? Ein Mietwagen lohnt sich, wenn Sie viel selbst fahren wollen und die Gegend kennen. Ein Firmenfahrservice lohnt sich, wenn Zeit, Ruhe und Pünktlichkeit…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 4,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 6,
+      "inboundSources": [
+        "/blog/",
+        "/blog/firmenfahrservice-oder-mietwagen/",
+        "/blog/chauffeurservice-fur-fuhrungskrafte/",
+        "/blog/transport-fur-geschaftsgaste/",
+        "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+        "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "status": 200,
+      "title": "Chauffeurservice für Führungskräfte | Munich Limo Service",
+      "titleLen": 57,
+      "desc": "Warum nutzen Führungskräfte einen professionellen Chauffeurservice? Executives primarily use a chauffeur to save time. Instead of driving and looking for parking, they can work undisturbed, make phone calls, or prepare. This…",
+      "descLen": 225,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Chauffeurservice für Führungskräfte"
+      ],
+      "h2Count": 16,
+      "firstH2": [
+        "Time is the most important thing",
+        "Reason 1: Peace and quiet before important appointments",
+        "Reason 2: Punctuality"
+      ],
+      "ogTitle": "Chauffeurservice für Führungskräfte | Munich Limo Service",
+      "ogDesc": "Warum nutzen Führungskräfte einen professionellen Chauffeurservice? Executives primarily use a chauffeur to save time. Instead of driving and looking for parking, they can work undisturbed, make phone calls, or prepare. This…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 6,
+      "inboundSources": [
+        "/blog/",
+        "/blog/firmenfahrservice-oder-mietwagen/",
+        "/blog/chauffeurservice-fur-fuhrungskrafte/",
+        "/blog/transport-fur-geschaftsgaste/",
+        "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+        "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/messe-munchen-anreise/",
+      "status": 200,
+      "title": "Messe München Anreise | Munich Limo Service",
+      "titleLen": 43,
+      "desc": "Messe München: Die besten Möglichkeiten für Ihre Anreise Zur Messe München kommen Sie am besten mit der U-Bahn, mit einem Fahrdienst oder mit dem Auto. Welche Wahl gut ist, hängt davon ab, wie viele Leute mitkommen, wie viel…",
+      "descLen": 225,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Messe München Anreise"
+      ],
+      "h2Count": 14,
+      "firstH2": [
+        "Was die Messe so besonders macht",
+        "Möglichkeit 1: Öffentliche Verkehrsmittel",
+        "Möglichkeit 2: Mit dem Auto"
+      ],
+      "ogTitle": "Messe München Anreise | Munich Limo Service",
+      "ogDesc": "Messe München: Die besten Möglichkeiten für Ihre Anreise Zur Messe München kommen Sie am besten mit der U-Bahn, mit einem Fahrdienst oder mit dem Auto. Welche Wahl gut ist, hängt davon ab, wie viele Leute mitkommen, wie viel…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/blog/",
+        "/blog/messe-munchen-anreise/",
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+        "/blog/oktoberfest-munchen-termine-tipps-infos/",
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+        "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/transport-fur-geschaftsgaste/",
+      "status": 200,
+      "title": "Transport für Geschäftsgäste | Munich Limo Service",
+      "titleLen": 50,
+      "desc": "Wie organisiert man den Transport für internationale Geschäftsgäste? When guests are coming from abroad, their transportation should be arranged before their departure. Send them all the details at once: pick-up location,…",
+      "descLen": 222,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Transport für Geschäftsgäste"
+      ],
+      "h2Count": 15,
+      "firstH2": [
+        "Why first impressions count",
+        "Step 1: Collect all data",
+        "Step 2: Know the arrival location"
+      ],
+      "ogTitle": "Transport für Geschäftsgäste | Munich Limo Service",
+      "ogDesc": "Wie organisiert man den Transport für internationale Geschäftsgäste? When guests are coming from abroad, their transportation should be arranged before their departure. Send them all the details at once: pick-up location,…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 6,
+      "inboundSources": [
+        "/blog/",
+        "/blog/firmenfahrservice-oder-mietwagen/",
+        "/blog/chauffeurservice-fur-fuhrungskrafte/",
+        "/blog/transport-fur-geschaftsgaste/",
+        "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+        "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "status": 200,
+      "title": "Geschäftsreise nach München: Tipps für eine stressfreie Anreise | Munich Limo Service",
+      "titleLen": 85,
+      "desc": "Geschäftsreise nach München: Tipps für eine stressfreie Anreise A business trip to Munich is best managed with a clear plan. Book your travel early, allow time for delays, and figure out in advance how to get from the train…",
+      "descLen": 224,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Geschäftsreise nach München: Tipps für eine stressfreie Anreise"
+      ],
+      "h2Count": 13,
+      "firstH2": [
+        "Why travel stress occurs",
+        "Step 1: Choose your outbound journey",
+        "Step 2: Plan in a buffer"
+      ],
+      "ogTitle": "Geschäftsreise nach München: Tipps für eine stressfreie Anreise | Munich Limo Service",
+      "ogDesc": "Geschäftsreise nach München: Tipps für eine stressfreie Anreise A business trip to Munich is best managed with a clear plan. Book your travel early, allow time for delays, and figure out in advance how to get from the train…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 5,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/firmenfahrservice-oder-mietwagen/",
+        "/blog/chauffeurservice-fur-fuhrungskrafte/",
+        "/blog/transport-fur-geschaftsgaste/",
+        "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "status": 200,
+      "title": "Wie kommt man am besten vom Flughafen München in die Innenstadt? | Munich Limo Service",
+      "titleLen": 86,
+      "desc": "Wie kommt man am besten vom Flughafen München in die Innenstadt? Those wishing to continue their journey after landing in Munich have several options. The route from the airport to the city center can be covered by public…",
+      "descLen": 222,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Wie kommt man am besten vom Flughafen München in die Innenstadt?"
+      ],
+      "h2Count": 10,
+      "firstH2": [
+        "Take the S-Bahn from Munich Airport to the city center",
+        "Take the Lufthansa Express Bus to the city center",
+        "Taking a taxi from Munich Airport to the hotel"
+      ],
+      "ogTitle": "Wie kommt man am besten vom Flughafen München in die Innenstadt? | Munich Limo Service",
+      "ogDesc": "Wie kommt man am besten vom Flughafen München in die Innenstadt? Those wishing to continue their journey after landing in Munich have several options. The route from the airport to the city center can be covered by public…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/messe-munchen-anreise/",
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+        "/blog/oktoberfest-munchen-termine-tipps-infos/",
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+        "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "status": 200,
+      "title": "Wie funktioniert die Buchung eines Limousinenservices? | Munich Limo Service",
+      "titleLen": 76,
+      "desc": "Wie funktioniert die Buchung eines Limousinenservices? Those wishing to use a private chauffeur service often wonder how the reservation process works and what information is required. Booking a limousine service is generally…",
+      "descLen": 226,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Wie funktioniert die Buchung eines Limousinenservices?"
+      ],
+      "h2Count": 13,
+      "firstH2": [
+        "Determine the appropriate occasion and driving service",
+        "Select the right vehicle",
+        "What information is required for booking?"
+      ],
+      "ogTitle": "Wie funktioniert die Buchung eines Limousinenservices? | Munich Limo Service",
+      "ogDesc": "Wie funktioniert die Buchung eines Limousinenservices? Those wishing to use a private chauffeur service often wonder how the reservation process works and what information is required. Booking a limousine service is generally…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 2,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "status": 200,
+      "title": "Für welche Anlässe lohnt sich ein Limousinenservice in München? | Munich Limo Service",
+      "titleLen": 85,
+      "desc": "Für welche Anlässe lohnt sich ein Limousinenservice in München? Ein besonderer Anlass verdient eine passende Planung. Neben der Location, dem Zeitplan und den Gästen spielt auch die Anreise eine wichtige Rolle. Niemand möchte…",
+      "descLen": 226,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Für welche Anlässe lohnt sich ein Limousinenservice in München?"
+      ],
+      "h2Count": 14,
+      "firstH2": [
+        "Hochzeiten und romantische Anlässe",
+        "Geburtstage und Jubiläen",
+        "Geschäftsveranstaltungen und wichtige Kundentermine"
+      ],
+      "ogTitle": "Für welche Anlässe lohnt sich ein Limousinenservice in München? | Munich Limo Service",
+      "ogDesc": "Für welche Anlässe lohnt sich ein Limousinenservice in München? Ein besonderer Anlass verdient eine passende Planung. Neben der Location, dem Zeitplan und den Gästen spielt auch die Anreise eine wichtige Rolle. Niemand möchte…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 4,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+        "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+        "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "status": 200,
+      "title": "Woran erkennt man einen professionellen Limousinenservice? | Munich Limo Service",
+      "titleLen": 80,
+      "desc": "Woran erkennt man einen professionellen Limousinenservice? Ein hochwertiges Fahrzeug allein macht noch keinen guten Chauffeurservice aus. Wer einen privaten Fahrdienst bucht, erwartet nicht nur eine angenehme Fahrt, sondern…",
+      "descLen": 224,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Woran erkennt man einen professionellen Limousinenservice?"
+      ],
+      "h2Count": 13,
+      "firstH2": [
+        "Gepflegte Fahrzeuge und eine passende Auswahl",
+        "Erfahrung und Auftreten des Chauffeurs",
+        "Zuverlässigkeit bei Abholung und Fahrtplanung"
+      ],
+      "ogTitle": "Woran erkennt man einen professionellen Limousinenservice? | Munich Limo Service",
+      "ogDesc": "Woran erkennt man einen professionellen Limousinenservice? Ein hochwertiges Fahrzeug allein macht noch keinen guten Chauffeurservice aus. Wer einen privaten Fahrdienst bucht, erwartet nicht nur eine angenehme Fahrt, sondern…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 3,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+        "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "status": 200,
+      "title": "Taxi oder Limousinenservice: Was sind die Unterschiede? | Munich Limo Service",
+      "titleLen": 77,
+      "desc": "Taxi oder Limousinenservice: Was sind die Unterschiede? Wer in München eine Fahrt plant, steht manchmal vor der Frage: Soll es ein gewöhnliches Taxi sein oder ist ein privater Limousinenservice die bessere Wahl? Beide…",
+      "descLen": 218,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Taxi oder Limousinenservice: Was sind die Unterschiede?"
+      ],
+      "h2Count": 12,
+      "firstH2": [
+        "1. Buchung: Spontane Fahrt oder vorherige Planung?",
+        "2. Fahrzeugauswahl und Ausstattung",
+        "3. Komfort und persönliche Betreuung"
+      ],
+      "ogTitle": "Taxi oder Limousinenservice: Was sind die Unterschiede? | Munich Limo Service",
+      "ogDesc": "Taxi oder Limousinenservice: Was sind die Unterschiede? Wer in München eine Fahrt plant, steht manchmal vor der Frage: Soll es ein gewöhnliches Taxi sein oder ist ein privater Limousinenservice die bessere Wahl? Beide…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 3,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+        "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "status": 200,
+      "title": "Was kostet ein Limousinenservice in München? | Munich Limo Service",
+      "titleLen": 66,
+      "desc": "Was kostet ein Limousinenservice in München? Wer nach Limousinenservice München Kosten sucht, möchte vor allem wissen, mit welchem Preis er für eine komfortable Fahrt rechnen muss. Eine pauschale Antwort gibt es darauf nicht,…",
+      "descLen": 226,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Was kostet ein Limousinenservice in München?"
+      ],
+      "h2Count": 10,
+      "firstH2": [
+        "Limousinenservice München Kosten: Welche Faktoren beeinflussen den Preis?",
+        "Welche Faktoren beeinflussen die Kosten eines Limousinenservices?",
+        "Was ist bei einem Preisvergleich wichtig?"
+      ],
+      "ogTitle": "Was kostet ein Limousinenservice in München? | Munich Limo Service",
+      "ogDesc": "Was kostet ein Limousinenservice in München? Wer nach Limousinenservice München Kosten sucht, möchte vor allem wissen, mit welchem Preis er für eine komfortable Fahrt rechnen muss. Eine pauschale Antwort gibt es darauf nicht,…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 3,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/chauffeur-kosten-pro-stunde/",
+        "/blog/was-kostet-ein-limousinenservice-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "status": 200,
+      "title": "Oktoberfest München 2025 | Termine, Tipps, Infos | Munich Limo Service",
+      "titleLen": 70,
+      "desc": "Oktoberfest München 2025: Termine, Tipps, Infos Beim Oktoberfest München geht es nicht nur um Bier. Es ist auch eine große, lustige Party. Menschen aus der ganzen Welt kommen, um die bayerische Kultur und Tradition zu…",
+      "descLen": 218,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Oktoberfest München 2025 | Termine, Tipps, Infos"
+      ],
+      "h2Count": 10,
+      "firstH2": [
+        "Wie Lange Geht Das Oktoberfest in München?",
+        "Welche Festzelte gibt es auf dem Oktoberfest?",
+        "Welche Festzelte gibt es auf dem Oktoberfest?"
+      ],
+      "ogTitle": "Oktoberfest München 2025 | Termine, Tipps, Infos | Munich Limo Service",
+      "ogDesc": "Oktoberfest München 2025: Termine, Tipps, Infos Beim Oktoberfest München geht es nicht nur um Bier. Es ist auch eine große, lustige Party. Menschen aus der ganzen Welt kommen, um die bayerische Kultur und Tradition zu…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 10,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 7,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/messe-munchen-anreise/",
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+        "/blog/oktoberfest-munchen-termine-tipps-infos/",
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+        "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "status": 200,
+      "title": "Wie man München wie ein Promi bereist | Munich Limo Service",
+      "titleLen": 59,
+      "desc": "Wie man München wie ein Promi bereist München ist nicht nur die Hauptstadt von Bayern, sondern auch eine Stadt, die für ihre Geschichte, Kultur und luxuriösen Erlebnisse bekannt ist. Wer München wie ein Promi bereist, sollte…",
+      "descLen": 225,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Wie man München wie ein Promi bereist"
+      ],
+      "h2Count": 10,
+      "firstH2": [
+        "Übernachtung in einem 5-Sterne-Hotel",
+        "Privater Chauffeur und Limousinenservice",
+        "Gourmet-Dining in Münchens Spitzenrestaurants"
+      ],
+      "ogTitle": "Wie man München wie ein Promi bereist | Munich Limo Service",
+      "ogDesc": "Wie man München wie ein Promi bereist München ist nicht nur die Hauptstadt von Bayern, sondern auch eine Stadt, die für ihre Geschichte, Kultur und luxuriösen Erlebnisse bekannt ist. Wer München wie ein Promi bereist, sollte…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 6,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 5,
+      "inboundSources": [
+        "/blog/seite/2/",
+        "/blog/messe-munchen-anreise/",
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+        "/blog/oktoberfest-munchen-termine-tipps-infos/",
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "status": 200,
+      "title": "Wie man eine Hochzeit in München plant | Munich Limo Service",
+      "titleLen": 60,
+      "desc": "Wie man eine Hochzeit in München plant Die Planung einer Hochzeit in München kann sowohl aufregend als auch überwältigend sein. Diese wunderschöne Stadt im Süden Deutschlands bietet nicht nur eine Fülle von romantischen Orten,…",
+      "descLen": 227,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Wie man eine Hochzeit in München plant"
+      ],
+      "h2Count": 13,
+      "firstH2": [
+        "Die Auswahl der richtigen Location für Ihre Hochzeit in München",
+        "Die Hochzeitsvorbereitungen: Was Sie beachten sollten",
+        "Hochzeit in München: Ein unvergessliches Erlebnis für Ihre Gäste"
+      ],
+      "ogTitle": "Wie man eine Hochzeit in München plant | Munich Limo Service",
+      "ogDesc": "Wie man eine Hochzeit in München plant Die Planung einer Hochzeit in München kann sowohl aufregend als auch überwältigend sein. Diese wunderschöne Stadt im Süden Deutschlands bietet nicht nur eine Fülle von romantischen Orten,…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 6,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 4,
+      "inboundSources": [
+        "/blog/seite/3/",
+        "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+        "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+        "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "status": 200,
+      "title": "Die besten Strandresorts in München für Ihren Kurzurlaub | Munich Limo Service",
+      "titleLen": 78,
+      "desc": "Entdecken Sie die besten Strandresorts in München für einen perfekten Kurzurlaub München, bekannt für seine pulsierende Kultur und seinen historischen Charme, hat weit mehr zu bieten als nur das Stadtleben. Nur eine kurze…",
+      "descLen": 222,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Die besten Strandresorts in München für Ihren Kurzurlaub"
+      ],
+      "h2Count": 9,
+      "firstH2": [
+        "Warum ein Strandresort bei München wählen?",
+        "Lake Starnberg",
+        "Lake Chiemsee"
+      ],
+      "ogTitle": "Die besten Strandresorts in München für Ihren Kurzurlaub | Munich Limo Service",
+      "ogDesc": "Entdecken Sie die besten Strandresorts in München für einen perfekten Kurzurlaub München, bekannt für seine pulsierende Kultur und seinen historischen Charme, hat weit mehr zu bieten als nur das Stadtleben. Nur eine kurze…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 7,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 2,
+      "inboundSources": [
+        "/blog/seite/3/",
+        "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "status": 200,
+      "title": "Privater Chauffeurservice für Geschäftsreisen in München | Munich Limo Service",
+      "titleLen": 78,
+      "desc": "In der heutigen, schnelllebigen Geschäftswelt spielt eine effiziente und zuverlässige Transportlösung eine entscheidende Rolle, um nahtlose Geschäftsreisen zu gewährleisten. Ob Sie zu einem Meeting fahren, an einer Konferenz…",
+      "descLen": 225,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Privater Chauffeurservice für Geschäftsreisen in München"
+      ],
+      "h2Count": 9,
+      "firstH2": [
+        "Warum einen privaten Chauffeurservice für Geschäftsreisen wählen?",
+        "Limousinenservice München: Die perfekte Wahl für Geschäftsreisen",
+        "Mehr Produktivität mit Chauffeurdiensten"
+      ],
+      "ogTitle": "Privater Chauffeurservice für Geschäftsreisen in München | Munich Limo Service",
+      "ogDesc": "In der heutigen, schnelllebigen Geschäftswelt spielt eine effiziente und zuverlässige Transportlösung eine entscheidende Rolle, um nahtlose Geschäftsreisen zu gewährleisten. Ob Sie zu einem Meeting fahren, an einer Konferenz…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 6,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 2,
+      "inboundSources": [
+        "/blog/seite/3/",
+        "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "status": 200,
+      "title": "So sorgen Sie für einen reibungslosen Flughafentransfer in München | Munich Limo Service",
+      "titleLen": 88,
+      "desc": "So sorgen Sie für einen reibungslosen Flughafentransfer in München All die Reisen nach München für Familie oder Geschäft kommt zum Tragen, wenn Sie beginnen, das Flugzeug zu verlassen. Denn mit einem organisierten und…",
+      "descLen": 218,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "So sorgen Sie für einen reibungslosen Flughafentransfer in München"
+      ],
+      "h2Count": 14,
+      "firstH2": [
+        "1. Die Wahl des richtigen Transferdienstleisters",
+        "2. Buchen Sie stattdessen im Voraus, damit Sie sich um nichts mehr kümmern müssen",
+        "3. Holen Sie sich also einen Chauffeurdienst, der Flugüberwachung anbietet"
+      ],
+      "ogTitle": "So sorgen Sie für einen reibungslosen Flughafentransfer in München | Munich Limo Service",
+      "ogDesc": "So sorgen Sie für einen reibungslosen Flughafentransfer in München All die Reisen nach München für Familie oder Geschäft kommt zum Tragen, wenn Sie beginnen, das Flugzeug zu verlassen. Denn mit einem organisierten und…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 2,
+      "inboundSources": [
+        "/blog/seite/3/",
+        "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/"
+      ],
+      "inSitemap": false
+    },
+    {
+      "route": "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/",
+      "status": 200,
+      "title": "Top 5 Anlässe für die Buchung einer Limousine in München | Munich Limo Service",
+      "titleLen": 78,
+      "desc": "Top 5 Anlässe für die Buchung einer Limousine in München Wenn es um luxuriöse Transporte geht, sticht die Limousine durch Stil und Eleganz hervor. In einer lebhaften Stadt wie München, die reich an Kultur, Geschäft und…",
+      "descLen": 219,
+      "canonical": "",
+      "robots": "noindex, follow",
+      "lang": "de",
+      "h1Count": 1,
+      "h1": [
+        "Top 5 Anlässe für die Buchung einer Limousine in München"
+      ],
+      "h2Count": 7,
+      "firstH2": [
+        "1. Hochzeiten",
+        "2. Unternehmensveranstaltungen",
+        "3. Abibälle"
+      ],
+      "ogTitle": "Top 5 Anlässe für die Buchung einer Limousine in München | Munich Limo Service",
+      "ogDesc": "Top 5 Anlässe für die Buchung einer Limousine in München Wenn es um luxuriöse Transporte geht, sticht die Limousine durch Stil und Eleganz hervor. In einer lebhaften Stadt wie München, die reich an Kultur, Geschäft und…",
+      "ogUrl": "",
+      "ogImage": "",
+      "ogType": "article",
+      "ogLocale": "de_DE",
+      "twitterCard": "summary_large_image",
+      "twitterImage": "",
+      "jsonLd": [
+        {
+          "ok": true,
+          "types": [
+            "BlogPosting",
+            "WebPage",
+            "Person",
+            "Organization",
+            "BreadcrumbList",
+            "ListItem"
+          ]
+        }
+      ],
+      "imgCount": 5,
+      "missingAlt": 0,
+      "htmlLang": "de",
+      "hasViewport": true,
+      "inbound": 4,
+      "inboundSources": [
+        "/blog/seite/3/",
+        "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+        "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+        "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/"
+      ],
+      "inSitemap": false
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/about-us-2/",
+      "expected": "/ueber-uns/",
+      "status": 301,
+      "location": "/ueber-uns/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/faqs/",
+      "expected": "/#faq",
+      "status": 301,
+      "location": "/#faq",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/unsere-flotte/",
+      "expected": "/fuhrpark/",
+      "status": 301,
+      "location": "/fuhrpark/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/about-us-german/",
+      "expected": "/ueber-uns/",
+      "status": 301,
+      "location": "/ueber-uns/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/leisure-service-2/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/corporate-limo-service/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wedding-limo-service/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/airport-chauffeur-service/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/datenschutzerklarung/",
+      "expected": "/datenschutz/",
+      "status": 301,
+      "location": "/datenschutz/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/sitemap/",
+      "expected": "/sitemap.xml",
+      "status": 301,
+      "location": "/sitemap.xml",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-limo-service-2/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/home-munich-limo/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/corporate-limo-service-nov-gr/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/about-nov/",
+      "expected": "/ueber-uns/",
+      "status": 301,
+      "location": "/ueber-uns/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/airport-chauffeur-service-nov-gr/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/airport-chauffeur-service-nov/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-limo-service-nov-gr/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/special-event-limo-service-nov-gr/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/private-sightseeing-tour-nov-gr/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wedding-limo-service-nov-gr/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/meet-and-greet-service-nov-gr/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/about-nov-gr/",
+      "expected": "/ueber-uns/",
+      "status": 301,
+      "location": "/ueber-uns/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/home-munich-limo-gr/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/contact-us-nov-gr/",
+      "expected": "/kontakt/",
+      "status": 301,
+      "location": "/kontakt/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/birthday-limo-nov/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/special-event-limo-service-nov/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-private-limo-nov/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/private-sightseeing-tour-nov/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/corporate-limo-service-nov/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/meet-and-greet-service-nov/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wedding-limo-service-nov/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-private-limo-nov-gr/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-limo-service-nov/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/contact-us-nov/",
+      "expected": "/kontakt/",
+      "status": 301,
+      "location": "/kontakt/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/contact-us-german/",
+      "expected": "/kontakt/",
+      "status": 301,
+      "location": "/kontakt/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/services/",
+      "expected": "/#leistungen",
+      "status": 301,
+      "location": "/#leistungen",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-new/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/contact-us-new-german/",
+      "expected": "/kontakt/",
+      "status": 301,
+      "location": "/kontakt/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/book-now-new-german/",
+      "expected": "/book-online/",
+      "status": 301,
+      "location": "/book-online/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/about-us-new-german/",
+      "expected": "/ueber-uns/",
+      "status": 301,
+      "location": "/ueber-uns/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/meet-and-greet-service/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/privacy-policy/",
+      "expected": "/datenschutz/",
+      "status": 301,
+      "location": "/datenschutz/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/home-german/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-vom-flughafen-munchen-zum-novotel-munchen-messe/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-h4-hotel-munchen-messe-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-vom-flughafen-munchen-zum-h4-hotel-munchen-messe/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-novotel-muenchen-messe-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-hotel-bayerischer-hof-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-vom-flughafen-munchen-zum-hotel-bayerischer-hof/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-vom-flughafen-munchen-zum-marriott/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-marriott-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-hilton-munchen-park-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-vom-flughafen-munchen-zum-hilton-munchen-park/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-mandarin-oriental-munchen-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-vom-flughafen-munchen-zum-mandarin-oriental/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-vom-flughafen-munchen-zum-le-meridien/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-le-meridien-munich-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-zell-am-see/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-zell-am-see-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-innsbruck-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-innsbruck/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-obergurgl-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-obergurgl/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-mayrhofen/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-mayrhofen-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-grunwald/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-vaterstetten/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-vaterstetten-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-kirchheim/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-kirchheim-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-grunwald-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-seefeld/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-seefeld-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-feldkirchen/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-feldkirchen-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-garmisch-partenkirchen/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-garmisch-partenkirchen-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-ischgl-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-ischgl/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-landshut/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-landshut-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-ismaning/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-ismaning-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousinen-vom-flughafen-munchen-zum-roomers/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-haar-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-haar/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-to-roomers-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-aschheim-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-aschheim/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/birthday-limo/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/private-sightseeing-tour/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/special-event-limo-service/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-private-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-airport-limo/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-pliening/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-pliening-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-zum-ammersee/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-ammersee-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-kitzbuhel-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-kitzbuhel/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-saalbach-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-saalbach/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-augsburg-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-augsburg/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-von-munchen-nach-ingolstadt/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/home/",
+      "expected": "/",
+      "status": 301,
+      "location": "/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munich-to-ingolstadt-limo/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/contact-us/",
+      "expected": "/kontakt/",
+      "status": 301,
+      "location": "/kontakt/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/hire-minibus-for-airport-transfer/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-fur-geschaftsreise-munchen/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/event-fahrservice-munchen/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/luxus-transport-munchen/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeurservice-munchen/",
+      "expected": "/chauffeurservice-stundenweise-munchen/",
+      "status": 301,
+      "location": "/chauffeurservice-stundenweise-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/hochzeitslimousine-in-munchen/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/flughafentransfer-munchen-chauffeur/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/hochzeitslimousine-munchen/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/dehnen-limousineservice-in-munchen/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/privater-fahrer-munchen/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/fahrdienst-munchen/",
+      "expected": "/chauffeurservice-stundenweise-munchen/",
+      "status": 301,
+      "location": "/chauffeurservice-stundenweise-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/special-event-transfer-in-munich/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/group-transportation-in-munich/",
+      "expected": "/fuhrpark/group-van/",
+      "status": 301,
+      "location": "/fuhrpark/group-van/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/stretch-limo-service-in-munich/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munchen-privat-limousine/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousine-fur-besondere-anlasse/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-limo-service/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/exekutive-limousinenservice/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/firmen-limousinenservice/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/geburtstagslimousine-in-munchen/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/munchen-flughafen-limousine/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/jetzt-buchen/",
+      "expected": "/book-online/",
+      "status": 301,
+      "location": "/book-online/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wedding-chauffeur-hire-german/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-car-hire-german/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/leisure-chauffeur-service-german/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wedding-service/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/business-service/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-car-hire/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/meet-and-greet-service-german/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/airport-chauffeur-service-german/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/business-chauffeur-service-german/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeurservice-wartezeit/",
+      "expected": "/blog/chauffeurservice-wartezeit/",
+      "status": 301,
+      "location": "/blog/chauffeurservice-wartezeit/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/fahrservice-fur-mehrere-termine/",
+      "expected": "/blog/fahrservice-fur-mehrere-termine/",
+      "status": 301,
+      "location": "/blog/fahrservice-fur-mehrere-termine/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-stundenbuchung/",
+      "expected": "/blog/chauffeur-stundenbuchung/",
+      "status": 301,
+      "location": "/blog/chauffeur-stundenbuchung/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-auf-stundenbasis/",
+      "expected": "/blog/chauffeur-auf-stundenbasis/",
+      "status": 301,
+      "location": "/blog/chauffeur-auf-stundenbasis/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-kosten-pro-stunde/",
+      "expected": "/blog/chauffeur-kosten-pro-stunde/",
+      "status": 301,
+      "location": "/blog/chauffeur-kosten-pro-stunde/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/firmenfahrservice-oder-mietwagen/",
+      "expected": "/blog/firmenfahrservice-oder-mietwagen/",
+      "status": 301,
+      "location": "/blog/firmenfahrservice-oder-mietwagen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeurservice-fur-fuhrungskrafte/",
+      "expected": "/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "status": 301,
+      "location": "/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/messe-munchen-anreise/",
+      "expected": "/blog/messe-munchen-anreise/",
+      "status": 301,
+      "location": "/blog/messe-munchen-anreise/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/transport-fur-geschaftsgaste/",
+      "expected": "/blog/transport-fur-geschaftsgaste/",
+      "status": 301,
+      "location": "/blog/transport-fur-geschaftsgaste/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "expected": "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "status": 301,
+      "location": "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "expected": "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "status": 301,
+      "location": "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "expected": "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "status": 301,
+      "location": "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "expected": "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "status": 301,
+      "location": "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "expected": "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "status": 301,
+      "location": "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "expected": "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "status": 301,
+      "location": "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/was-kostet-ein-limousinenservice-in-munchen/",
+      "expected": "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "status": 301,
+      "location": "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/oktoberfest-munchen-termine-tipps-infos/",
+      "expected": "/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "status": 301,
+      "location": "/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wie-man-munchen-wie-ein-promi-bereist/",
+      "expected": "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "status": 301,
+      "location": "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/wie-man-eine-hochzeit-in-munchen-plant/",
+      "expected": "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "status": 301,
+      "location": "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "expected": "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "status": 301,
+      "location": "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "expected": "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "status": 301,
+      "location": "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "expected": "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "status": 301,
+      "location": "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/",
+      "expected": "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/",
+      "status": 301,
+      "location": "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/limousinenservice-berlin/",
+      "expected": "/limousine-mieten-munchen/",
+      "status": 301,
+      "location": "/limousine-mieten-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeurservice-berlin/",
+      "expected": "/chauffeurservice-stundenweise-munchen/",
+      "status": 301,
+      "location": "/chauffeurservice-stundenweise-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/flughafentransfer-berlin/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/chauffeur-stundenweise-berlin/",
+      "expected": "/chauffeurservice-stundenweise-munchen/",
+      "status": 301,
+      "location": "/chauffeurservice-stundenweise-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/business-chauffeur-berlin/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/city-to-city-transfer-berlin/",
+      "expected": "/limousinenservice-munchen-salzburg/",
+      "status": 301,
+      "location": "/limousinenservice-munchen-salzburg/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/vip-event-transfer-berlin/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/roadshow-chauffeur-berlin/",
+      "expected": "/business-chauffeur-munchen/",
+      "status": 301,
+      "location": "/business-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/gruppentransfer-berlin/",
+      "expected": "/fuhrpark/group-van/",
+      "status": 301,
+      "location": "/fuhrpark/group-van/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/hotel-transfer-berlin/",
+      "expected": "/limousinenservice-flughafen-munchen/",
+      "status": 301,
+      "location": "/limousinenservice-flughafen-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/messe-chauffeur-berlin/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    },
+    {
+      "source": "/hochzeitschauffeur-berlin/",
+      "expected": "/event-chauffeur-munchen/",
+      "status": 301,
+      "location": "/event-chauffeur-munchen/",
+      "destStatus": 200,
+      "ok": false
+    }
+  ],
+  "links": [
+    {
+      "target": "/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Zum Inhalt springen",
+        "MUNICH LIMO SERVICEEXECUTIVE CHAUFFEUR SERVICE",
+        "Fahrt anfragen"
+      ],
+      "fragments": [
+        "main",
+        "anfrage"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/limousinenservice-flughafen-munchen/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Flughafentransfer München",
+        "Flughafentransfer↗",
+        "01ANKOMMEN & WEITERREISENVom Flughafen direkt in Ihren Tag.Vom Flughafen zum Hot"
+      ],
+      "fragments": [
+        "main",
+        "anfrage"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/business-chauffeur-munchen/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Business Chauffeur↗",
+        "BusinessfahrtRaum für Ihren Fokus",
+        "03GESCHÄFTLICH UNTERWEGSFokus auf das, was vor Ihnen liegt.Zwischen Büro, Hotel "
+      ],
+      "fragments": [
+        "main",
+        "anfrage"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/chauffeurservice-stundenweise-munchen/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Stundenweise Chauffeur↗",
+        "StundenweiseNach Ihrem Zeitplan",
+        "02ZEIT FÜR DAS WESENTLICHEIhr Chauffeur. Ihr Rhythmus.Für einzelne Wege oder meh"
+      ],
+      "fragments": [
+        "main",
+        "anfrage"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/limousine-mieten-munchen/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Limousine mieten↗",
+        "Limousine in München mieten",
+        "Limousine mieten"
+      ],
+      "fragments": [
+        "main",
+        "anfrage",
+        "flotte"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/limousinenservice-munchen-salzburg/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "München – Salzburg↗",
+        "Limousinenservice von München nach Salzburg",
+        "München – Salzburg"
+      ],
+      "fragments": [
+        "main",
+        "anfrage",
+        "reise"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/event-chauffeur-munchen/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Event & Hochzeit↗",
+        "Event-Fahrservice in München",
+        "Event & Hochzeit"
+      ],
+      "fragments": [
+        "main",
+        "anfrage",
+        "leistungen",
+        "business",
+        "veranstaltungsorte",
+        "hochzeit",
+        "vip"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/fuhrpark/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Flotte",
+        "FLEET ENTDECKEN",
+        "Fleet entdecken"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Blog",
+        "Zum Inhalt springen",
+        "← Neuere Beiträge"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/ueber-uns/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Über uns",
+        "Lernen Sie Munich Limo Service kennen",
+        "Über Munich Limo Service"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/kontakt/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Kontakt",
+        "FlughafentransferVon und zum Flughafen",
+        "Fahrt anfragen"
+      ],
+      "fragments": [
+        "anfrage",
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/book-online/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Online buchen",
+        "alle Buchungsschritte ansehen",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/datenschutz/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Datenschutzerklärung",
+        "Datenschutzhinweise",
+        "Datenschutz"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/fuhrpark/business-class/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "View Details",
+        "Zum Inhalt springen",
+        "Business ClassMercedes-Benz E-Klasse oder vergleichbar"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/fuhrpark/first-class/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "View Details",
+        "First ClassMercedes-Benz S-Klasse oder vergleichbar",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/fuhrpark/electric-premium/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "View Details",
+        "Electric PremiumMercedes-Benz EQS oder vergleichbar",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/fuhrpark/business-van/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "View Details",
+        "Business VanMercedes-Benz V-Klasse oder vergleichbar",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/fuhrpark/group-van/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "View Details",
+        "Group VanMercedes-Benz Sprinter oder vergleichbar",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/agb/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "AGB",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/impressum/",
+      "status": 200,
+      "sources": 45,
+      "texts": [
+        "Impressum",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/chauffeurservice-wartezeit/",
+      "status": 200,
+      "sources": 13,
+      "texts": [
+        "Chauffeurservice Wartezeit",
+        "Beitrag lesen",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "was-bedeutet-wartezeit-ueberhaupt",
+        "warum-wartezeit-etwas-kostet",
+        "zwei-wege-der-abrechnung",
+        "kostenlose-wartezeit",
+        "wartezeit-am-flughafen",
+        "wartezeit-bei-terminen",
+        "wartezeit-bei-events",
+        "so-vermeiden-sie-unnoetige-kosten",
+        "fragen-die-sie-vor-der-buchung-stellen-sollten",
+        "fairness-fuer-beide-seiten",
+        "ein-kurzes-beispiel",
+        "was-sie-sonst-noch-wissen-sollten",
+        "zum-schluss",
+        "komfortabel-und-flexibel-durch-muenchen"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/fahrservice-fur-mehrere-termine/",
+      "status": 200,
+      "sources": 10,
+      "texts": [
+        "Fahrservice für mehrere Termine",
+        "",
+        "Planung & BuchungFahrservice für mehrere Termine"
+      ],
+      "fragments": [
+        "main",
+        "warum-planung-so-viel-ausmacht",
+        "so-organisieren-sie-ihren-tag-schritt-fuer-schritt",
+        "den-fahrer-frueh-informieren",
+        "die-richtige-buchungsart-waehlen",
+        "bei-gaesten-alles-im-voraus-klaeren",
+        "ein-plan-b-hilft",
+        "rueckfahrt-oder-weiterreise-bedenken",
+        "kleine-dinge-die-helfen",
+        "zum-schluss",
+        "entspannt-durch-ihren-tag-in-muenchen"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/chauffeur-stundenbuchung/",
+      "status": 200,
+      "sources": 6,
+      "texts": [
+        "Chauffeur Stundenbuchung",
+        "",
+        "Planung & BuchungChauffeur Stundenbuchung"
+      ],
+      "fragments": [
+        "main",
+        "was-ist-eine-einzelfahrt",
+        "was-ist-eine-stundenbuchung",
+        "der-hauptunterschied",
+        "wann-die-einzelfahrt-besser-ist",
+        "wann-die-stundenbuchung-besser-ist",
+        "ein-vergleich-im-alltag",
+        "auf-die-kosten-achten",
+        "auf-die-zeit-achten",
+        "auf-die-flexibilitaet-achten",
+        "was-ist-mit-gepaeck-und-gaesten",
+        "haeufige-fehler",
+        "eine-einfache-faustregel",
+        "zum-schluss",
+        "die-passende-chauffeurfahrt-fuer-ihren-tag"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/chauffeur-auf-stundenbasis/",
+      "status": 200,
+      "sources": 5,
+      "texts": [
+        "Chauffeur auf Stundenbasis",
+        "",
+        "Planung & BuchungChauffeur auf Stundenbasis"
+      ],
+      "fragments": [
+        "main",
+        "die-grundidee-in-einfachen-worten",
+        "wenn-sie-viele-termine-haben",
+        "wenn-sie-gaeste-begleiten",
+        "wenn-sie-gepaeck-oder-unterlagen-dabeihaben",
+        "wenn-sie-zeit-sparen-wollen",
+        "wenn-sie-eine-feier-oder-veranstaltung-haben",
+        "wenn-sie-spontan-bleiben-wollen",
+        "wann-es-sich-eher-nicht-lohnt",
+        "fragen-die-bei-der-entscheidung-helfen",
+        "was-sie-vorher-klaeren-sollten",
+        "ein-kleiner-tipp-fuer-die-planung",
+        "zum-schluss",
+        "ihr-chauffeur-in-muenchen-flexibel-und-komfortabel"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/chauffeur-kosten-pro-stunde/",
+      "status": 200,
+      "sources": 3,
+      "texts": [
+        "Chauffeur Kosten pro Stunde",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "why-there-is-no-single-price",
+        "what-determines-the-price",
+        "what-is-often-included-in-the-price",
+        "what-is-often-not-included",
+        "how-to-compare-offers-correctly",
+        "an-example-to-help-you-understand",
+        "when-it-s-worth-paying-by-the-hour",
+        "how-to-recognize-a-fair-price",
+        "tips-for-saving-money-without-sacrificing-quality",
+        "finally"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/firmenfahrservice-oder-mietwagen/",
+      "status": 200,
+      "sources": 6,
+      "texts": [
+        "Firmenfahrservice oder Mietwagen",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "was-ist-der-unterschied",
+        "der-mietwagen-vorteile",
+        "der-mietwagen-nachteile",
+        "der-firmenfahrservice-vorteile",
+        "der-firmenfahrservice-nachteile",
+        "die-kostenfrage-richtig-stellen",
+        "die-zeitfrage",
+        "fuer-welche-reisen-passt-was",
+        "was-ist-in-muenchen-besonders",
+        "eine-mischung-ist-moeglich",
+        "fragen-die-sie-sich-stellen-sollten",
+        "ein-blick-auf-die-firma",
+        "zum-schluss"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "status": 200,
+      "sources": 6,
+      "texts": [
+        "Chauffeurservice für Führungskräfte",
+        "",
+        "BusinessChauffeurservice für Führungskräfte"
+      ],
+      "fragments": [
+        "main",
+        "time-is-the-most-important-thing",
+        "reason-1-peace-and-quiet-before-important-appointments",
+        "reason-2-punctuality",
+        "reason-3-safety-and-concentration",
+        "reason-4-confidentiality",
+        "reason-5-the-impression-on-guests",
+        "reason-6-no-parking-stress",
+        "reason-7-multiple-appointments-per-day",
+        "what-makes-a-good-chauffeur",
+        "is-a-chauffeur-only-for-bosses",
+        "what-about-the-costs",
+        "an-everyday-example",
+        "how-do-you-book-correctly",
+        "finally"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/messe-munchen-anreise/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "Messe München Anreise",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "was-die-messe-so-besonders-macht",
+        "moeglichkeit-1-oeffentliche-verkehrsmittel",
+        "moeglichkeit-2-mit-dem-auto",
+        "moeglichkeit-3-taxi",
+        "moeglichkeit-4-fahrdienst-mit-chauffeur",
+        "moeglichkeit-5-vom-flughafen-zur-messe",
+        "tipps-fuer-den-messetag",
+        "wie-planen-sie-die-rueckfahrt",
+        "mehrere-tage-auf-der-messe",
+        "was-kostet-das",
+        "welche-wahl-passt-zu-wem",
+        "zum-schluss"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/transport-fur-geschaftsgaste/",
+      "status": 200,
+      "sources": 6,
+      "texts": [
+        "Transport für Geschäftsgäste",
+        "",
+        "BusinessTransport für Geschäftsgäste"
+      ],
+      "fragments": [
+        "main",
+        "why-first-impressions-count",
+        "step-1-collect-all-data",
+        "step-2-know-the-arrival-location",
+        "step-3-plan-for-delays",
+        "step-4-pay-attention-to-cultural-details",
+        "step-5-the-language",
+        "step-6-the-right-vehicle",
+        "step-7-coordinate-the-route",
+        "step-8-clarify-the-costs",
+        "a-simple-checklist",
+        "if-something-goes-wrong",
+        "why-a-professional-chauffeur-helps",
+        "finally"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/seite/2/",
+      "status": 200,
+      "sources": 3,
+      "texts": [
+        "2",
+        "Ältere Beiträge →",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/seite/3/",
+      "status": 200,
+      "sources": 3,
+      "texts": [
+        "3",
+        "Ältere Beiträge →",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "status": 200,
+      "sources": 5,
+      "texts": [
+        "Geschäftsreise nach München: Tipps für eine stressfreie Anreise",
+        "",
+        "BusinessGeschäftsreise nach München: Tipps für eine stressfreie Anreise"
+      ],
+      "fragments": [
+        "main",
+        "why-travel-stress-occurs",
+        "step-1-choose-your-outbound-journey",
+        "step-2-plan-in-a-buffer",
+        "step-3-clarify-the-route-to-the-hotel-and-the-appointment",
+        "step-4-consider-the-luggage",
+        "step-5-keep-information-readily-available",
+        "step-6-make-the-most-of-your-time-in-munich",
+        "step-7-don-t-forget-the-return-journey",
+        "small-tips-from-everyday-life",
+        "when-a-chauffeur-makes-sense",
+        "key-takeaways"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "Wie kommt man am besten vom Flughafen München in die Innenstadt?",
+        "",
+        "München & AnreiseWie kommt man am besten vom Flughafen München in die Innenstadt"
+      ],
+      "fragments": [
+        "main",
+        "take-the-s-bahn-from-munich-airport-to-the-city-center",
+        "take-the-lufthansa-express-bus-to-the-city-center",
+        "taking-a-taxi-from-munich-airport-to-the-hotel",
+        "private-limousine-service-from-munich-airport",
+        "s-bahn-bus-taxi-or-chauffeur-which-option-is-best",
+        "what-should-you-pay-attention-to-upon-arrival-at-the-airport",
+        "from-munich-airport-directly-to-business-appointments",
+        "relaxed-travel-from-munich-airport-to-your-desired-destination"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "status": 200,
+      "sources": 2,
+      "texts": [
+        "Wie funktioniert die Buchung eines Limousinenservices?",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "determine-the-appropriate-occasion-and-driving-service",
+        "select-the-right-vehicle",
+        "what-information-is-required-for-booking",
+        "one-way-trip-or-hourly-chauffeur-service",
+        "clarify-prices-and-included-services-in-advance",
+        "send-the-booking-request-and-confirm-details",
+        "was-ist-bei-einer-flughafenbuchung-zu-beachten",
+        "wie-frueh-sollte-man-einen-limousinenservice-buchen",
+        "was-sollte-man-nach-der-buchungsbestaetigung-pruefen",
+        "frequently-asked-questions-about-booking-a-limousine-service",
+        "a-well-planned-trip-begins-with-a-clear-booking"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "status": 200,
+      "sources": 4,
+      "texts": [
+        "Für welche Anlässe lohnt sich ein Limousinenservice in München?",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "hochzeiten-und-romantische-anlaesse",
+        "geburtstage-und-jubilaeen",
+        "geschaeftsveranstaltungen-und-wichtige-kundentermine",
+        "besondere-abende-und-restaurantbesuche",
+        "konzerte-sportveranstaltungen-und-events",
+        "flughafentransfers-fuer-besondere-reisen",
+        "private-ausfluege-und-besondere-erlebnisse",
+        "welches-fahrzeug-passt-zum-anlass",
+        "was-sollte-man-vor-der-buchung-beachten",
+        "wann-lohnt-sich-eine-stundenweise-buchung",
+        "haeufig-gestellte-fragen-zum-limousinenservice-fuer-besondere-anlaesse",
+        "fazit-der-passende-fahrservice-fuer-besondere-momente"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "status": 200,
+      "sources": 3,
+      "texts": [
+        "Woran erkennt man einen professionellen Limousinenservice?",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "gepflegte-fahrzeuge-und-eine-passende-auswahl",
+        "erfahrung-und-auftreten-des-chauffeurs",
+        "zuverlaessigkeit-bei-abholung-und-fahrtplanung",
+        "transparente-preise-und-verstaendliche-angebote",
+        "individuelle-betreuung-statt-einer-standardloesung",
+        "gute-erreichbarkeit-und-klare-kommunikation",
+        "bewertungen-und-erfahrungen-anderer-kunden",
+        "fuer-welche-fahrten-ist-ein-professioneller-chauffeurservice-sinnvoll",
+        "warum-die-gesamtleistung-wichtiger-ist-als-das-fahrzeug-allein",
+        "haeufig-gestellte-fragen-zum-professionellen-limousinenservice",
+        "fazit-qualitaet-zeigt-sich-in-der-gesamten-dienstleistung"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "status": 200,
+      "sources": 3,
+      "texts": [
+        "Taxi oder Limousinenservice: Was sind die Unterschiede?",
+        "",
+        "RatgeberTaxi oder Limousinenservice: Was sind die Unterschiede?"
+      ],
+      "fragments": [
+        "main",
+        "1-buchung-spontane-fahrt-oder-vorherige-planung",
+        "2-fahrzeugauswahl-und-ausstattung",
+        "3-komfort-und-persoenliche-betreuung",
+        "4-preisgestaltung-wie-unterscheiden-sich-die-kosten",
+        "5-flexibilitaet-bei-mehreren-fahrten-und-terminen",
+        "6-fuer-welche-situationen-eignet-sich-ein-taxi",
+        "7-wann-ist-ein-limousinenservice-die-bessere-wahl",
+        "8-taxi-oder-limousinenservice-ein-direkter-vergleich",
+        "haeufig-gestellte-fragen",
+        "fazit-welche-transportmoeglichkeit-passt-zu-ihren-beduerfnissen"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "status": 200,
+      "sources": 3,
+      "texts": [
+        "Was kostet ein Limousinenservice in München?",
+        "",
+        "Preise & KostenWas kostet ein Limousinenservice in München?"
+      ],
+      "fragments": [
+        "main",
+        "limousinenservice-muenchen-kosten-welche-faktoren-beeinflussen-den-pre",
+        "welche-faktoren-beeinflussen-die-kosten-eines-limousinenservices",
+        "was-ist-bei-einem-preisvergleich-wichtig",
+        "ist-ein-limousinenservice-teurer-als-ein-gewoehnliches-taxi",
+        "fuer-welche-fahrten-lohnt-sich-ein-privater-limousinenservice",
+        "wie-erhalten-sie-ein-individuelles-preisangebot",
+        "haeufig-gestellte-fragen-zu-den-kosten-eines-limousinenservices",
+        "fazit-die-richtigen-leistungen-zum-passenden-preis"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "status": 200,
+      "sources": 7,
+      "texts": [
+        "Oktoberfest München 2025 | Termine, Tipps, Infos",
+        "",
+        "München & AnreiseOktoberfest München 2025 | Termine, Tipps, Infos"
+      ],
+      "fragments": [
+        "main",
+        "wie-lange-geht-das-oktoberfest-in-muenchen",
+        "welche-festzelte-gibt-es-auf-dem-oktoberfest",
+        "welche-festzelte-gibt-es-auf-dem-oktoberfest-2",
+        "wie-hoch-sind-die-bierpreise-auf-dem-oktoberfest-2025",
+        "welche-fahrgeschaefte-gibt-es-auf-dem-oktoberfest",
+        "alles-ueber-die-oide-wiesn",
+        "besondere-veranstaltungen-waehrend-des-oktoberfest-muenchen",
+        "wie-kommt-man-zum-oktoberfest"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "status": 200,
+      "sources": 5,
+      "texts": [
+        "Wie man München wie ein Promi bereist",
+        "",
+        "München & AnreiseWie man München wie ein Promi bereist"
+      ],
+      "fragments": [
+        "main",
+        "uebernachtung-in-einem-5-sterne-hotel",
+        "privater-chauffeur-und-limousinenservice",
+        "gourmet-dining-in-muenchens-spitzenrestaurants",
+        "shopping-in-den-exklusivsten-strassen-muenchens",
+        "erlebe-muenchens-nachtleben-wie-ein-vip",
+        "besuche-die-ikonischen-kulturstaetten-muenchens",
+        "entspannung-und-wellness-in-exklusiven-spas",
+        "fazit"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "status": 200,
+      "sources": 4,
+      "texts": [
+        "Wie man eine Hochzeit in München plant",
+        "",
+        "AnlässeWie man eine Hochzeit in München plant"
+      ],
+      "fragments": [
+        "main",
+        "die-auswahl-der-richtigen-location-fuer-ihre-hochzeit-in-muenchen",
+        "die-hochzeitsvorbereitungen-was-sie-beachten-sollten",
+        "hochzeit-in-muenchen-ein-unvergessliches-erlebnis-fuer-ihre-gaeste",
+        "die-hochzeitszeremonie-und-der-empfang",
+        "die-nachbereitung-danksagung-und-erinnerungen",
+        "fazit-eine-hochzeit-in-muenchen-der-beginn-eines-neuen-kapitels",
+        "die-hochzeitsvorbereitungen-was-sie-beachten-sollten-2",
+        "hochzeit-in-muenchen-ein-unvergessliches-erlebnis-fuer-ihre-gaeste-2",
+        "die-hochzeitszeremonie-und-der-empfang-2",
+        "die-nachbereitung-danksagung-und-erinnerungen-2",
+        "fazit-eine-hochzeit-in-muenchen-der-beginn-eines-neuen-kapitels-2"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "status": 200,
+      "sources": 2,
+      "texts": [
+        "Die besten Strandresorts in München für Ihren Kurzurlaub",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "warum-ein-strandresort-bei-muenchen-waehlen",
+        "lake-starnberg",
+        "lake-chiemsee",
+        "tegernsee",
+        "aktivitaeten-in-den-muenchner-strandresorts",
+        "so-erreichen-sie-die-besten-strandresorts-in-muenchen",
+        "fazit"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "status": 200,
+      "sources": 2,
+      "texts": [
+        "Privater Chauffeurservice für Geschäftsreisen in München",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "warum-einen-privaten-chauffeurservice-fuer-geschaeftsreisen-waehlen",
+        "limousinenservice-muenchen-die-perfekte-wahl-fuer-geschaeftsreisen",
+        "mehr-produktivitaet-mit-chauffeurdiensten",
+        "luxus-und-privatsphaere-fuer-kunden-und-partner",
+        "sicherheit-und-schutz",
+        "stressfreies-reiseerlebnis",
+        "fazit"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "status": 200,
+      "sources": 2,
+      "texts": [
+        "So sorgen Sie für einen reibungslosen Flughafentransfer in München",
+        "",
+        "Zum Inhalt springen"
+      ],
+      "fragments": [
+        "main",
+        "1-die-wahl-des-richtigen-transferdienstleisters",
+        "2-buchen-sie-stattdessen-im-voraus-damit-sie-sich-um-nichts-mehr-kuemm",
+        "3-holen-sie-sich-also-einen-chauffeurdienst-der-flugueberwachung-anbie",
+        "4-kommunikation-mit-ihrem-chauffeur-ist-wichtig",
+        "5-seien-sie-vertraut-mit-dem-spezifischen-treffpunkt",
+        "6-auswahl-des-richtigen-transportmittels",
+        "7-suchen-sie-auch-nach-zusaetzlichen-einrichtungen",
+        "8-zoegern-sie-nicht-sonderwuensche-im-voraus-zu-aeussern",
+        "9-achten-sie-auf-die-verkehrsregeln",
+        "10-machen-sie-sich-bereit-fuer-ihre-neuen-aufgaben",
+        "11-rufen-sie-nur-serioese-chauffeurdienste-an",
+        "12-haben-sie-einen-reibungslosen-und-stressfreien-transfer"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/",
+      "status": 200,
+      "sources": 4,
+      "texts": [
+        "Top 5 Anlässe für die Buchung einer Limousine in München",
+        "",
+        "AnlässeTop 5 Anlässe für die Buchung einer Limousine in München"
+      ],
+      "fragments": [
+        "main",
+        "1-hochzeiten",
+        "2-unternehmensveranstaltungen",
+        "3-abibaelle",
+        "4-besondere-jubilaeen",
+        "5-stadtrundfahrten"
+      ],
+      "fragMissing": []
+    },
+    {
+      "target": "/favicon.svg",
+      "status": 200,
+      "sources": 0,
+      "texts": [
+        "static"
+      ]
+    },
+    {
+      "target": "/images/limousinenservice-muenchen.webp",
+      "status": 200,
+      "sources": 0,
+      "texts": [
+        "static"
+      ]
+    },
+    {
+      "target": "/images/service-limousine.webp",
+      "status": 200,
+      "sources": 0,
+      "texts": [
+        "static"
+      ]
+    },
+    {
+      "target": "/images/blog/97fe25c09399fc10.webp",
+      "status": 200,
+      "sources": 0,
+      "texts": [
+        "static"
+      ]
+    }
+  ],
+  "external": [
+    {
+      "url": "https://wa.me/4915777779110?text=Hallo%20Munich%20Limo%20Service%2C%20ich%20m%C3%B6chte%20eine%20Fahrt%20anfragen.",
+      "sources": [
+        "/",
+        "/"
+      ]
+    },
+    {
+      "url": "https://allianz-arena.com/",
+      "sources": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+      "sources": [
+        "/",
+        "/"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJBePyaD1znkcR4upqlRtUG0Y",
+      "sources": [
+        "/",
+        "/"
+      ]
+    },
+    {
+      "url": "https://search.google.com/local/writereview?placeid=ChIJBePyaD1znkcR4upqlRtUG0Y",
+      "sources": [
+        "/",
+        "/"
+      ]
+    },
+    {
+      "url": "https://messe-muenchen.de/",
+      "sources": [
+        "/",
+        "/business-chauffeur-munchen/"
+      ]
+    },
+    {
+      "url": "https://www.munich-airport.com/",
+      "sources": [
+        "/"
+      ]
+    },
+    {
+      "url": "https://www.google.com/maps/dir/?api=1&destination=Carl-Zeiss-Ring%2015a%2C%2085737%20Ismaning%2C%20Deutschland&destination_place_id=ChIJBePyaD1znkcR4upqlRtUG0Y",
+      "sources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/"
+      ]
+    },
+    {
+      "url": "https://techsoftsystem.com/",
+      "sources": [
+        "/",
+        "/limousinenservice-flughafen-munchen/"
+      ]
+    },
+    {
+      "url": "https://www.munich-airport.de/",
+      "sources": [
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/"
+      ]
+    },
+    {
+      "url": "https://munichlimoservice.com/business-chauffeur-munchen/",
+      "sources": [
+        "/limousinenservice-flughafen-munchen/"
+      ]
+    },
+    {
+      "url": "https://db.info/muenchen-hbf",
+      "sources": [
+        "/limousinenservice-flughafen-munchen/"
+      ]
+    },
+    {
+      "url": "https://munichlimoservice.com/chauffeurservice-stundenweise-munchen/",
+      "sources": [
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/"
+      ]
+    },
+    {
+      "url": "https://munichlimoservice.com/limousinenservice-munchen-salzburg/",
+      "sources": [
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/"
+      ]
+    },
+    {
+      "url": "https://munichlimoservice.com/event-chauffeur-munchen/",
+      "sources": [
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/"
+      ]
+    },
+    {
+      "url": "https://munichlimoservice.com/limousine-mieten-munchen/",
+      "sources": [
+        "/limousinenservice-flughafen-munchen/",
+        "/business-chauffeur-munchen/"
+      ]
+    },
+    {
+      "url": "https://www.munich.travel/",
+      "sources": [
+        "/chauffeurservice-stundenweise-munchen/",
+        "/limousine-mieten-munchen/"
+      ]
+    },
+    {
+      "url": "https://www.salzburg.info/en/travel-info",
+      "sources": [
+        "/limousinenservice-munchen-salzburg/"
+      ]
+    },
+    {
+      "url": "https://allianz-arena.com/en",
+      "sources": [
+        "/event-chauffeur-munchen/"
+      ]
+    },
+    {
+      "url": "https://www.bahn.de/",
+      "sources": [
+        "/blog/chauffeurservice-wartezeit/",
+        "/blog/fahrservice-fur-mehrere-termine/"
+      ]
+    },
+    {
+      "url": "https://www.muenchen.de/",
+      "sources": [
+        "/blog/fahrservice-fur-mehrere-termine/",
+        "/blog/chauffeur-auf-stundenbasis/"
+      ]
+    },
+    {
+      "url": "https://www.mvv-muenchen.de/",
+      "sources": [
+        "/blog/chauffeur-auf-stundenbasis/",
+        "/blog/firmenfahrservice-oder-mietwagen/"
+      ]
+    },
+    {
+      "url": "https://www.s-bahn-muenchen.de/de/fahren/flughafen",
+      "sources": [
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/"
+      ]
+    },
+    {
+      "url": "https://www.airportbus-muenchen.de/de",
+      "sources": [
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/"
+      ]
+    },
+    {
+      "url": "https://www.muenchen.de/veranstaltungen/oktoberfest/festzelte",
+      "sources": [
+        "/blog/oktoberfest-munchen-termine-tipps-infos/"
+      ]
+    },
+    {
+      "url": "https://www.oktoberfest-booking.com/de",
+      "sources": [
+        "/blog/oktoberfest-munchen-termine-tipps-infos/"
+      ]
+    },
+    {
+      "url": "https://www.muenchen.de/veranstaltungen/oktoberfest/oide-wiesn-das-historische-oktoberfest",
+      "sources": [
+        "/blog/oktoberfest-munchen-termine-tipps-infos/"
+      ]
+    },
+    {
+      "url": "https://www.bayerischerhof.de/",
+      "sources": [
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/"
+      ]
+    },
+    {
+      "url": "https://www.roccofortehotels.com/hotels-and-resorts/the-charles-hotel/",
+      "sources": [
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/"
+      ]
+    },
+    {
+      "url": "https://www.dallmayr.com/de/",
+      "sources": [
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/"
+      ]
+    },
+    {
+      "url": "https://www.p1-club.de/",
+      "sources": [
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/"
+      ]
+    },
+    {
+      "url": "https://hvj.de/de/",
+      "sources": [
+        "/blog/wie-man-eine-hochzeit-in-munchen-plant/"
+      ]
+    },
+    {
+      "url": "https://www.tegernsee.com/",
+      "sources": [
+        "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/"
+      ]
+    },
+    {
+      "url": "https://firmeneintrag.de/poi/munich-limo-service-ismaning/",
+      "sources": [
+        "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/"
+      ]
+    },
+    {
+      "url": "https://www.hotfrog.de/company/96e6841d087355eea07b3506ac33ed91",
+      "sources": [
+        "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/"
+      ]
+    }
+  ],
+  "axe": [
+    {
+      "route": "/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/limousinenservice-flughafen-munchen/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/business-chauffeur-munchen/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/chauffeurservice-stundenweise-munchen/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/limousine-mieten-munchen/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/limousinenservice-munchen-salzburg/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/event-chauffeur-munchen/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/book-online/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/fuhrpark/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/fuhrpark/first-class/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/ueber-uns/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/kontakt/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/impressum/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/datenschutz/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/agb/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/chauffeurservice-wartezeit/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/blog/seite/2/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/book-online/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/kontakt/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/limousinenservice-flughafen-munchen/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/fuhrpark/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "route": "/blog/chauffeurservice-wartezeit/",
+      "width": 390,
+      "violations": []
+    }
+  ],
+  "overflow": [],
+  "fragments": [],
+  "functional": {
+    "homeHero": {
+      "ctas": [
+        {
+          "href": "#anfrage",
+          "text": "Fahrt anfragen"
+        },
+        {
+          "href": "https://wa.me/4915777779110?text=Hallo%20Munich%20Limo%20Service%2C%20ich%20m%C3%B6chte%20eine%20Fahrt%20anfragen.",
+          "text": "WhatsApp"
+        },
+        {
+          "href": "/fuhrpark/",
+          "text": "FLEET ENTDECKEN"
+        }
+      ],
+      "targetExists": true
+    },
+    "faq": {
+      "openBefore": null,
+      "openAfter": ""
+    },
+    "fleetTabs": {
+      "endSelectsGroupVan": "true",
+      "wrapsToBusiness": "true"
+    },
+    "klassePrefill": {
+      "fleetSelect": "First Class",
+      "selectedClassText": "Gewünschte Fleet: First Class"
+    },
+    "formStructure": {
+      "controls": [
+        {
+          "name": "Fleet",
+          "type": "select-one",
+          "required": false
+        },
+        {
+          "name": "Service",
+          "type": "select-one",
+          "required": false
+        },
+        {
+          "name": "Abholort",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Ziel",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Datum",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "Uhrzeit",
+          "type": "time",
+          "required": true
+        },
+        {
+          "name": "Personen",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "Gepäckstücke",
+          "type": "number",
+          "required": true
+        },
+        {
+          "name": "Flugnummer",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "Telefon",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "E-Mail",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "Nachricht",
+          "type": "textarea",
+          "required": false
+        },
+        {
+          "name": "website",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "Datenschutz",
+          "type": "checkbox",
+          "required": true
+        }
+      ],
+      "serviceOptions": [
+        "Flughafentransfer",
+        "Chauffeurservice",
+        "Stundenbuchung",
+        "Businessfahrt",
+        "City-to-City",
+        "Event / VIP",
+        "Roadshow",
+        "Gruppentransfer",
+        "Hoteltransfer",
+        "Messe",
+        "Hochzeit"
+      ],
+      "submitText": "Anfrage vorbereiten"
+    },
+    "preparedForm": {
+      "title": "Ihre Anfrage ist vorbereitet.",
+      "summaryVisible": true,
+      "waHref": "https://wa.me/4915777779110?text=*Munich%20Limo%20Service%20%C2%B7%20Fahrtanfrage*%0AHallo%20Munich%20Limo%20Service%2C%20ich%20m%C3%B6chte%20folgende%20Fahrt%20anfragen%3A%0A%0A*REISEDETAILS*%0AService%3A%20Flughafentransfer%0AAbholort%3A%20Flughafen%20M%C3%BCnchen%20Terminalsstra%C3%9Fe%201%0AZiel%3A%20Hotel%20Bayerischer%20Hof%2C%20M%C3%BCnchen%0ADatum%3A%202027-02-10%0AUhrzeit%3A%2013%3A00%0APersonen%3A%201%0AGep%C3%A4ckst%C3%BCcke%3A%200%0AFlugnummer%3A%20LH%20192%0A%0A*KONTAKTDATEN*%0AName%3A%20Test%20Gast%0ATelefon%3A%20%2B491234567890%0AE-Mail%3A%20test%40example.org%0A%0ABitte%20best%C3%A4tigen%20Sie%20Verf%C3%BCgbarkeit%20und%20Preis.%20Vielen%20Dank!",
+      "summaryText": "Ihre Anfrage ist vorbereitet.\n\nSie können die vollständige Anfrage alternativ über WhatsApp senden. Eine Fahrt gilt erst nach persönlicher Bestätigung als gebucht.\n\n*Munich Limo Service · Fahrtanfrage*\nHallo Munich Limo Service, ich möchte folgende Fahrt anfragen:\n\n*REISEDETAILS*\nService: Flughafentransfer\nAbholort: Flughafen München Terminalsstraße 1\nZiel: Hotel Bayerischer Hof, München\nDatum: 2027-02-10\nUhrzeit: 13:00\nPersonen: 1\nGepäckstücke: 0\nFlugnummer: LH 192\n\n*KONTAKTDATEN*\nName: Test Ga",
+      "consentProviderNote": "Bereiten Sie Ihre Anfrage vor und öffnen Sie sie anschließend in WhatsApp."
+    },
+    "kontakt320": {
+      "scrollW": 320,
+      "innerW": 320
+    },
+    "languageSelector": {
+      "present": true,
+      "ariaLabel": "DE – Sprache wählen. Aktuell: Deutsch",
+      "text": "DE",
+      "expanded": "false",
+      "optionsOpened": 7,
+      "expandedAfterEscape": "false"
+    },
+    "mobileMenu": {
+      "links": 12,
+      "expanded": "true",
+      "menuVisible": true
+    },
+    "eto": [
+      {
+        "route": "/",
+        "sized": true,
+        "framePresent": true,
+        "frameSrc": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "frameHeight": 309,
+        "stageOverflow": false,
+        "privacyLink": true,
+        "fallbackLink": true
+      },
+      {
+        "route": "/limousinenservice-flughafen-munchen/",
+        "sized": true,
+        "framePresent": true,
+        "frameSrc": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "frameHeight": 316,
+        "stageOverflow": false,
+        "privacyLink": true,
+        "fallbackLink": true
+      },
+      {
+        "route": "/book-online/",
+        "sized": true,
+        "framePresent": true,
+        "frameSrc": "https://app.munichlimoservice.com/booking?site_key=b10456207da2cb6b8e871581f8dd27b2",
+        "frameHeight": 370,
+        "stageOverflow": false,
+        "privacyLink": true,
+        "fallbackLink": true
+      }
+    ],
+    "notFound": {
+      "status": 404,
+      "h1": "Hier geht eszurück auf Ihren Weg."
+    }
+  },
+  "screenshots": [
+    "docs/migration/reports/prelaunch-audit/screenshot-home-desktop.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-home-mobile.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-book-online-desktop.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-book-online-mobile.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-service-desktop.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-service-mobile.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-limousine-mieten-desktop.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-kontakt-mobile.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-blog-desktop.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-agb-mobile.png",
+    "docs/migration/reports/prelaunch-audit/screenshot-datenschutz-mobile.png"
+  ],
+  "consoleErrors": [
+    {
+      "route": "/limousinenservice-flughafen-munchen/",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "route": "/event-chauffeur-munchen/",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    },
+    {
+      "route": "/book-online/",
+      "text": "Permissions policy violation: unload is not allowed in this document."
+    }
+  ],
+  "pageErrors": [],
+  "redirectSummary": {
+    "total": 174,
+    "verified": 174,
+    "failures": 0,
+    "uniqueSources": 174
+  },
+  "notFound": {
+    "status": 404
+  },
+  "robotsTxt": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/",
+  "sitemapUrlCount": 0,
+  "summary": {
+    "routes": 45,
+    "httpNon200": [],
+    "h1NotOne": [],
+    "missingCanonicalLocal": [
+      "/",
+      "/book-online/",
+      "/fuhrpark/",
+      "/fuhrpark/business-class/",
+      "/fuhrpark/first-class/",
+      "/fuhrpark/electric-premium/",
+      "/fuhrpark/business-van/",
+      "/fuhrpark/group-van/",
+      "/ueber-uns/",
+      "/kontakt/",
+      "/impressum/",
+      "/datenschutz/",
+      "/agb/",
+      "/blog/",
+      "/blog/seite/2/",
+      "/blog/seite/3/",
+      "/blog/chauffeurservice-wartezeit/",
+      "/blog/fahrservice-fur-mehrere-termine/",
+      "/blog/chauffeur-stundenbuchung/",
+      "/blog/chauffeur-auf-stundenbasis/",
+      "/blog/chauffeur-kosten-pro-stunde/",
+      "/blog/firmenfahrservice-oder-mietwagen/",
+      "/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "/blog/messe-munchen-anreise/",
+      "/blog/transport-fur-geschaftsgaste/",
+      "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/"
+    ],
+    "missingDesc": [],
+    "longTitles": [
+      [
+        "/kontakt/",
+        29,
+        "Kontakt | Munich Limo Service"
+      ],
+      [
+        "/blog/",
+        26,
+        "Blog | Munich Limo Service"
+      ],
+      [
+        "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+        85,
+        "Geschäftsreise nach München: Tipps für eine stressfreie Anreise | Munich Limo Service"
+      ],
+      [
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+        86,
+        "Wie kommt man am besten vom Flughafen München in die Innenstadt? | Munich Limo Service"
+      ],
+      [
+        "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+        76,
+        "Wie funktioniert die Buchung eines Limousinenservices? | Munich Limo Service"
+      ],
+      [
+        "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+        85,
+        "Für welche Anlässe lohnt sich ein Limousinenservice in München? | Munich Limo Service"
+      ],
+      [
+        "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+        80,
+        "Woran erkennt man einen professionellen Limousinenservice? | Munich Limo Service"
+      ],
+      [
+        "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+        77,
+        "Taxi oder Limousinenservice: Was sind die Unterschiede? | Munich Limo Service"
+      ],
+      [
+        "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+        66,
+        "Was kostet ein Limousinenservice in München? | Munich Limo Service"
+      ],
+      [
+        "/blog/oktoberfest-munchen-termine-tipps-infos/",
+        70,
+        "Oktoberfest München 2025 | Termine, Tipps, Infos | Munich Limo Service"
+      ],
+      [
+        "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+        78,
+        "Die besten Strandresorts in München für Ihren Kurzurlaub | Munich Limo Service"
+      ],
+      [
+        "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+        78,
+        "Privater Chauffeurservice für Geschäftsreisen in München | Munich Limo Service"
+      ],
+      [
+        "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+        88,
+        "So sorgen Sie für einen reibungslosen Flughafentransfer in München | Munich Limo Service"
+      ],
+      [
+        "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/",
+        78,
+        "Top 5 Anlässe für die Buchung einer Limousine in München | Munich Limo Service"
+      ]
+    ],
+    "longDescs": [
+      [
+        "/impressum/",
+        70
+      ],
+      [
+        "/datenschutz/",
+        79
+      ],
+      [
+        "/blog/seite/2/",
+        67
+      ],
+      [
+        "/blog/seite/3/",
+        67
+      ],
+      [
+        "/blog/chauffeurservice-wartezeit/",
+        223
+      ],
+      [
+        "/blog/fahrservice-fur-mehrere-termine/",
+        224
+      ],
+      [
+        "/blog/chauffeur-stundenbuchung/",
+        218
+      ],
+      [
+        "/blog/chauffeur-auf-stundenbasis/",
+        227
+      ],
+      [
+        "/blog/chauffeur-kosten-pro-stunde/",
+        222
+      ],
+      [
+        "/blog/firmenfahrservice-oder-mietwagen/",
+        222
+      ],
+      [
+        "/blog/chauffeurservice-fur-fuhrungskrafte/",
+        225
+      ],
+      [
+        "/blog/messe-munchen-anreise/",
+        225
+      ],
+      [
+        "/blog/transport-fur-geschaftsgaste/",
+        222
+      ],
+      [
+        "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+        224
+      ],
+      [
+        "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+        222
+      ],
+      [
+        "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+        226
+      ],
+      [
+        "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+        226
+      ],
+      [
+        "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+        224
+      ],
+      [
+        "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+        218
+      ],
+      [
+        "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+        226
+      ],
+      [
+        "/blog/oktoberfest-munchen-termine-tipps-infos/",
+        218
+      ],
+      [
+        "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+        225
+      ],
+      [
+        "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+        227
+      ],
+      [
+        "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+        222
+      ],
+      [
+        "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+        225
+      ],
+      [
+        "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+        218
+      ],
+      [
+        "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/",
+        219
+      ]
+    ],
+    "indexableLocal": [],
+    "noindexPages": [
+      "/",
+      "/limousinenservice-flughafen-munchen/",
+      "/business-chauffeur-munchen/",
+      "/chauffeurservice-stundenweise-munchen/",
+      "/limousine-mieten-munchen/",
+      "/limousinenservice-munchen-salzburg/",
+      "/event-chauffeur-munchen/",
+      "/book-online/",
+      "/fuhrpark/",
+      "/fuhrpark/business-class/",
+      "/fuhrpark/first-class/",
+      "/fuhrpark/electric-premium/",
+      "/fuhrpark/business-van/",
+      "/fuhrpark/group-van/",
+      "/ueber-uns/",
+      "/kontakt/",
+      "/impressum/",
+      "/datenschutz/",
+      "/agb/",
+      "/blog/",
+      "/blog/seite/2/",
+      "/blog/seite/3/",
+      "/blog/chauffeurservice-wartezeit/",
+      "/blog/fahrservice-fur-mehrere-termine/",
+      "/blog/chauffeur-stundenbuchung/",
+      "/blog/chauffeur-auf-stundenbasis/",
+      "/blog/chauffeur-kosten-pro-stunde/",
+      "/blog/firmenfahrservice-oder-mietwagen/",
+      "/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "/blog/messe-munchen-anreise/",
+      "/blog/transport-fur-geschaftsgaste/",
+      "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "/blog/top-5-anlasse-fur-die-buchung-einer-limousine-in-munchen/"
+    ],
+    "jsonLdErrors": [],
+    "missingAlt": [],
+    "brokenInternal": [],
+    "fragmentIssues": [],
+    "orphanPages": [],
+    "axeViolations": [],
+    "overflowCount": 0,
+    "overflow": [],
+    "consoleErrorCount": 3,
+    "pageErrorCount": 0,
+    "redirects": {
+      "total": 174,
+      "verified": 174,
+      "failures": 0,
+      "uniqueSources": 174
+    }
+  }
+}

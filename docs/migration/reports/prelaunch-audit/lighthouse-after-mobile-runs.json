@@ -1,0 +1,88 @@
+{
+  "runs": [
+    {
+      "file": "lighthouse-after-mobile-1.json",
+      "perf": 95,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 66,
+      "lcp": 2635,
+      "fcp": 1305,
+      "cls": 0,
+      "tbt": 159,
+      "si": 1751,
+      "ttfb": 189,
+      "lighthouseVersion": "13.5.0",
+      "fetchTime": "2026-12-18T14:56:37.094Z"
+    },
+    {
+      "file": "lighthouse-after-mobile-2.json",
+      "perf": 97,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 66,
+      "lcp": 2584,
+      "fcp": 1242,
+      "cls": 0,
+      "tbt": 41,
+      "si": 1269,
+      "ttfb": 13,
+      "lighthouseVersion": "13.5.0",
+      "fetchTime": "2026-12-18T14:56:49.320Z"
+    },
+    {
+      "file": "lighthouse-after-mobile-3.json",
+      "perf": 96,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 66,
+      "lcp": 2672,
+      "fcp": 1167,
+      "cls": 0,
+      "tbt": 27,
+      "si": 1183,
+      "ttfb": 10,
+      "lighthouseVersion": "13.5.0",
+      "fetchTime": "2026-12-18T14:57:00.950Z"
+    }
+  ],
+  "median": {
+    "perf": 96,
+    "lcp": 2635,
+    "fcp": 1242,
+    "cls": 0,
+    "tbt": 41,
+    "si": 1269
+  },
+  "desktop": {
+    "file": "lighthouse-desktop-home.json",
+    "perf": 100,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 66,
+    "lcp": 579,
+    "fcp": 290,
+    "cls": 0,
+    "tbt": 0,
+    "si": 472,
+    "ttfb": 12,
+    "lighthouseVersion": "13.5.0",
+    "fetchTime": "2026-12-18T14:57:12.523Z"
+  },
+  "bookOnlineMobile": {
+    "file": "lighthouse-mobile-book-online.json",
+    "perf": 99,
+    "a11y": 100,
+    "bp": 100,
+    "seo": 63,
+    "lcp": 2262,
+    "fcp": 1001,
+    "cls": 0,
+    "tbt": 39,
+    "si": 1001,
+    "ttfb": 17,
+    "lighthouseVersion": "13.5.0",
+    "fetchTime": "2026-12-18T14:57:24.187Z"
+  },
+  "mode": "SITE_READY=false local preview (noindex)"
+}
