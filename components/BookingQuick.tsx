@@ -1,5 +1,5 @@
 import type {ReactNode} from 'react';
-import BookingEmbed from './BookingEmbed';
+import BookingEmbed, {type BookingEmbedType} from './BookingEmbed';
 
 type Props = {
   id: string;
@@ -7,9 +7,19 @@ type Props = {
   title: ReactNode;
   lead: string;
   tone?: 'light' | 'sage' | 'paper' | 'forest';
+  autoLoad?: boolean;
+  type?: BookingEmbedType;
 };
 
-export default function BookingQuick({id, eyebrow = 'ONLINE BUCHUNG', title, lead, tone = 'light'}: Props) {
+export default function BookingQuick({
+  id,
+  eyebrow = 'ONLINE BUCHUNG',
+  title,
+  lead,
+  tone = 'light',
+  autoLoad = false,
+  type = 'booking',
+}: Props) {
   return (
     <section
       className={`section booking-quick booking-quick-${tone}`}
@@ -29,7 +39,7 @@ export default function BookingQuick({id, eyebrow = 'ONLINE BUCHUNG', title, lea
           </p>
         </div>
       </div>
-      <BookingEmbed compact/>
+      <BookingEmbed compact autoLoad={autoLoad} type={type}/>
     </section>
   );
 }

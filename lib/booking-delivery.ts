@@ -1,12 +1,28 @@
+import nodemailer from 'nodemailer';
 import {business} from './business';
 import {bookingMessage} from './booking-message';
 export const bookingFields=['Service','Fleet','Abholort','Ziel','Datum','Uhrzeit','Personen','Gepäckstücke','Flugnummer','Stunden','Name','Telefon','E-Mail','Nachricht'] as const;
 export type Booking=Record<(typeof bookingFields)[number],string>;
 export type DeliveryStatus='not_configured'|'accepted'|'failed'|'unknown';
+export function smtpConfigured(){return Boolean(process.env.SMTP_HOST&&process.env.SMTP_USER&&process.env.SMTP_PASS&&(process.env.BOOKING_EMAIL_FROM||process.env.SMTP_USER)&&(process.env.BOOKING_EMAIL_TO||process.env.SMTP_USER))}
+export function resendConfigured(){return Boolean(process.env.RESEND_API_KEY&&process.env.BOOKING_EMAIL_FROM&&process.env.BOOKING_EMAIL_TO)}
 export function deliveryConfiguration(){return {
- email:Boolean(process.env.RESEND_API_KEY&&process.env.BOOKING_EMAIL_FROM&&process.env.BOOKING_EMAIL_TO),
+ email:smtpConfigured()||resendConfigured(),
  whatsapp:Boolean(process.env.TWILIO_ACCOUNT_SID&&process.env.TWILIO_AUTH_TOKEN&&process.env.TWILIO_WHATSAPP_FROM&&process.env.TWILIO_WHATSAPP_CONTENT_SID),
 }}
+export function createSmtpTransport(){
+ const port=Number(process.env.SMTP_PORT||465);
+ const secure=process.env.SMTP_SECURE?process.env.SMTP_SECURE==='true':port===465;
+ return nodemailer.createTransport({
+  host:process.env.SMTP_HOST,
+  port:Number.isFinite(port)?port:465,
+  secure,
+  auth:{user:process.env.SMTP_USER,pass:process.env.SMTP_PASS},
+  connectionTimeout:10000,
+  greetingTimeout:10000,
+  socketTimeout:12000,
+ });
+}
 export function validateBooking(input:unknown):Booking|null{
  if(!input||typeof input!=='object'||Array.isArray(input))return null;
  const raw=input as Record<string,unknown>;const result={} as Booking;
@@ -29,9 +45,31 @@ export function emailLayout(booking:Booking,reference:string){
 }
 export function plainBooking(booking:Booking){const data=new FormData();for(const key of bookingFields)data.set(key,booking[key]);return bookingMessage(data)}
 export function whatsappVariables(booking:Booking,reference:string){const values=[reference,...bookingFields.map(key=>booking[key]||'—')];return Object.fromEntries(values.map((value,index)=>[String(index+1),value.replace(/[\r\n\t]+/g,' ').replace(/ {2,}/g,' ')]))}
-export async function sendEmail(booking:Booking,reference:string,fetcher:typeof fetch=fetch):Promise<DeliveryStatus>{
+export async function sendEmail(booking:Booking,reference:string,fetcher:typeof fetch=fetch,transport?:Pick<ReturnType<typeof createSmtpTransport>,'sendMail'>):Promise<DeliveryStatus>{
  if(!deliveryConfiguration().email)return 'not_configured';
- try{const response=await fetcher('https://api.resend.com/emails',{method:'POST',signal:AbortSignal.timeout(12000),headers:{Authorization:`Bearer ${process.env.RESEND_API_KEY}`,'Content-Type':'application/json','Idempotency-Key':`booking-${reference}`},body:JSON.stringify({from:process.env.BOOKING_EMAIL_FROM,to:[process.env.BOOKING_EMAIL_TO],reply_to:booking['E-Mail'],subject:`Munich Limo Service · Fahrtanfrage ${reference} · ${booking.Datum}`,html:emailLayout(booking,reference),text:`Referenz: ${reference}\n\n${plainBooking(booking)}`})});if(!response.ok)return response.status>=500?'unknown':'failed';const data=await response.json();return data.id?'accepted':'unknown';}catch{return 'unknown'}
+ const subject=`Munich Limo Service · Fahrtanfrage ${reference} · ${booking.Datum}`;
+ const html=emailLayout(booking,reference);
+ const text=`Referenz: ${reference}\n\n${plainBooking(booking)}`;
+ if(smtpConfigured()){
+  const mailer=transport||createSmtpTransport();
+  try{
+   const info=await mailer.sendMail({
+    from:process.env.BOOKING_EMAIL_FROM||process.env.SMTP_USER,
+    to:process.env.BOOKING_EMAIL_TO||process.env.SMTP_USER,
+    replyTo:booking['E-Mail'],
+    subject,
+    html,
+    text,
+    headers:{'X-Booking-Reference':reference},
+   });
+   return info.messageId&&(!Array.isArray(info.accepted)||info.accepted.length>0)?'accepted':'unknown';
+  }catch(error){
+   const err=error as {code?:string;responseCode?:number};
+   if(err?.code==='EAUTH'||(typeof err?.responseCode==='number'&&err.responseCode>=500&&err.responseCode<600))return 'failed';
+   return 'unknown';
+  }
+ }
+ try{const response=await fetcher('https://api.resend.com/emails',{method:'POST',signal:AbortSignal.timeout(12000),headers:{Authorization:`Bearer ${process.env.RESEND_API_KEY}`,'Content-Type':'application/json','Idempotency-Key':`booking-${reference}`},body:JSON.stringify({from:process.env.BOOKING_EMAIL_FROM,to:[process.env.BOOKING_EMAIL_TO],reply_to:booking['E-Mail'],subject,html,text})});if(!response.ok)return response.status>=500?'unknown':'failed';const data=await response.json();return data.id?'accepted':'unknown';}catch{return 'unknown'}
 }
 export async function sendWhatsApp(booking:Booking,reference:string,fetcher:typeof fetch=fetch):Promise<DeliveryStatus>{
  if(!deliveryConfiguration().whatsapp)return 'not_configured';

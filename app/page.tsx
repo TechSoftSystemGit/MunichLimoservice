@@ -76,6 +76,8 @@ export default function Home() {
         title={<>Ihre Fahrt <em>direkt online buchen</em></>}
         lead="Wählen Sie Strecke, Fahrzeugklasse und Uhrzeit im Buchungssystem von ETO. Die Verfügbarkeit sehen Sie direkt bei der Auswahl."
         tone="sage"
+        autoLoad
+        type="booking"
       />
       <GoogleReviews/>
 

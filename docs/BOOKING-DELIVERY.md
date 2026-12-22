@@ -4,7 +4,15 @@ Implementation is ready; live delivery is **not activated**. No recipient email 
 
 ## Email
 
-Set `RESEND_API_KEY`, `BOOKING_EMAIL_FROM` (a verified sender/domain), and `BOOKING_EMAIL_TO` (the business inbox, to be supplied later). Never use a visitor-provided address as the sender or recipient. Visitor email is Reply-To only. Each email includes a forest-green header, request reference, travel details table, contact details table, additional wishes, and a plain-text alternative. HTML values are escaped.
+Automatic email delivery supports **SMTP (e.g. Hostinger Mail)** or **Resend** (fallback when SMTP is not configured).
+
+### Hostinger SMTP (recommended)
+
+Set `SMTP_HOST=smtp.hostinger.com`, `SMTP_PORT=465`, `SMTP_SECURE=true`, `SMTP_USER` (e.g. `info@munichlimoservice.com`), `SMTP_PASS`, `BOOKING_EMAIL_FROM` (defaults to `SMTP_USER`), and `BOOKING_EMAIL_TO` (defaults to `SMTP_USER`). Store real credentials in `.env.local` locally or as server environment variables on Hostinger — never commit them to Git.
+
+### Resend (optional alternative)
+
+Set `RESEND_API_KEY`, `BOOKING_EMAIL_FROM` (a verified sender/domain), and `BOOKING_EMAIL_TO`. Never use a visitor-provided address as the sender or recipient. Visitor email is Reply-To only. Each email includes a forest-green header, request reference, travel details table, contact details table, additional wishes, and a plain-text alternative. HTML values are escaped.
 
 Documentation: https://resend.com/docs/api-reference/emails/send-email
 
