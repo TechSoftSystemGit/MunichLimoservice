@@ -9,8 +9,13 @@ type Receipt={hash:string;email:DeliveryStatus;whatsapp:DeliveryStatus;updated:s
 const json=(data:unknown,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}});
 export function GET(){return json(deliveryConfiguration())}
 export async function POST(request:Request){
- const origin=request.headers.get('origin');const allowed=process.env.NEXT_PUBLIC_SITE_URL||new URL(request.url).origin;
- if(!origin||origin!==allowed.replace(/\/$/,''))return json({error:'origin'},403);
+ const origin=request.headers.get('origin');
+ const host=(request.headers.get('x-forwarded-host')||request.headers.get('host')||'').split(',')[0].trim();
+ const proto=(request.headers.get('x-forwarded-proto')||'').split(',')[0].trim()||new URL(request.url).protocol.replace(':','');
+ const allowedOrigins=new Set<string>([new URL(request.url).origin]);
+ if(process.env.NEXT_PUBLIC_SITE_URL)allowedOrigins.add(process.env.NEXT_PUBLIC_SITE_URL.replace(/\/$/,''));
+ if(host)allowedOrigins.add(`${proto}://${host}`);
+ if(!origin||!allowedOrigins.has(origin.replace(/\/$/,'')))return json({error:'origin'},403);
  if(!request.headers.get('content-type')?.startsWith('application/json'))return json({error:'content_type'},415);
  if(+(request.headers.get('content-length')||0)>16000)return json({error:'size'},413);
  const raw=await request.text();if(Buffer.byteLength(raw)>16000)return json({error:'size'},413);

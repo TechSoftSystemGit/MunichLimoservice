@@ -1,8 +1,377 @@
 'use client';
 import WhatsAppIcon from './WhatsAppIcon';
-import {useEffect,useRef,useState, type FormEvent} from 'react';
+import {useEffect, useRef, useState, type FormEvent} from 'react';
 import {business} from '@/lib/business';
 import {bookingMessage} from '@/lib/booking-message';
 import {trackEvent} from '@/lib/analytics';
-const options=['Flughafentransfer','Chauffeurservice','Stundenbuchung','Businessfahrt','City-to-City','Event / VIP','Roadshow','Gruppentransfer','Hoteltransfer','Messe','Hochzeit'] as const;
-export default function BookingForm({initialService = options[0]}: {initialService?: (typeof options)[number]} = {}){const [automatic,setAutomatic]=useState(false);const [sending,setSending]=useState(false);const [delivery,setDelivery]=useState<Record<string,string>|null>(null);const requestId=useRef('');useEffect(()=>{fetch('/api/booking/').then(r=>r.json()).then(c=>setAutomatic(Boolean(c.email||c.whatsapp))).catch(()=>{})},[]);const [service,setService]=useState<string>(initialService);const [message,setMessage]=useState('');const [url,setUrl]=useState('');const [copied,setCopied]=useState(false);const [vehicleClass,setVehicleClass]=useState('');useEffect(()=>{const requested=new URLSearchParams(window.location.search).get('klasse');if(requested&&['Business Class','First Class','Electric Premium','Business Van','Group Van'].includes(requested))setVehicleClass(requested)},[]);async function submit(event:FormEvent<HTMLFormElement>){event.preventDefault();const form=event.currentTarget;const data=new FormData(form);if(data.get('website'))return;const text=bookingMessage(data);setMessage(text);setUrl(`https://wa.me/${business.whatsapp}?text=${encodeURIComponent(text)}`);setCopied(false);setDelivery(null);if(automatic){setSending(true);requestId.current||=crypto.randomUUID();try{const response=await fetch('/api/booking/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:requestId.current,consent:data.get('Datenschutz')!==null,website:data.get('website'),fields:Object.fromEntries([...data.entries()].filter(([key])=>!['Datenschutz','website'].includes(key)))})});const result=await response.json();if(response.ok){setDelivery(result);if(result.email==='accepted'||result.whatsapp==='accepted'){trackEvent('generate_lead',{channel:result.email==='accepted'?'email':'whatsapp'},requestId.current)}}else setDelivery(['not_configured','validation','rate_limit','origin','content_type','size','json','id_conflict'].includes(result.error)?{error:result.error}: {error:result.error||'temporarily_unavailable',email:'unknown',whatsapp:'unknown'})}catch{setDelivery({error:'network',email:'unknown',whatsapp:'unknown'})}finally{setSending(false)}}requestAnimationFrame(()=>document.getElementById('request-summary')?.focus());}return <form className="booking-form" onSubmit={submit} onChange={()=>{if(sending)return;setMessage('');setUrl('');setCopied(false);setDelivery(null);requestId.current=''}} id="anfrage"><div className="form-head"><div><p className="eyebrow">IHRE REISEDETAILS</p><h2>Fahrt <em>anfragen.</em></h2></div><span>Unverbindliche Anfrage</span></div>{vehicleClass&&<div className="selected-class">Gewünschte Fleet: <strong>{vehicleClass}</strong></div>}<fieldset className="form-grid booking-fields" disabled={sending}><label>Fleet<select name="Fleet" value={vehicleClass} onChange={e=>setVehicleClass(e.target.value)}><option value="">Keine Präferenz</option>{['Business Class','First Class','Electric Premium','Business Van','Group Van'].map(name=><option key={name}>{name}</option>)}</select></label><label>Service<select name="Service" value={service} onChange={e=>{setService(e.target.value);setMessage('')}}>{options.map(o=><option key={o}>{o}</option>)}</select></label><label>Abholort<input name="Abholort" placeholder="Adresse, Hotel oder Flughafen" required maxLength={300}/></label><label>Ziel<input name="Ziel" placeholder="Wohin möchten Sie fahren?" required={service!=='Stundenbuchung'} maxLength={300}/></label><label>Datum<input name="Datum" type="date" required min={new Date().toLocaleDateString('en-CA')}/></label><label>Uhrzeit<input name="Uhrzeit" type="time" required/></label><label>Personen<input name="Personen" type="number" min="1" max="200" defaultValue="1" required/></label><label>Gepäckstücke<input name="Gepäckstücke" type="number" min="0" max="200" defaultValue="0" required/></label>{service==='Flughafentransfer'&&<label>Flugnummer<input name="Flugnummer" placeholder="z. B. LH 192" maxLength={30}/></label>}{service==='Stundenbuchung'&&<label>Gewünschte Stunden<input name="Stunden" type="number" min="1" max="72" required/></label>}<label>Ihr Name<input name="Name" autoComplete="name" required maxLength={150}/></label><label>Telefon<input name="Telefon" type="tel" autoComplete="tel" required maxLength={50}/></label><label>E-Mail<input name="E-Mail" type="email" autoComplete="email" required maxLength={200}/></label><label className="wide">Ihre Nachricht <span>(optional)</span><textarea name="Nachricht" placeholder="Weitere Stopps, Fahrzeugwunsch oder besondere Anforderungen" rows={3} maxLength={2000}/></label></fieldset><label className="honeypot" aria-hidden="true">Website<input name="website" tabIndex={-1} autoComplete="off"/></label><label className="consent"><input type="checkbox" name="Datenschutz" required/> <span>Ich habe die <a href="/datenschutz/">Datenschutzhinweise</a> gelesen. Mit dem Absenden darf Munich Limo Service meine Angaben zur Bearbeitung der Anfrage per E-Mail und WhatsApp verarbeiten.</span></label><div className="form-bottom"><p>{automatic?'Ihre Angaben werden zur Bearbeitung direkt an Munich Limo Service übermittelt.':'Bereiten Sie Ihre Anfrage vor und öffnen Sie sie anschließend in WhatsApp.'}</p><button className="button" type="submit" disabled={sending}>{sending?'Wird übermittelt…':automatic?'Anfrage senden':'Anfrage vorbereiten'} <WhatsAppIcon/></button></div>{message&&<div className="request-summary" id="request-summary" tabIndex={-1}><h3>{delivery&&(delivery.email==='accepted'||delivery.whatsapp==='accepted')?'Ihre Anfrage wurde zum Versand übernommen.':'Ihre Anfrage ist vorbereitet.'}</h3>{delivery&&<div className="delivery-status" role="status">{['email','whatsapp'].map(channel=><p key={channel}><strong>{channel==='email'?'E-Mail':'WhatsApp'}:</strong> {delivery[channel]==='accepted'?'Zum Versand übernommen.':delivery[channel]==='unknown'?'Versandbestätigung ausstehend. Bitte telefonisch prüfen, bevor Sie erneut senden.':delivery[channel]==='not_configured'?'Direktversand noch nicht verfügbar.':'Direktversand derzeit nicht möglich.'}</p>)}</div>}<p>{!delivery||(![delivery.email,delivery.whatsapp].includes('accepted')&&![delivery.email,delivery.whatsapp].includes('unknown'))?'Sie können die vollständige Anfrage alternativ über WhatsApp senden. ':''}Eine Fahrt gilt erst nach persönlicher Bestätigung als gebucht.</p><pre>{message}</pre><div className="actions">{delivery?.whatsapp!=='accepted'&&delivery?.whatsapp!=='unknown'&&<a className="button" href={url} target="_blank" rel="noopener noreferrer">In WhatsApp öffnen <WhatsAppIcon/></a>}<button type="button" className="text-link" onClick={async()=>{try{await navigator.clipboard.writeText(message);setCopied(true)}catch{setCopied(false)}}}>{copied?'Kopiert':'Text kopieren'}</button></div></div>}</form>}
+
+const options = [
+  'Flughafentransfer',
+  'Chauffeurservice',
+  'Stundenbuchung',
+  'Businessfahrt',
+  'City-to-City',
+  'Event / VIP',
+  'Roadshow',
+  'Gruppentransfer',
+  'Hoteltransfer',
+  'Messe',
+  'Hochzeit',
+] as const;
+
+const fleetOptions = [
+  'Business Class',
+  'First Class',
+  'Electric Premium',
+  'Business Van',
+  'Group Van',
+] as const;
+
+type SubmitState =
+  | {status: 'idle'}
+  | {status: 'success'; reference: string}
+  | {status: 'unknown'; reference: string; whatsappUrl: string}
+  | {status: 'error'; code: string; whatsappUrl: string};
+
+function buildWhatsAppHref(data: FormData) {
+  const text = bookingMessage(data);
+  return `https://wa.me/${business.whatsapp}?text=${encodeURIComponent(text)}`;
+}
+
+export default function BookingForm({
+  initialService = options[0],
+}: {
+  initialService?: (typeof options)[number];
+} = {}) {
+  const formRef = useRef<HTMLFormElement>(null);
+  const requestId = useRef('');
+  const [sending, setSending] = useState(false);
+  const [service, setService] = useState<string>(initialService);
+  const [vehicleClass, setVehicleClass] = useState('');
+  const [state, setState] = useState<SubmitState>({status: 'idle'});
+
+  useEffect(() => {
+    const requested = new URLSearchParams(window.location.search).get('klasse');
+    if (requested && (fleetOptions as readonly string[]).includes(requested)) {
+      setVehicleClass(requested);
+    }
+  }, []);
+
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const data = new FormData(form);
+    if (data.get('website')) return;
+
+    const whatsappHref = buildWhatsAppHref(data);
+    setSending(true);
+    setState({status: 'idle'});
+    requestId.current ||= crypto.randomUUID();
+    const currentRef = requestId.current;
+
+    try {
+      const response = await fetch('/api/booking/', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          id: currentRef,
+          consent: data.get('Datenschutz') !== null,
+          website: data.get('website'),
+          fields: Object.fromEntries(
+            [...data.entries()].filter(([key]) => !['Datenschutz', 'website'].includes(key)),
+          ),
+        }),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (response.ok && (result.email === 'accepted' || result.whatsapp === 'accepted')) {
+        trackEvent(
+          'generate_lead',
+          {channel: result.email === 'accepted' ? 'email' : 'whatsapp'},
+          currentRef,
+        );
+        form.reset();
+        setService(initialService);
+        setVehicleClass('');
+        requestId.current = '';
+        setState({status: 'success', reference: currentRef});
+      } else if (response.ok && (result.email === 'unknown' || result.whatsapp === 'unknown')) {
+        setState({status: 'unknown', reference: currentRef, whatsappUrl: whatsappHref});
+      } else {
+        setState({
+          status: 'error',
+          code: typeof result.error === 'string' ? result.error : 'temporarily_unavailable',
+          whatsappUrl: whatsappHref,
+        });
+      }
+    } catch {
+      setState({status: 'error', code: 'network', whatsappUrl: whatsappHref});
+    } finally {
+      setSending(false);
+    }
+    requestAnimationFrame(() => document.getElementById('request-summary')?.focus());
+  }
+
+  function sendViaWhatsApp() {
+    const form = formRef.current;
+    if (!form) return;
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    if (data.get('website')) return;
+    const whatsappHref = buildWhatsAppHref(data);
+    trackEvent('whatsapp_click', {source: 'booking_form'});
+    window.open(whatsappHref, '_blank', 'noopener,noreferrer');
+  }
+
+  const errorText =
+    state.status === 'error'
+      ? state.code === 'validation'
+        ? 'Bitte prüfen Sie Ihre Angaben (Datum, Uhrzeit, Telefonnummer und E-Mail-Adresse) und versuchen Sie es erneut.'
+        : state.code === 'rate_limit'
+          ? 'Es wurden zu viele Anfragen in kurzer Zeit gesendet. Bitte warten Sie einen Moment oder nutzen Sie WhatsApp.'
+          : 'Ihre Anfrage konnte gerade nicht per E-Mail übermittelt werden. Bitte versuchen Sie es erneut oder senden Sie Ihre Angaben direkt per WhatsApp.'
+      : '';
+
+  return (
+    <form
+      ref={formRef}
+      className="booking-form"
+      onSubmit={submit}
+      onChange={() => {
+        if (sending) return;
+        if (state.status !== 'idle') setState({status: 'idle'});
+        requestId.current = '';
+      }}
+      id="anfrage"
+    >
+      <div className="form-head">
+        <div>
+          <p className="eyebrow">IHRE REISEDETAILS</p>
+          <h2>
+            Fahrt <em>anfragen.</em>
+          </h2>
+        </div>
+        <span>Unverbindliche Anfrage</span>
+      </div>
+
+      {vehicleClass && (
+        <div className="selected-class">
+          Gewünschte Fleet: <strong>{vehicleClass}</strong>
+        </div>
+      )}
+
+      <fieldset className="form-grid booking-fields" disabled={sending}>
+        <label>
+          Fleet
+          <select
+            name="Fleet"
+            value={vehicleClass}
+            onChange={e => setVehicleClass(e.target.value)}
+          >
+            <option value="">Keine Präferenz</option>
+            {fleetOptions.map(name => (
+              <option key={name}>{name}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Service
+          <select
+            name="Service"
+            value={service}
+            onChange={e => setService(e.target.value)}
+          >
+            {options.map(o => (
+              <option key={o}>{o}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Abholort
+          <input
+            name="Abholort"
+            placeholder="Adresse, Hotel oder Flughafen"
+            required
+            maxLength={300}
+          />
+        </label>
+        <label>
+          Ziel
+          <input
+            name="Ziel"
+            placeholder="Wohin möchten Sie fahren?"
+            required={service !== 'Stundenbuchung'}
+            maxLength={300}
+          />
+        </label>
+        <label>
+          Datum
+          <input
+            name="Datum"
+            type="date"
+            required
+            min={new Date().toLocaleDateString('en-CA')}
+          />
+        </label>
+        <label>
+          Uhrzeit
+          <input name="Uhrzeit" type="time" required />
+        </label>
+        <label>
+          Personen
+          <input name="Personen" type="number" min="1" max="200" defaultValue="1" required />
+        </label>
+        <label>
+          Gepäckstücke
+          <input name="Gepäckstücke" type="number" min="0" max="200" defaultValue="0" required />
+        </label>
+        {service === 'Flughafentransfer' && (
+          <label>
+            Flugnummer
+            <input name="Flugnummer" placeholder="z. B. LH 192" maxLength={30} />
+          </label>
+        )}
+        {service === 'Stundenbuchung' && (
+          <label>
+            Gewünschte Stunden
+            <input name="Stunden" type="number" min="1" max="72" required />
+          </label>
+        )}
+        <label>
+          Ihr Name
+          <input name="Name" autoComplete="name" required maxLength={150} />
+        </label>
+        <label>
+          Telefon
+          <input name="Telefon" type="tel" autoComplete="tel" required maxLength={50} />
+        </label>
+        <label>
+          E-Mail
+          <input name="E-Mail" type="email" autoComplete="email" required maxLength={200} />
+        </label>
+        <label className="wide">
+          Ihre Nachricht <span>(optional)</span>
+          <textarea
+            name="Nachricht"
+            placeholder="Weitere Stopps, Fahrzeugwunsch oder besondere Anforderungen"
+            rows={3}
+            maxLength={2000}
+          />
+        </label>
+      </fieldset>
+
+      <label className="honeypot" aria-hidden="true">
+        Website
+        <input name="website" tabIndex={-1} autoComplete="off" />
+      </label>
+
+      <label className="consent">
+        <input type="checkbox" name="Datenschutz" required />{' '}
+        <span>
+          Ich habe die <a href="/datenschutz/">Datenschutzhinweise</a> gelesen. Mit dem Absenden darf
+          Munich Limo Service meine Angaben zur Bearbeitung der Anfrage per E-Mail und WhatsApp
+          verarbeiten.
+        </span>
+      </label>
+
+      <div className="form-bottom">
+        <p>
+          Senden Sie Ihre Anfrage direkt per E-Mail an Munich Limo Service oder öffnen Sie Ihre
+          Angaben direkt in WhatsApp.
+        </p>
+        <div className="form-actions">
+          <button className="button button-brass" type="submit" disabled={sending}>
+            {sending ? 'Wird gesendet …' : 'Anfrage senden'}
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm-1 2 9 6 9-6" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            className="button button-whatsapp"
+            disabled={sending}
+            onClick={sendViaWhatsApp}
+          >
+            Per WhatsApp senden <WhatsAppIcon />
+          </button>
+        </div>
+      </div>
+
+      {state.status === 'success' && (
+        <div
+          className="request-summary is-success"
+          id="request-summary"
+          tabIndex={-1}
+          role="status"
+        >
+          <h3>Vielen Dank! Ihre Anfrage wurde gesendet.</h3>
+          <p>
+            Wir haben Ihre Fahrtanfrage per E-Mail erhalten und melden uns schnellstmöglich
+            persönlich bei Ihnen. Eine Fahrt gilt erst nach persönlicher Bestätigung als gebucht.
+          </p>
+          <p className="request-reference">Referenz: {state.reference}</p>
+        </div>
+      )}
+
+      {state.status === 'unknown' && (
+        <div
+          className="request-summary is-error"
+          id="request-summary"
+          tabIndex={-1}
+          role="status"
+        >
+          <h3>Versandbestätigung ausstehend.</h3>
+          <p>
+            Bitte prüfen Sie kurz telefonisch unter{' '}
+            <a href={`tel:${business.phoneInternational}`}>{business.phoneDisplay}</a>, bevor Sie
+            die Anfrage erneut absenden, oder senden Sie die Angaben direkt per WhatsApp.
+          </p>
+          <div className="actions">
+            <a
+              className="button button-whatsapp"
+              href={state.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Per WhatsApp senden <WhatsAppIcon />
+            </a>
+          </div>
+        </div>
+      )}
+
+      {state.status === 'error' && (
+        <div
+          className="request-summary is-error"
+          id="request-summary"
+          tabIndex={-1}
+          role="alert"
+        >
+          <h3>Anfrage konnte nicht gesendet werden.</h3>
+          <p>{errorText}</p>
+          <div className="actions">
+            <a
+              className="button button-whatsapp"
+              href={state.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Per WhatsApp senden <WhatsAppIcon />
+            </a>
+            <a className="text-link" href={`tel:${business.phoneInternational}`}>
+              {business.phoneDisplay} anrufen
+            </a>
+          </div>
+        </div>
+      )}
+    </form>
+  );
+}
