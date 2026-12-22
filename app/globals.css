@@ -197,7 +197,7 @@ details summary::-webkit-details-marker { display:none; }
 .request-summary p:last-child { margin-bottom:0; }
 .request-summary a { text-decoration:underline; text-underline-offset:3px; }
 .request-summary .actions { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:16px; }
-.request-summary .actions a.button { text-decoration:none; }
+.request-summary .actions a.button, .request-summary .actions a.text-link { text-decoration:none; }
 .request-reference { font-size:11px; color:#53624d; overflow-wrap:anywhere; }
 .request-summary pre { white-space:pre-wrap; overflow-wrap:anywhere; font:12px/1.7 Arial,sans-serif; background:#edf2e8; padding:20px; border-radius:7px; }
 .selected-class { padding:12px 15px; border-left:3px solid #7c956e; background:#e8efdf; font-size:12px; margin-bottom:25px; }

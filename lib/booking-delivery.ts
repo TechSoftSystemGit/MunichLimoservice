@@ -32,7 +32,7 @@ export function validateBooking(input:unknown):Booking|null{
  for(const key of ['Abholort','Datum','Uhrzeit','Name','Telefon','E-Mail'] as const)if(!result[key])return null;
  if(result.Service!=='Stundenbuchung'&&!result.Ziel)return null;
  if(!/^\d{4}-\d{2}-\d{2}$/.test(result.Datum)||!Number.isFinite(Date.parse(result.Datum))||new Date(result.Datum).toISOString().slice(0,10)!==result.Datum||Date.parse(result.Datum)<Date.now()-172800000)return null;
- if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(result.Uhrzeit)||!/^\d+$/.test(result.Personen)||+result.Personen<1||+result.Personen>200||!/^\d+$/.test(result['Gepäckstücke'])||+result['Gepäckstücke']>200)return null;
+ if(!/^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/.test(result.Uhrzeit)||!/^\d+$/.test(result.Personen)||+result.Personen<1||+result.Personen>200||!/^\d+$/.test(result['Gepäckstücke'])||+result['Gepäckstücke']>200)return null;
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(result['E-Mail'])||!/^\+?[\d ()/.-]{6,50}$/.test(result.Telefon))return null;
  if(result.Service==='Stundenbuchung'){if(!/^\d+$/.test(result.Stunden)||+result.Stunden<1||+result.Stunden>72)return null;result.Flugnummer='';}else result.Stunden='';
  if(result.Service!=='Flughafentransfer')result.Flugnummer='';

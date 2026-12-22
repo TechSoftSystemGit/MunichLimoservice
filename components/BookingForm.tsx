@@ -169,7 +169,7 @@ export default function BookingForm({
           >
             <option value="">Keine Präferenz</option>
             {fleetOptions.map(name => (
-              <option key={name}>{name}</option>
+              <option key={name} value={name}>{name}</option>
             ))}
           </select>
         </label>
@@ -181,7 +181,7 @@ export default function BookingForm({
             onChange={e => setService(e.target.value)}
           >
             {options.map(o => (
-              <option key={o}>{o}</option>
+              <option key={o} value={o}>{o}</option>
             ))}
           </select>
         </label>
