@@ -38,7 +38,7 @@ const read = path => fs.readFile(path, 'utf8');
 const [servicesSource, fleetSource, redirectSource, postsJson] = await Promise.all([
   read('lib/services.ts'),
   read('lib/fleet.ts'),
-  read('lib/redirects.ts'),
+  read('lib/redirects.mjs'),
   read('lib/blog-posts.json'),
 ]);
 const posts = JSON.parse(postsJson);
