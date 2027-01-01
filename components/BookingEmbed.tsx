@@ -1,6 +1,7 @@
 'use client';
 
 import {useEffect, useRef, useState} from 'react';
+import {business} from '@/lib/business';
 
 export const providerSiteKey = 'b10456207da2cb6b8e871581f8dd27b2';
 export type BookingEmbedType = 'booking' | 'widget';
@@ -51,18 +52,16 @@ export default function BookingEmbed({compact = false, autoLoad = false, type = 
   const embedUrl = getProviderUrl(type);
   const [ready, setReady] = useState(false);
   const [active, setActive] = useState(false);
-  // When autoLoad is enabled (e.g. homepage), the ETO booking iframe loads automatically by default.
-  // Otherwise, consent-aware loading waits until the visitor chooses to load the external booking system.
+  // When autoLoad is enabled (e.g. homepage), the ETO booking iframe loads automatically when the
+  // visitor approaches the section, with no click required. Otherwise, consent-aware loading waits
+  // until the visitor chooses to load the external booking system.
   const [consented, setConsented] = useState(autoLoad);
   const [sized, setSized] = useState(false);
+  const [failed, setFailed] = useState(false);
   const container = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (active) return;
-    if (autoLoad) {
-      setActive(true);
-      return;
-    }
     const node = container.current;
     if (!node) return;
     if (!('IntersectionObserver' in window)) {
@@ -76,7 +75,8 @@ export default function BookingEmbed({compact = false, autoLoad = false, type = 
           observer.disconnect();
         }
       },
-      {rootMargin: '150px 0px'},
+      // autoLoad starts when the booking area reaches the viewport; the consent gate waits for it.
+      {rootMargin: autoLoad ? '0px 0px' : '150px 0px'},
     );
     observer.observe(node);
     return () => observer.disconnect();
@@ -93,7 +93,10 @@ export default function BookingEmbed({compact = false, autoLoad = false, type = 
     if (!active || !consented || !ready) return;
     let cancelled = false;
     const markSized = () => {
-      if (!cancelled) setSized(true);
+      if (!cancelled) {
+        setFailed(false);
+        setSized(true);
+      }
     };
     loadResizer()
       .then(() => {
@@ -117,6 +120,12 @@ export default function BookingEmbed({compact = false, autoLoad = false, type = 
       cancelled = true;
     };
   }, [active, consented, ready]);
+
+  useEffect(() => {
+    if (!active || !consented || sized) return;
+    const timer = window.setTimeout(() => setFailed(true), 12000);
+    return () => window.clearTimeout(timer);
+  }, [active, consented, sized]);
 
   return (
     <div ref={container} className={`booking-embed ${compact ? 'booking-embed-compact' : ''} ${sized ? 'is-sized' : ''}`.trim()}>
@@ -160,10 +169,26 @@ export default function BookingEmbed({compact = false, autoLoad = false, type = 
         )}
         {active && consented && (
           <>
-            {!ready && (
+            {!ready && !failed && (
               <div className="booking-embed-loading" aria-hidden="true">
                 <span aria-hidden="true" />
                 Buchungssystem wird geladen …
+              </div>
+            )}
+            {failed && !sized && (
+              <div className="booking-embed-fallback" role="status">
+                <h3>Buchungssystem gerade nicht erreichbar</h3>
+                <p>
+                  Das Buchungssystem von ETO antwortet nicht. Sie können Ihre Fahrt direkt bei ETO in einem
+                  neuen Fenster buchen oder uns ein individuelles Angebot anfragen. Telefonisch sind wir unter{' '}
+                  <a href={`tel:${business.phoneInternational}`}>{business.phoneDisplay}</a> erreichbar.
+                </p>
+                <div className="actions">
+                  <a className="button" href={embedUrl} target="_blank" rel="noopener noreferrer">
+                    Direkt bei ETO öffnen
+                  </a>
+                  <a className="text-link" href="/kontakt/#anfrage">Individuelles Angebot anfragen</a>
+                </div>
               </div>
             )}
             <iframe
@@ -174,7 +199,10 @@ export default function BookingEmbed({compact = false, autoLoad = false, type = 
               loading={autoLoad ? 'eager' : 'lazy'}
               allow="payment; clipboard-write"
               referrerPolicy="strict-origin-when-cross-origin"
-              onLoad={() => setReady(true)}
+              onLoad={() => {
+                setFailed(false);
+                setReady(true);
+              }}
             />
           </>
         )}

@@ -1,0 +1,72 @@
+[
+ {
+  "route": "/",
+  "t": 184,
+  "size": 75940,
+  "el": "IMG.hero-car.",
+  "url": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Ffleet-first-class-cutout.webp&w=640&q=75"
+ },
+ {
+  "route": "/limousinenservice-flughafen-munchen/",
+  "t": 80,
+  "size": 59783,
+  "el": "IMG",
+  "url": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Fstudio-first-class-side.webp&w=384&q=75"
+ },
+ {
+  "route": "/chauffeurservice-stundenweise-munchen/",
+  "t": 60,
+  "size": 48772,
+  "el": "IMG.hourly_panoramaImg__I_hSn",
+  "url": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Fchauffeur-berlin-studio.webp&w=640&q=75"
+ },
+ {
+  "route": "/business-chauffeur-munchen/",
+  "t": 56,
+  "size": 78218,
+  "el": "IMG",
+  "url": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Fservice-business.webp&w=640&q=75"
+ },
+ {
+  "route": "/fuhrpark/",
+  "t": 72,
+  "size": 60180,
+  "el": "IMG.fleet-car-image",
+  "url": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Ffleet-business-class-cutout.webp&w=640&q=75"
+ },
+ {
+  "route": "/fuhrpark/first-class/",
+  "t": 68,
+  "size": 63876,
+  "el": "IMG.gallery-image.",
+  "url": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Fstudio-first-class-front.webp&w=640&q=75"
+ },
+ {
+  "route": "/blog/",
+  "t": 64,
+  "size": 37536,
+  "el": "H1",
+  "url": ""
+ },
+ {
+  "route": "/blog/chauffeur-kosten-pro-stunde/",
+  "t": 48,
+  "size": 54708,
+  "el": "IMG",
+  "url": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Fblog%2F751ee2bd105428d8.webp&w=640&q=75"
+ },
+ {
+  "route": "/book-online/",
+  "t": 36,
+  "size": 36936,
+  "el": "P",
+  "url": ""
+ },
+ {
+  "route": "/kontakt/",
+  "t": 48,
+  "size": 27004,
+  "el": "H1",
+  "url": ""
+ }
+]

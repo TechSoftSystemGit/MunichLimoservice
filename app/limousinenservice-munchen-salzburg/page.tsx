@@ -98,6 +98,7 @@ const links: Record<string, string> = {
   'Event Chauffeur München': origin + '/event-chauffeur-munchen/',
   'Flughafen München (MUC)': 'https://www.munich-airport.de/',
   'Reiseinformationen für Salzburg': 'https://www.salzburg.info/en/travel-info',
+  'Was kostet ein Limousinenservice in München?': '/blog/was-kostet-ein-limousinenservice-in-munchen/',
 };
 
 const glyphs: Record<string, ReactNode> = {

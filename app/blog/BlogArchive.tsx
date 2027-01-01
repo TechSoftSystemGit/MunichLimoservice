@@ -60,8 +60,9 @@ export default function BlogArchive({page}:{page:number}) {
                 src={featured.image}
                 alt={featured.imageAlt}
                 fill
-                priority
-                sizes="(max-width: 1000px) 100vw, 62vw"
+                preload
+                fetchPriority="high"
+                sizes={`(max-width: 1000px) 100vw, (max-width: 1440px) 62vw, ${Math.min(1100, featured.imageWidth)}px`}
               />
             </div>
             <div className={styles.featureBody}>

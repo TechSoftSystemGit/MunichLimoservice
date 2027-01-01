@@ -79,6 +79,7 @@ const links: Record<string, string> = {
   'Limousinenservice München Salzburg': origin + '/limousinenservice-munchen-salzburg/',
   'Flughafen München (MUC)': 'https://www.munich-airport.de/',
   'München entdecken': 'https://www.munich.travel/',
+  'Was kostet ein Limousinenservice in München?': '/blog/was-kostet-ein-limousinenservice-in-munchen/',
 };
 
 const glyphs: Record<string, ReactNode> = {

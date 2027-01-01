@@ -29,12 +29,12 @@ export const plans = [
 
 export const comfort = {
   paragraphs: [
-    'Genießen Sie den Komfort unserer luxuriösen Fahrzeuge, die mit modernster Technik ausgestattet sind. Unser Ziel ist es, Ihre Fahrt so angenehm wie möglich zu gestalten. Unsere Chauffeure sind nicht nur erfahren und professionell, sondern auch bestens mit den Straßen und Verkehrsnormen in München vertraut.',
+    'Genießen Sie den Komfort unserer Fahrzeuge. Unser Ziel ist es, Ihre Fahrt so angenehm wie möglich zu gestalten. Unsere Chauffeure kennen die Straßen und Verkehrsregeln in München.',
   ],
   notes: [
     {
       title: 'Ortskenntnis',
-      text: 'Unser Team von erfahrenen Chauffeuren ist gut ausgebildet und mit den besten Routen und Verkehrsbedingungen in München vertraut. Sie können sich auf ihre Professionalität und Pünktlichkeit verlassen.',
+      text: 'Unser Team kennt die Routen und Verkehrsbedingungen in München. Teilen Sie uns Ihre Wünsche mit; wir stimmen Ablauf und Abholzeit mit Ihnen ab.',
     },
     {
       title: 'Ihr Wunsch zählt',
@@ -57,7 +57,7 @@ export const services = [
   {
     title: 'Flughafen Chauffeur',
     paragraphs: [
-      'Unser [[Flughafentransfer München Chauffeur]] bietet Ihnen einen komfortablen und zuverlässigen Service für Ihre Reisen. Lassen Sie sich direkt am Flughafen abholen oder dorthin bringen und genießen Sie eine entspannte Fahrt in einem luxuriösen Fahrzeug. Unsere professionellen Chauffeure sind pünktlich und bestens geschult, um Ihre Bedürfnisse zu erfüllen. Egal, ob es sich um geschäftliche Reisen oder private Anlässe handelt, wir sorgen dafür, dass Sie sicher und stressfrei an Ihr Ziel gelangen.',
+      'Unser [[Flughafentransfer München Chauffeur]] bietet Ihnen einen komfortablen und zuverlässigen Service für Ihre Reisen. Lassen Sie sich direkt am Flughafen abholen oder dorthin bringen und genießen Sie eine entspannte Fahrt in einem luxuriösen Fahrzeug. Unsere Chauffeure stimmen Abholzeit und Treffpunkt vorab mit Ihnen ab. Egal, ob es sich um geschäftliche Reisen oder private Anlässe handelt, wir sorgen dafür, dass Sie sicher und stressfrei an Ihr Ziel gelangen.',
     ],
   },
   {
@@ -69,7 +69,7 @@ export const services = [
   {
     title: 'Business Chauffeur München',
     paragraphs: [
-      'Unser Service [[Business Chauffeur München]] bietet Ihnen eine elegante und zuverlässige Lösung für Ihre geschäftlichen Fahrten. Genießen Sie den Komfort und die Professionalität unserer erfahrenen Chauffeure, die Sie sicher zu Meetings, Konferenzen oder Flughäfen bringen. Unsere Fahrzeuge sind mit modernster Technik ausgestattet und garantieren eine angenehme Fahrt. Lassen Sie den Stress des Stadtverkehrs hinter sich und konzentrieren Sie sich auf Ihre Geschäfte, während wir uns um Ihre Transfers kümmern.',
+      'Unser Service [[Business Chauffeur München]] bietet Ihnen eine elegante und zuverlässige Lösung für Ihre geschäftlichen Fahrten. Genießen Sie den Komfort und die Professionalität unserer erfahrenen Chauffeure, die Sie sicher zu Meetings, Konferenzen oder Flughäfen bringen. Teilen Sie uns mit, welche Ausstattung Ihnen wichtig ist; wir bestätigen sie im Angebot. Lassen Sie den Stress des Stadtverkehrs hinter sich und konzentrieren Sie sich auf Ihre Geschäfte, während wir uns um Ihre Transfers kümmern.',
     ],
   },
 ] as const;

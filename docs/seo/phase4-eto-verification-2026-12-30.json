@@ -1,0 +1,53 @@
+{
+  "homepage": {
+    "before": {
+      "thirdParty": [],
+      "frames": 0,
+      "height": 10690
+    },
+    "after": {
+      "frames": 1,
+      "thirdParty": [
+        "app.munichlimoservice.com",
+        "fonts.googleapis.com",
+        "maps.googleapis.com",
+        "fonts.gstatic.com"
+      ],
+      "frameHeight": 458,
+      "sized": true
+    }
+  },
+  "bookOnline": {
+    "iframeBeforeConsent": 0,
+    "frames": 1,
+    "frameHeight": 309,
+    "sized": true
+  },
+  "fallback": {
+    "visible": true,
+    "links": [
+      "+49 89 37049601",
+      "Direkt bei ETO öffnen",
+      "Individuelles Angebot anfragen"
+    ]
+  },
+  "homeFallback": {
+    "visible": true
+  },
+  "images": {
+    "articleHero": {
+      "src": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Fblog%2F751ee2bd105428d8.webp&w=750&q=75",
+      "naturalWidth": 653,
+      "naturalHeight": 373,
+      "w": "700",
+      "h": "400",
+      "loading": null,
+      "fp": "high"
+    },
+    "blogFeature": {
+      "src": "http://127.0.0.1:3001/_next/image/?url=%2Fimages%2Fblog%2F97fe25c09399fc10.webp&w=1200&q=75",
+      "naturalWidth": 1100,
+      "sizes": "(max-width: 1000px) 100vw, 1100px"
+    }
+  }
+}

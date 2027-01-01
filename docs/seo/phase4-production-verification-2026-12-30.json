@@ -1,0 +1,538 @@
+{
+  "base": "http://127.0.0.1:3002",
+  "checkedAt": "2026-12-30T13:00:29.830Z",
+  "routes": 43,
+  "indexable": 40,
+  "issues": [],
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "FAQPage"
+      ]
+    },
+    {
+      "route": "/limousinenservice-flughafen-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/limousinenservice-flughafen-munchen/",
+      "types": [
+        "WebPage",
+        "Service"
+      ]
+    },
+    {
+      "route": "/business-chauffeur-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/business-chauffeur-munchen/",
+      "types": [
+        "WebPage",
+        "Service"
+      ]
+    },
+    {
+      "route": "/chauffeurservice-stundenweise-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/chauffeurservice-stundenweise-munchen/",
+      "types": [
+        "WebPage",
+        "Service"
+      ]
+    },
+    {
+      "route": "/limousine-mieten-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/limousine-mieten-munchen/",
+      "types": [
+        "WebPage",
+        "Service"
+      ]
+    },
+    {
+      "route": "/limousinenservice-munchen-salzburg/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/limousinenservice-munchen-salzburg/",
+      "types": [
+        "WebPage",
+        "Service"
+      ]
+    },
+    {
+      "route": "/event-chauffeur-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/event-chauffeur-munchen/",
+      "types": [
+        "WebPage",
+        "Service"
+      ]
+    },
+    {
+      "route": "/book-online/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/book-online/",
+      "types": []
+    },
+    {
+      "route": "/fuhrpark/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/fuhrpark/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/fuhrpark/business-class/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/fuhrpark/business-class/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/fuhrpark/first-class/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/fuhrpark/first-class/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/fuhrpark/electric-premium/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/fuhrpark/electric-premium/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/fuhrpark/business-van/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/fuhrpark/business-van/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/fuhrpark/group-van/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/fuhrpark/group-van/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/ueber-uns/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/ueber-uns/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "AboutPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/kontakt/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/kontakt/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "ContactPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/impressum/",
+      "status": 200,
+      "robots": "noindex, follow",
+      "canonical": "https://munichlimoservice.com/impressum/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/datenschutz/",
+      "status": 200,
+      "robots": "noindex, follow",
+      "canonical": "https://munichlimoservice.com/datenschutz/",
+      "types": [
+        "Organization",
+        "LocalBusiness",
+        "WebSite",
+        "WebPage",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/agb/",
+      "status": 200,
+      "robots": "noindex, follow",
+      "canonical": "https://munichlimoservice.com/agb/",
+      "types": []
+    },
+    {
+      "route": "/blog/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/",
+      "types": [
+        "Blog"
+      ]
+    },
+    {
+      "route": "/blog/seite/2/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/seite/2/",
+      "types": []
+    },
+    {
+      "route": "/blog/seite/3/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/seite/3/",
+      "types": []
+    },
+    {
+      "route": "/blog/chauffeurservice-wartezeit/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/chauffeurservice-wartezeit/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/fahrservice-fur-mehrere-termine/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/fahrservice-fur-mehrere-termine/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/chauffeur-stundenbuchung/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/chauffeur-stundenbuchung/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/chauffeur-kosten-pro-stunde/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/chauffeur-kosten-pro-stunde/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/firmenfahrservice-oder-mietwagen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/firmenfahrservice-oder-mietwagen/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/chauffeurservice-fur-fuhrungskrafte/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/messe-munchen-anreise/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/messe-munchen-anreise/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/transport-fur-geschaftsgaste/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/transport-fur-geschaftsgaste/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/geschaftsreise-nach-munchen-tipps-fur-eine-stressfreie-anreise/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/wie-kommt-man-am-besten-vom-flughafen-munchen-in-die-innenstadt/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/wie-funktioniert-die-buchung-eines-limousinenservices/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/fur-welche-anlasse-lohnt-sich-ein-limousinenservice-in-munchen/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/woran-erkennt-man-einen-professionellen-limousinenservice/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/taxi-oder-limousinenservice-was-sind-die-unterschiede/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/was-kostet-ein-limousinenservice-in-munchen/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/oktoberfest-munchen-termine-tipps-infos/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/wie-man-munchen-wie-ein-promi-bereist/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/wie-man-eine-hochzeit-in-munchen-plant/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/die-besten-strandresorts-in-munchen-fur-ihren-kurzurlaub/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/privater-chauffeurservice-fur-geschaftsreisen-in-munchen/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "route": "/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "status": 200,
+      "robots": "index, follow",
+      "canonical": "https://munichlimoservice.com/blog/so-sorgen-sie-fur-einen-reibungslosen-flughafentransfer-in-munchen/",
+      "types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ]
+    }
+  ],
+  "sitemap": {
+    "count": 40,
+    "unique": 40,
+    "allHttps": true,
+    "allProd": true,
+    "lastmodCount": 21,
+    "extra": [],
+    "missing": [],
+    "redirectSourceIncluded": [],
+    "legalIncluded": [],
+    "paramOrApi": [],
+    "paginated": [
+      "https://munichlimoservice.com/blog/seite/2/",
+      "https://munichlimoservice.com/blog/seite/3/"
+    ],
+    "lastmodMismatch": [],
+    "nonBlogWithLastmod": 0,
+    "fetchIssues": []
+  },
+  "robots": {
+    "text": "User-Agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/\n\nSitemap: https://munichlimoservice.com/sitemap.xml\n",
+    "hasAllow": true,
+    "disallowsApiAdmin": true,
+    "sitemap": "https://munichlimoservice.com/sitemap.xml",
+    "correctSitemap": true
+  },
+  "redirectProbes": [
+    [
+      {
+        "url": "/fahrdienst-munchen",
+        "status": 308,
+        "location": "/fahrdienst-munchen/"
+      },
+      {
+        "url": "/fahrdienst-munchen/",
+        "status": 301,
+        "location": "/chauffeurservice-stundenweise-munchen/"
+      },
+      {
+        "url": "/chauffeurservice-stundenweise-munchen/",
+        "status": 200,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "/luxus-transport-munchen",
+        "status": 308,
+        "location": "/luxus-transport-munchen/"
+      },
+      {
+        "url": "/luxus-transport-munchen/",
+        "status": 301,
+        "location": "/limousine-mieten-munchen/"
+      },
+      {
+        "url": "/limousine-mieten-munchen/",
+        "status": 200,
+        "location": null
+      }
+    ],
+    [
+      {
+        "url": "/dehnen-limousineservice-in-munchen",
+        "status": 308,
+        "location": "/dehnen-limousineservice-in-munchen/"
+      },
+      {
+        "url": "/dehnen-limousineservice-in-munchen/",
+        "status": 301,
+        "location": "/limousine-mieten-munchen/"
+      },
+      {
+        "url": "/limousine-mieten-munchen/",
+        "status": 200,
+        "location": null
+      }
+    ]
+  ]
+}

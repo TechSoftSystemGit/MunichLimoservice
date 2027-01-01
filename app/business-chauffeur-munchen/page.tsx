@@ -47,6 +47,7 @@ const links: Record<string, string> = {
   'Limousinenservice München': '/',
   'Flughafen München (MUC)': 'https://www.munich-airport.de/',
   'Messe München': 'https://messe-muenchen.de/',
+  'Fahrservice für mehrere Termine': '/blog/fahrservice-fur-mehrere-termine/',
 };
 
 function Prose({ paragraphs }: { paragraphs: readonly string[] }) {

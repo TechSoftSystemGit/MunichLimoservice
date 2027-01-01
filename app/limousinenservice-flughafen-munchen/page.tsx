@@ -62,15 +62,16 @@ const inlineLinks: Record<string, string> = {
   'Event Chauffeur München': origin + '/event-chauffeur-munchen/',
   'Limousine mieten München': origin + '/limousine-mieten-munchen/',
   'Limousinenservice München': '/',
+  AGB: '/agb/',
 };
 
 function Paragraphs({ body, anchors = [] }: { body: string[]; anchors?: string[] }) {
-  const tokens = ['**Flughafentransfer München Limousine**', ...anchors];
+  const tokens = ['**Flughafentransfer München Limousine**', 'AGB', ...anchors];
   const matcher = new RegExp('(' + tokens.map(token => token.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'g');
   return <div className={styles.copy}>
     {body.map(paragraph => <p key={paragraph}>{paragraph.split(matcher).map((part, index) => {
       if (part.startsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>;
-      return anchors.includes(part) ? <a key={index} href={inlineLinks[part]}>{part}</a> : part;
+      return anchors.includes(part) || part === 'AGB' ? <a key={index} href={inlineLinks[part]}>{part}</a> : part;
     })}</p>)}
   </div>;
 }

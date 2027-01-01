@@ -5,9 +5,9 @@ import {absolute, posts} from '@/lib/blog';
 
 const origin = 'https://munichlimoservice.com';
 const url = origin + '/blog/';
-const title = 'Blog | Munich Limo Service';
+const title = 'Chauffeur-Blog München | Tipps zu Transfer, Business & Anlass';
 const description =
-  'Der Blog von Munich Limo Service: Hinweise zu Flughafentransfers, Businessfahrten, Anlässen und Limousinenservice in München.';
+  'Chauffeur-Blog für München: Hinweise zu Flughafentransfers, Businessfahrten, besonderen Anlässen und zur Planung Ihrer Fahrt mit Munich Limo Service.';
 const image = origin + '/images/chauffeur-munich-studio.webp';
 const imageAlt = 'Illustrative schwarze First-Class-Limousine in Studioansicht';
 
@@ -36,7 +36,7 @@ const schema = {
   name: title,
   description,
   inLanguage: 'de-DE',
-  publisher: {'@type': 'Organization', name: business.name, url: origin},
+  publisher: {'@type': 'Organization', '@id': origin + '/#organization', name: business.name, url: origin},
   blogPost: posts.map(post => absolute(`/blog/${post.slug}/`)),
 };
 

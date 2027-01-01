@@ -4,7 +4,7 @@ export const hero = {
     'Gehen Sie zu einer großen Veranstaltung in München? Das kann stressig sein. Vielleicht machen Sie sich Sorgen über Verkehr, Parkplätze oder eine verspätete Ankunft. Ein guter Event Chauffeur München löst all das für Sie. Munich Limo Service bringt Sie sicher und entspannt zu jeder Veranstaltung – bei Geschäftsreisen und bei Hochzeiten.',
   note: 'Persönlicher Chauffeur. Vorbereitete Route. Ein Ablauf, der zu Ihrem Anlass passt.',
   facts: [
-    ['10+ Jahre', 'Erfahrung in München'],
+    ['Ismaning', 'Standort bei München'],
     ['Marienplatz & Messe', 'Ortskenntnis vor Ort'],
     ['Rund um die Uhr', 'Anfragen möglich'],
   ],
@@ -45,7 +45,7 @@ export const categories = {
 export const welcome = {
   heading: 'Willkommen bei Munich Limo Service – Ihr zuverlässiger Event Chauffeur in München',
   paragraphs: [
-    'Munich Limo Service ist Ihr Chauffeur für Veranstaltungen in München. Unser Büro liegt in Ismaning, einer Stadt nahe München. Wir helfen unseren Kunden seit über 10 Jahren.',
+    'Munich Limo Service ist Ihr Chauffeur für Veranstaltungen in München. Unser Büro liegt in Ismaning, einer Gemeinde nahe München. Wir begleiten unsere Kunden bei Veranstaltungen in München und Umgebung.',
     'Wir bieten zuverlässige Transporte für Geschäftsreisende, Familien und VIP-Gäste in ganz München. Unsere Kunden sagen immer wieder dasselbe: Sie wollen einen Fahrer, der pünktlich kommt, sicher fährt und freundlich ist. Genau das bieten wir Ihnen.',
     'Anfragen erreichen uns rund um die Uhr, jeden Tag der Woche. Es spielt keine Rolle, ob Ihre Veranstaltung früh beginnt oder spät endet. Unsere Fahrer sind auf ihren Einsatz vorbereitet. Sie können uns über die Webseite buchen, anrufen, eine E-Mail schreiben oder über WhatsApp erreichen. Eine Fahrt zu buchen geht schnell und einfach.',
   ],
@@ -56,7 +56,7 @@ export const welcome = {
 export const venues = {
   heading: 'Professionelle Chauffeurservices für jede Veranstaltung in München',
   paragraphs: [
-    'Nicht jede Veranstaltung ist gleich. Jeder Gast braucht etwas anderes. Deshalb passt sich unser Chauffeurservice München genau an Ihre Wünsche an. Wir holen Sie vom Flughafen München (MUC), vom Münchner Hauptbahnhof, vom Ostbahnhof oder vom Bahnhof Pasing ab. Danach bringen wir Sie dorthin, wo Sie hinmüssen: zur Messe München, zum ICM – International Congress Center Munich, zum MOC München oder zu einem Zuhause in Schwabing oder Bogenhausen.',
+    'Nicht jede Veranstaltung ist gleich. Jeder Gast braucht etwas anderes. Deshalb passt sich unser Service genau an Ihre Wünsche an. Wir holen Sie vom Flughafen München (MUC), vom Münchner Hauptbahnhof, vom Ostbahnhof oder vom Bahnhof Pasing ab. Danach bringen wir Sie dorthin, wo Sie hinmüssen: zur Messe München, zum ICM – International Congress Center Munich, zum MOC München oder zu einem Zuhause in Schwabing oder Bogenhausen.',
     'Wir kennen die Veranstaltungsorte in München sehr genau. Wir wissen, wo man in der Nähe des ICM parken kann. Wir kennen die Nebenstraßen rund um die Messe München, wenn auf der Hauptstraße viel Verkehr ist. Dieses lokale Wissen kommt aus jahrelanger Erfahrung vor Ort, nicht von einer Karten-App.',
   ],
   airportLink:
@@ -83,7 +83,7 @@ export const chapters = {
   business: {
     title: 'Business Chauffeur München für Meetings, Konferenzen und Firmenevents',
     paragraphs: [
-      'Geschäftsreisen brauchen gutes Timing. Unser Business Chauffeur München bringt vielbeschäftigte Menschen schnell zur Arbeit. Dazu gehören CEOs, Diplomaten und Regierungsvertreter.',
+      'Geschäftsreisen brauchen gutes Timing. Unser Business Chauffeur München bringt vielbeschäftigte Menschen schnell zur Arbeit. Dazu gehören CEOs, Diplomaten und Regierungsvertreter. Tipps zur Anreise zu Messen und Kongressen finden Sie in unserem Ratgeber [[Messe München Anreise]].',
       'Wir beobachten Ihre Flugzeit. Ist Ihr Flug früher oder später, passen wir Ihre Abholzeit an. Unsere Fahrer helfen beim Tragen Ihres Gepäcks und kennen die besten Wege ins Münchner Geschäftsviertel, zum Werksviertel München und zu großen Messen wie BAU München, EXPO REAL, ISPO München und Electronica München.',
       'Wenn Sie viel geschäftlich unterwegs sind, spart Ihnen ein Service wie [[Limousine mieten München]] wertvolle Zeit. Er gibt Ihnen einen ruhigen Rückzugsort, um sich vor dem nächsten Meeting zu sammeln.',
     ],
@@ -116,8 +116,8 @@ export const chapters = {
   vip: {
     title: 'Pünktlicher Event Chauffeur München für VIP und Sonderveranstaltungen',
     paragraphs: [
-      'VIP-Gäste brauchen Fahrer, die Zuverlässigkeit und Diskretion ernst nehmen. Unser VIP Chauffeurservice München hat bereits Privatjet-Besitzer gefahren.',
-      'Unsere Chauffeure haben Erfahrung mit internationalen VIP-Gästen, Führungskräften und prominenten Besuchern, die Wert auf Diskretion und professionellen Service legen. Diese Arbeit hat uns viel gelehrt. Wir wissen, wie wir jede Fahrt ruhig und diskret gestalten.',
+      'VIP-Gäste brauchen Fahrer, die Zuverlässigkeit und Diskretion ernst nehmen. Unser VIP Chauffeurservice München richtet jede Fahrt auf Ihren Anlass und Ihre Gäste aus.',
+      'Unsere Chauffeure richten jede Fahrt auf Ihren Anlass aus und legen Wert auf Diskretion und einen professionellen Service. So bleibt die Fahrt ruhig und gut organisiert.',
       'Vielleicht brauchen Sie eine Fahrt zum Oktoberfest, zum Olympiapark München oder zur [[Allianz Arena]] an einem großen Spieltag. Vielleicht haben Sie eine Feier in Lehel. Wir behandeln jede Fahrt gleich: mit Sorgfalt.',
     ],
     link: 'Für besondere Gäste: [[Executive Chauffeur München]].',
@@ -163,14 +163,14 @@ export const chauffeurs = {
   heading: 'Unsere erfahrenen Chauffeure in München',
   quote: 'Pünktlichkeit ist nicht nur ein Versprechen. Sie ist Teil unserer täglichen Arbeit.',
   paragraphs: [
-    'Unsere Chauffeure sind das Herzstück unseres Services. Jeder Fahrer besitzt eine professionelle Lizenz und trägt gepflegte, elegante Kleidung. So macht er bei Geschäftstreffen genauso eine gute Figur wie bei formellen Veranstaltungen.',
+    'Unsere Chauffeure sind das Herzstück unseres Services. Unsere Fahrer kleiden sich gepflegt und elegant und stimmen den Ablauf persönlich mit Ihnen ab. So passt der Service zu Geschäftsterminen ebenso wie zu formellen Veranstaltungen.',
     'Unsere Fahrer kennen München sehr gut. Sie kennen ruhige Routen rund um den Englischen Garten, die schnellen Spuren an der A8 für lange Fahrten nach Salzburg oder Augsburg und Plätze in der Nähe der Messe München, an denen sie warten können, ohne den Verkehr zu behindern.',
     'Sie holen Geschäftsreisende auf dem Weg zu einem Meeting ab, fahren Braut und Bräutigam an ihrem Hochzeitstag, betreuen VIP-Gäste mit besonderem Diskretionsbedarf und begleiten Touristen zu Schloss Neuschwanstein oder Schloss Nymphenburg.',
     'Sicherheit steht an erster Stelle. Unsere Fahrer halten sich an Geschwindigkeitsbegrenzungen, prüfen das Auto vor jeder Fahrt und behandeln Ihre Gespräche vertraulich.',
   ],
   standardsLabel: 'DER STANDARD AN BORD',
   standards: [
-    ['Lizenz & Ausbildung', 'Professionelle Lizenz und geschulter Umgang mit Gästen.'],
+    ['Persönliche Abstimmung', 'Abgestimmter Ablauf für Ihre Veranstaltung.'],
     ['Gepflegte Erscheinung', 'Elegante Kleidung für geschäftliche und formelle Anlässe.'],
     ['Ortskenntnis München', 'Vertraute Routen zu Veranstaltungsorten und Hotels.'],
     ['Diskretion', 'Vertraulicher Umgang mit Ihren Gesprächen und Plänen.'],
@@ -209,7 +209,7 @@ export const why = {
       key: 'chauffeurs',
       title: 'Professionelle Chauffeure',
       text:
-        'Jeder Fahrer besitzt eine Lizenz und ist gut ausgebildet. Jeder Fahrer trägt gepflegte Kleidung. Viele Fahrer sprechen mehr als eine Sprache – Gäste aus dem Ausland fühlen sich willkommen.',
+        'Unsere Fahrer tragen gepflegte Kleidung und stimmen den Ablauf persönlich mit Ihnen ab. Teilen Sie uns bei der Anfrage mit, falls Sie einen Fahrer mit bestimmten Sprachkenntnissen benötigen.',
     },
     {
       key: 'availability',
@@ -314,7 +314,7 @@ export const faq: [string, string][] = [
   ],
   [
     'Sind Ihre Chauffeure auch für VIP und Firmenkunden erfahren?',
-    'Ja. Unser VIP Chauffeurservice München hat bereits CEOs und Diplomaten gefahren; auch Mitglieder von Königsfamilien waren Gäste. Unsere Fahrer gestalten jede Fahrt ruhig und diskret.',
+    'Ja. Unser VIP Chauffeurservice München richtet jede Fahrt auf Ihre Gäste und Ihren Anlass aus. Unsere Fahrer gestalten jede Fahrt ruhig und diskret.',
   ],
   [
     'Kann ich eine Limousine mieten München für eine größere Gruppe?',

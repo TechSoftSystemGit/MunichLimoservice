@@ -9,7 +9,7 @@ import fs from 'node:fs/promises';
  * - Redirects are verified separately with raw HTTP requests (no auto-follow).
  * - Canonical duplicates are checked only on non-redirecting routes.
  * - Works in both preview mode (SITE_READY=false: noindex, empty sitemap) and
- *   production-index mode (SITE_READY=true + NEXT_PUBLIC_SITE_URL: 42 URLs).
+ *   production-index mode (SITE_READY=true + NEXT_PUBLIC_SITE_URL: 40 URLs).
  * - Never submits a real enquiry: POST /api/booking/ is intercepted.
  */
 const base = (process.env.QA_URL || 'http://127.0.0.1:3001').replace(/\/$/, '');
@@ -49,8 +49,8 @@ const redirects = [...redirectSource.matchAll(/source:\s*"([^"]+)",\s*destinatio
 );
 assert(services.length === 6, `Expected 6 services, found ${services.length}`);
 assert(vehicles.length === 5, `Expected 5 fleet vehicles, found ${vehicles.length}`);
-assert(posts.length === 23, `Expected 23 blog posts, found ${posts.length}`);
-assert(redirects.length === 174, `Expected 174 redirects, found ${redirects.length}`);
+assert(posts.length === 21, `Expected 21 blog posts, found ${posts.length}`);
+assert(redirects.length === 176, `Expected 176 redirects, found ${redirects.length}`);
 
 const legalRoutes = ['/impressum/', '/datenschutz/', '/agb/'];
 const blogPages = Math.max(1, Math.ceil(posts.length / 9));
@@ -75,8 +75,8 @@ const routeTypes = new Map([
   ...posts.map(post => [`/blog/${post.slug}/`, 'blog-post']),
 ]);
 assert(new Set(canonicalRoutes).size === canonicalRoutes.length, 'Duplicate canonical route in inventory');
-assert(canonicalRoutes.length === 45, `Expected 45 canonical routes, found ${canonicalRoutes.length}`);
-assert(indexableRoutes.length === 42, `Expected 42 indexable routes, found ${indexableRoutes.length}`);
+assert(canonicalRoutes.length === 43, `Expected 43 canonical routes, found ${canonicalRoutes.length}`);
+assert(indexableRoutes.length === 40, `Expected 40 indexable routes, found ${indexableRoutes.length}`);
 const redirectSources = new Set(redirects.map(item => item.source));
 assert(redirectSources.size === redirects.length, 'Duplicate redirect source');
 assert(!canonicalRoutes.some(route => redirectSources.has(route)), 'A canonical route is also a redirect source');
@@ -400,12 +400,19 @@ try {
 
   await functionalPage.setViewportSize({ width: 1280, height: 900 });
   await functionalPage.goto(base + '/kontakt/', { waitUntil: 'load' });
+  await functionalPage.waitForLoadState('networkidle');
   const serviceSelect = functionalPage.getByRole('combobox', { name: /^Service/ });
-  await serviceSelect.selectOption('Stundenbuchung');
-  assert(await functionalPage.getByLabel('Gewünschte Stunden').isVisible(), 'Hourly conditional field not visible');
+  // The service select is a controlled React field. Retry until hydration has attached
+  // its change handler, so a lost pre-hydration event cannot cause a false failure.
+  const hourlyField = functionalPage.getByLabel('Gewünschte Stunden');
+  for (let attempt = 0; attempt < 5 && !(await hourlyField.isVisible().catch(() => false)); attempt += 1) {
+    await serviceSelect.selectOption('Stundenbuchung');
+    await hourlyField.waitFor({ state: 'visible', timeout: 2000 }).catch(() => {});
+  }
+  await hourlyField.waitFor({ state: 'visible' });
   assert((await functionalPage.getByLabel('Flugnummer', { exact: true }).count()) === 0, 'Airport field shown for hourly service');
   await serviceSelect.selectOption('Flughafentransfer');
-  assert(await functionalPage.getByLabel('Flugnummer', { exact: true }).isVisible(), 'Airport field not visible');
+  await functionalPage.getByLabel('Flugnummer', { exact: true }).waitFor({ state: 'visible' });
   await functionalPage.getByLabel('Abholort', { exact: true }).fill('Flughafen München');
   await functionalPage.getByLabel('Ziel', { exact: true }).fill('Hotel in München');
   await functionalPage.getByLabel('Datum', { exact: true }).fill('2027-01-10');
@@ -425,7 +432,7 @@ try {
 
   await functionalPage.goto(base + '/kontakt/?klasse=First%20Class', { waitUntil: 'load' });
   await functionalPage.waitForFunction(() => document.querySelector('select[name="Fleet"]')?.value === 'First Class');
-  assert(await functionalPage.getByText('Gewünschte Fleet: First Class').isVisible(), 'Vehicle preselection message missing');
+  await functionalPage.getByText('Gewünschte Fahrzeugklasse: First Class').waitFor({ state: 'visible' });
   results.functional.klassePrefill = true;
 
   await functionalPage.goto(base + '/', { waitUntil: 'load' });

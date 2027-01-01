@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Hero from '@/components/Hero';
 import Link from '@/components/Link';
-import {Arrow, Icon, FAQ, CTA, Process, Schema} from '@/components/ui';
+import {Arrow, Icon, FAQ, CTA, Schema} from '@/components/ui';
 import FleetTabs from '@/components/FleetTabs';
 import BookingForm from '@/components/BookingForm';
 import BookingQuick from '@/components/BookingQuick';
@@ -11,24 +11,24 @@ import {whatsappUrl} from '@/lib/business';
 import {defaultFaq, services} from '@/lib/services';
 import {metadata as createMetadata} from '@/lib/seo';
 
-export const metadata=createMetadata('Limousinenservice | Munich Limo Service','Limousinenservice und Chauffeurservice in München: Flughafentransfers, Businessfahrten und individuelle Routen. Fragen Sie Ihre Fahrt persönlich an.');
+export const metadata=createMetadata('Limousinenservice München | Chauffeurservice & Transfer','Limousinenservice München mit Chauffeur: Flughafentransfer, Businessfahrten und individuelle Routen mit Mercedes-Flotte. Fragen Sie Ihre Fahrt persönlich an.');
 
 const homepageFaq: [string, string][] = [
-  ["Wie buche ich eine Limousine?","Es ist ganz einfach. Sagen Sie uns zuerst, wohin Sie fahren möchten. Wählen Sie Ihr Auto aus. Bestätigen Sie dann Ihre Buchung. Nutzen Sie dafür Telefon, E-Mail oder WhatsApp. Ihr Fahrer kommt ein paar Minuten früher an. Er hilft Ihnen mit dem Gepäck. Dann lehnen Sie sich zurück und genießen die Fahrt."],
-  ["Was passiert bei einer Flugverspätung?","Machen Sie sich keine Sorgen wegen eines späten Fluges. Wir prüfen Ihre Flugzeit für Sie. Landet Ihr Flugzeug später, ändern wir auch Ihre Abholzeit. Dafür zahlen Sie nichts extra."],
-  ["Sind Kindersitze verfügbar?","Ja, wir bringen gerne einen Kindersitz mit. Sagen Sie uns das einfach bei der Buchung. Das funktioniert bei Flughafenfahrten, Stadtfahrten und auch bei langen Reisen."],
-  ["Sind mehrere Zwischenstopps möglich?","Ja, das ist für uns kein Problem. Ihr Fahrer kann bei jedem Stopp draußen warten. Sie müssen keine neue Fahrt buchen. Dafür zahlen Sie keine zusätzlichen Gebühren."],
-  ["Kann ich einen Chauffeur stundenweise buchen?","Ja, selbstverständlich. Bei unserem stundenweisen Chauffeurservice in München bezahlen Sie pro Stunde. Das ist perfekt für volle Tage mit vielen Stopps. Es eignet sich auch gut für Stadtbesichtigungen."],
-  ["Wie funktioniert der Meet-&-Greet-Service?","Ihr Fahrer wartet direkt im Flughafen München auf Sie. Ihr Chauffeur unterstützt Sie beim Gepäcktransport. Er begleitet Sie zum Auto. Sie müssen nicht in langen Schlangen warten. Sie müssen auch kein Taxi suchen."],
-  ["Wie werden die Fahrzeuge gewartet?","Unsere Fahrzeuge werden regelmäßig gewartet und vor jeder Fahrt kontrolliert. Wir prüfen jedes Auto oft. Unsere Fahrer kontrollieren das Auto auch vor jeder Fahrt. So bleibt Ihre Fahrt sicher und angenehm."],
+  ["Wie buche ich eine Limousine?","Es ist ganz einfach. Sagen Sie uns zuerst, wohin Sie fahren möchten. Wählen Sie Ihr Auto aus. Bestätigen Sie dann Ihre Buchung. Nutzen Sie dafür Telefon, E-Mail oder WhatsApp. Die Abholzeit stimmen wir vorab mit Ihnen ab. Der Fahrer hilft Ihnen mit dem Gepäck. Dann lehnen Sie sich zurück und genießen die Fahrt."],
+  ["Was passiert bei einer Flugverspätung?","Nennen Sie bei der Anfrage Ihre Flugnummer. Dann bemühen wir uns, die Ankunft anhand öffentlich verfügbarer Fluginformationen zu verfolgen, und richten die Abholzeit an der tatsächlichen Landung aus. Die enthaltene Wartezeit beginnt mit der Landung und beträgt am Flughafen München 60 Minuten. Danach berechnen wir je angefangene 15 Minuten 25,00 Euro. Bei einer falschen oder fehlenden Flugnummer beginnt die Wartezeit mit der bestätigten Abholzeit. Annullierung, Umbuchung oder Umleitung teilen Sie uns bitte unverzüglich mit; eine Abholung an einem Ausweichflughafen ist nur nach Bestätigung möglich."],
+  ["Sind Kindersitze verfügbar?","Ja. Geben Sie bei der Anfrage Alter und Anzahl der Kinder an. Wir planen dann den passenden Kindersitz und die Fahrzeugklasse ein."],
+  ["Sind mehrere Zwischenstopps möglich?","Ja. Bitte nennen Sie alle Zwischenstopps bei der Anfrage. Je nach Route und Dauer können zusätzliche Kosten entstehen."],
+  ["Kann ich einen Chauffeur stundenweise buchen?","Ja. Sie buchen Fahrer und Fahrzeug für einen vereinbarten Zeitraum und legen die Zwischenstopps innerhalb dieses Zeitfensters fest. Stornierungen sind bis 24 Stunden vor Beginn kostenfrei; danach können wir den vollen Buchungspreis berechnen."],
+  ["Wie funktioniert der Meet-&-Greet-Service?","Ihr Chauffeur empfängt Sie am in der Buchungsbestätigung genannten Treffpunkt, auf Wunsch mit Namensschild. Er hilft beim Gepäck und begleitet Sie zum Fahrzeug."],
+  ["Wie werden die Fahrzeuge gewartet?","Wir achten auf gepflegte Fahrzeuge. Fragen zu Fahrzeug, Ausstattung oder Wartung beantworten wir Ihnen vor der Buchung."],
   defaultFaq[1],
 ];
 
 const benefits = [
-  ["Moderne Mercedes-Flotte","Unsere gepflegten Mercedes-Fahrzeuge bieten Ihnen Komfort und ein angenehmes Reiseerlebnis."],
-  ["Erfahrene Chauffeure","Unsere Chauffeure verfügen über die erforderlichen Fahrerlaubnisse. Unsere mehrsprachigen Chauffeure überzeugen durch gute Ortskenntnisse und einen freundlichen Service."],
-  ["Transparente Festpreise","Sie kennen den Preis, bevor die Fahrt beginnt."],
-  ["Rund um die Uhr verfügbar","Buchen Sie uns jederzeit, Tag oder Nacht, auch an Feiertagen. Nutzen Sie Telefon, E-Mail, WhatsApp oder unser Kontaktformular."],
+  ["Mercedes-Flotte","Gepflegte Mercedes-Fahrzeuge für Business, Transfer und private Anlässe."],
+  ["Ortskenntnis","Chauffeure mit Ortskenntnis und ein ruhiger, diskreter Umgang."],
+  ["Festpreis nach Bestätigung","Der Preis wird vor der Fahrt schriftlich bestätigt und gilt für die vereinbarte Leistung."],
+  ["Rund um die Uhr erreichbar","Anfragen und Fahrten an sieben Tagen, auch nachts und an Feiertagen."],
 ];
 
 const homepageIcons = {
@@ -54,22 +54,7 @@ export default function Home() {
     <main id="main" className="home">
       <Schema name="Limousinenservice München" city="München" faq={homepageFaq}/>
       <Hero/>
-      <section className="quick-book"><div><p className="eyebrow">IHR NÄCHSTES ZIEL</p><span>Wir bringen Ihren<br/>Tag in Bewegung.</span></div><a href="/kontakt/#anfrage"><Icon type="plane"/><span>Flughafentransfer<small>Von und zum Flughafen</small></span><Arrow diagonal/></a><a href="/chauffeurservice-stundenweise-munchen/"><Icon type="clock"/><span>Stundenweise<small>Nach Ihrem Zeitplan</small></span><Arrow diagonal/></a><a href="/business-chauffeur-munchen/"><Icon type="case"/><span>Businessfahrt<small>Raum für Ihren Fokus</small></span><Arrow diagonal/></a></section>
-      <div className="section hero-introduction">
-        <div>
-          <p className="eyebrow">LIMOUSINENSERVICE IN MÜNCHEN</p>
-          <div className="editorial-text">
-            <p>Munich Limo Service bietet Ihnen exklusive Fahrten mit erfahrenen Chauffeuren und modernen Mercedes-Fahrzeugen. Ob geschäftlicher Termin, privater Anlass, Flughafentransfer oder eine Fahrt innerhalb der Stadt – wir sorgen für eine angenehme und stressfreie Reise.</p>
-            <p>Unser professioneller Chauffeurservice in München steht Geschäftsreisenden, Familien und VIP-Gästen zur Verfügung. Seit über zehn Jahren bringen wir unsere Fahrgäste sicher und zuverlässig an ihr Ziel. Von der Münchner Innenstadt und Schwabing bis nach Bogenhausen und Ismaning können Sie auf unsere Ortskenntnis und unseren persönlichen Service vertrauen.</p>
-            <p>Auch Fahrten zur Messe München, zur <a href="https://allianz-arena.com/">Allianz Arena</a> und zum Flughafen München gehören zu unserem Angebot. Unser Standort in Ismaning ermöglicht eine gute Anbindung an München und die umliegenden Regionen.</p>
-          </div>
-        </div>
-        <ul className="hero-highlights">
-          <li><span className="editorial-icon"><HomepageIcon type="car"/></span>Moderne Mercedes-Fahrzeuge</li>
-          <li><span className="editorial-icon"><Icon type="case"/></span>Erfahrene Chauffeure</li>
-          <li><span className="editorial-icon"><HomepageIcon type="pin"/></span>München &amp; Umgebung</li>
-        </ul>
-      </div>
+      <section className="quick-book" aria-label="Schnellzugriff auf Leistungen"><div><p className="eyebrow">IHR NÄCHSTES ZIEL</p><span>Wir bringen Ihren<br/>Tag in Bewegung.</span></div><a href="/limousinenservice-flughafen-munchen/"><Icon type="plane"/><span>Flughafentransfer<small>Von und zum Flughafen</small></span><Arrow diagonal/></a><a href="/chauffeurservice-stundenweise-munchen/"><Icon type="clock"/><span>Stundenweise<small>Nach Ihrem Zeitplan</small></span><Arrow diagonal/></a><a href="/business-chauffeur-munchen/"><Icon type="case"/><span>Businessfahrt<small>Raum für Ihren Fokus</small></span><Arrow diagonal/></a></section>
       <BookingQuick
         id="online-booking-title"
         eyebrow="ONLINE BUCHUNG"
@@ -80,34 +65,15 @@ export default function Home() {
         type="booking"
       />
       <GoogleReviews/>
-
-      <section className="section intro" id="leistungen">
-        <div className="chauffeur-intro-heading">
-          <p className="eyebrow">MOBILITÄT MIT PERSÖNLICHEM ANSPRUCH</p>
-          <h2>Ihr Chauffeurservice <em>in München</em></h2>
-        </div>
-        <div className="editorial-text chauffeur-intro-copy">
-          <p>Ein hochwertiger Limousinenservice München bedeutet mehr als nur eine Fahrt von einem Ort zum anderen. Es geht um persönlichen Komfort, zuverlässige Planung und einen Chauffeur, der Ihre Bedürfnisse versteht. Unsere professionellen Fahrer empfangen Sie freundlich, helfen bei Bedarf mit dem Gepäck und sorgen dafür, dass Sie entspannt ankommen.</p>
-          <p>Mit unserem Chauffeurservice München erreichen Sie wichtige Geschäftsadressen, Hotels, Veranstaltungsorte und Sehenswürdigkeiten bequem und stilvoll. Unsere Chauffeure kennen die Stadt und ihre wichtigsten Verkehrsverbindungen. Dadurch können wir Ihre Fahrten vorausschauend planen und flexibel auf die Verkehrslage reagieren.</p>
-        </div>
-        <div className="chauffeur-intro-visual">
-          <Image src="/images/service-chauffeur.webp" alt="Illustration einer schwarzen Limousine mit Chauffeur" fill sizes="(max-width: 760px) 90vw, (max-width: 1680px) 42vw, 670px"/>
-        </div>
-        <div className="chauffeur-intro-action">
-          <Link className="text-link" href="/ueber-uns/">Lernen Sie Munich Limo Service kennen <Arrow diagonal/></Link>
-        </div>
-      </section>
-      <section className="service-features">{[{slug:'limousinenservice-flughafen-munchen',n:'01',tag:'ANKOMMEN & WEITERREISEN',title:'Vom Flughafen direkt\nin Ihren Tag.',text:'Vom Flughafen zum Hotel, zum Meeting oder nach Hause. Fragen Sie Ihren Transfer mit Flugnummer und Gepäckbedarf an.',icon:'plane'},{slug:'chauffeurservice-stundenweise-munchen',n:'02',tag:'ZEIT FÜR DAS WESENTLICHE',title:'Ihr Chauffeur.\nIhr Rhythmus.',text:'Für einzelne Wege oder mehrere Stationen. Eine Fahrt, die sich nach Ihren Plänen richtet.',icon:'clock'},{slug:'business-chauffeur-munchen',n:'03',tag:'GESCHÄFTLICH UNTERWEGS',title:'Fokus auf das,\nwas vor Ihnen liegt.',text:'Zwischen Büro, Hotel und Kundentermin: Stimmen Sie Ihre geschäftlichen Fahrten persönlich ab.',icon:'case'}].map(s=><Link className="service-feature" href={`/${s.slug}/`} key={s.slug}><div className="feature-top"><Icon type={s.icon}/><span>{s.n}</span></div><p className="eyebrow">{s.tag}</p><h3>{s.title}</h3><p>{s.text}</p><span className="text-link">Mehr erfahren <Arrow diagonal/></span></Link>)}</section>
-      <section className="city-section section"><div className="city-visual"><Image src="/images/limousinenservice-muenchen.webp" alt="Illustrative schwarze Limousine mit Chauffeur am Münchner Marienplatz in der Abenddämmerung" fill sizes="(max-width: 760px) 100vw, 50vw"/><span>FIRST CLASS · CHAUFFEUR SERVICE</span></div><div className="city-copy"><p className="eyebrow">CITY-TO-CITY TRANSFERS</p><h2>München ist der Start.<br/><em>Ihr Ziel geht weiter.</em></h2><p className="editorial-text">Ob Marienplatz, Englischer Garten, Schloss Nymphenburg oder BMW Welt – wir bringen Sie zu Ihren gewünschten Zielen. Auch längere Fahrten nach Augsburg, Ingolstadt und Rosenheim organisieren wir gerne. Das gilt auch für unseren <a href="/limousinenservice-munchen-salzburg/">Limousinenservice von München nach Salzburg</a>.</p><div className="routes">{['Frankfurt','Stuttgart','Nürnberg','Salzburg'].map(c=><Link href="/kontakt/#anfrage" key={c}><span>München</span><Arrow/><span>{c}</span><Arrow diagonal/></Link>)}</div><small>Routenbeispiele · Verfügbarkeit und Konditionen auf Anfrage</small></div></section>
       <section className="section fleet-section">
         <div className="section-heading">
           <div>
             <p className="eyebrow">DER PASSENDE RAHMEN FÜR IHRE FAHRT</p>
             <h2>Unsere <em>Mercedes-Flotte</em></h2>
           </div>
-          <Link className="text-link" href="/fuhrpark/">Fleet entdecken <Arrow diagonal/></Link>
+          <Link className="text-link" href="/fuhrpark/">Flotte entdecken <Arrow diagonal/></Link>
         </div>
-        <p className="editorial-text fleet-intro">Die passende Fahrzeugklasse macht einen wichtigen Unterschied für Ihre Reise. Bei unserem Limousinenservice München können Sie zwischen verschiedenen Mercedes-Modellen wählen. Ob elegante Limousine für Geschäftstermine oder geräumiges Fahrzeug für Familien und Gruppen – unsere Flotte bietet Komfort und ausreichend Platz für unterschiedliche Reisebedürfnisse.</p>
+        <p className="editorial-text fleet-intro">Die Fahrzeugklasse entscheidet über Platz, Ruhe und Auftritt. Zur Auswahl stehen Limousinen für Geschäftstermine, eine elektrische Premiumklasse sowie Vans für Familien, Teams und zusätzliches Gepäck. Konkretes Modell und Ausstattung bestätigen wir vor der Buchung.</p>
         <FleetTabs/>
         <div className="fleet-care">
           <div className="fleet-care-label">
@@ -116,58 +82,10 @@ export default function Home() {
             </svg>
             <span>Wartung und Kontrolle</span>
           </div>
-          <p className="editorial-text">Wir prüfen jedes Auto vor Ihrer Fahrt. Sie können sich zurücklehnen und entspannen. Jedes Fahrzeug in unserer Flotte durchläuft regelmäßige Wartung und Sicherheitsprüfungen. Auch die Chauffeure prüfen das Auto vor jeder Fahrt und kontrollieren, ob es sauber, betankt und einsatzbereit ist. Diese Routine sorgt dafür, dass kleine Probleme nie zu Ihrem Problem auf der Straße werden.</p>
+          <p className="editorial-text">Wir achten auf gepflegte Fahrzeuge. Fragen zu Fahrzeug, Ausstattung oder Wartung beantworten wir Ihnen vor der Buchung.</p>
         </div>
       </section>
-      <section className="values section">
-        <div>
-          <p className="eyebrow">WAS UNS WICHTIG IST</p>
-          <h2>Warum <em>Munich Limo Service?</em></h2>
-          <p className="editorial-text values-intro">Wer einen Limousinenservice München bucht, erwartet Zuverlässigkeit, Komfort und einen professionellen Umgang. Genau darauf legen wir bei jeder Fahrt Wert. Von der Fahrzeugauswahl bis zur Ankunft am Ziel kümmern wir uns um die Details, damit Sie Ihre Reise entspannt genießen können.</p>
-        </div>
-        <div className="value-list">
-          {benefits.map(([title, text], index) => (
-            <div key={title}>
-              <span>0{index + 1}</span>
-              <div><h3>{title}</h3><p>{text}</p></div>
-            </div>
-          ))}
-        </div>
-        <p className="editorial-text values-followup">Unser Chauffeurservice ist auf Ihre persönlichen Reisepläne abgestimmt. Ihr Fahrer wird im Voraus eingeplant und berücksichtigt Ihre gewünschte Abholzeit sowie Ihre Fahrtstrecke. Dadurch unterscheidet sich unser Service von einer gewöhnlichen Taxifahrt: Sie erhalten eine individuell organisierte Beförderung mit einem festen Ansprechpartner und transparenten Preisen.</p>
-      </section>
-      <section className="section quality-section">
-        <div className="section-heading">
-          <div>
-            <p className="eyebrow">UNSER QUALITÄTSVERSPRECHEN</p>
-            <h2>Luxus trifft <em>Zuverlässigkeit</em></h2>
-          </div>
-        </div>
-        <div className="quality-grid">
-          <div className="quality-panel quality-quote">
-            <span className="quality-quote-mark" aria-hidden="true">„</span>
-            <p>Ein Fahrgast hat uns Folgendes erzählt:</p>
-            <blockquote>„Mein Fahrer war schon da, als mein Flug zwei Stunden später landete. Ich habe keine extra Gebühr bezahlt.“</blockquote>
-          </div>
-          <div className="quality-panel quality-experience">
-            <span className="editorial-icon"><HomepageIcon type="award"/></span>
-            <p><strong>10+</strong> Jahre Erfahrung</p>
-          </div>
-          <div className="quality-panel quality-planning">
-            <span className="editorial-icon"><Icon type="route"/></span>
-            <div className="editorial-text">
-              <p>Unsere Fahrgäste vertrauen auf unseren professionellen Chauffeurservice. Seit über 10 Jahren bieten wir private Fahrten für Geschäftsreisende, Familien und VIP-Gäste in München und Umgebung. Unser VIP-Chauffeurservice München steht für Pünktlichkeit, Komfort, gepflegte Fahrzeuge und einen zuverlässigen Service.</p>
-              <p>Das ist unser Versprechen. Unser VIP-Chauffeurservice München denkt immer voraus. Wir planen Ihre Fahrt vorausschauend und reagieren flexibel auf Änderungen. Brauchen Sie mehrere Stopps an einem Tag? Probieren Sie unseren <a href="/chauffeurservice-stundenweise-munchen/">stundenweisen Chauffeurservice in München</a>. Die Abrechnung erfolgt auf Basis des vereinbarten Stundenpreises.</p>
-            </div>
-          </div>
-          <div className="quality-panel quality-safety">
-            <span className="editorial-icon"><HomepageIcon type="shield"/></span>
-            <div className="editorial-text">
-              <p>Unser Chauffeurservice setzt auf gepflegte Fahrzeuge, erfahrene Fahrer und transparente Preise. Unsere Fahrzeuge werden regelmäßig gewartet und sind entsprechend versichert. Die Fahrer verfügen über die erforderlichen Führerscheine und bleiben auch bei hohem Verkehrsaufkommen professionell. Vor der Buchung erhalten Sie klare Informationen zu Fahrt, Fahrzeug und Preis.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section className="section service-editorial">
+      <section className="section service-editorial" id="leistungen">
         <div className="section-heading">
           <div>
             <p className="eyebrow">UNSERE LEISTUNGEN</p>
@@ -182,7 +100,7 @@ export default function Home() {
             </div>
             <h3>Business-Chauffeur</h3>
             <div className="editorial-text">
-              <p>Bei Geschäftsreisen sind Pünktlichkeit und eine zuverlässige Planung entscheidend. Ein Termin im ICM – International Congress Center Munich – oder im Munich Business District muss pünktlich beginnen. Unser Business-Chauffeurservice bringt Sie zuverlässig und komfortabel zu Ihren Geschäftsterminen. Wir fahren zum Werksviertel München, zum MOC München und zur <a href="https://messe-muenchen.de/">Messe München</a>. Während der Fahrt können Sie arbeiten, telefonieren oder sich einfach ausruhen. Viele Firmen buchen unseren <a href="/business-chauffeur-munchen/">Business-Chauffeur München</a> für Geschäftsreisen und Messen wie die BAU München, die EXPO REAL, die ISPO München, die Intersolar Europe und die Electronica München.</p>
+              <p>Bei Geschäftsreisen zählen Pünktlichkeit und ein verlässlicher Ablauf. Unser Business-Chauffeurservice bringt Sie zum ICM, ins Werksviertel, zum MOC München und zur <a href="https://messe-muenchen.de/">Messe München</a> – etwa zur BAU, zur EXPO REAL, zur ISPO, zur Intersolar oder zur Electronica. Während der Fahrt können Sie arbeiten, telefonieren oder sich ausruhen.</p>
             </div>
           </article>
           <article className="service-editorial-panel service-editorial-airport">
@@ -192,8 +110,8 @@ export default function Home() {
             </div>
             <h3>Exklusive Flughafentransfers</h3>
             <div className="editorial-text">
-              <p>Ein verspäteter Flug sollte keinen Stress verursachen. Unser <a href="/limousinenservice-flughafen-munchen/">Limousinenservice zum Flughafen München</a> prüft Ihre Flugzeit und passt die Abholzeit automatisch an. Am <a href="https://www.munich-airport.com/">Flughafen München</a> wartet Ihr Fahrer auf Sie – das ist unser Meet-&amp;-Greet-Service. Ihr Fahrer hilft mit dem Gepäck, und Sie gehen direkt zum Auto. Keine langen Schlangen, keine Taxisuche.</p>
-              <p>Das funktioniert in beide Richtungen: von zu Hause oder der Arbeit zum Flughafen München oder zum Flughafen Salzburg (SZG) sowie zum Münchner Hauptbahnhof, zum Münchner Ostbahnhof und zum Bahnhof Pasing. Alles läuft von Tür zu Tür, ganz ohne Umsteigen. Selbst bei einer späten oder frühen Landung entstehen keine zusätzlichen Kosten.</p>
+              <p>Geben Sie bei der Anfrage Ihre Flugnummer an. Dann bemüht sich unser <a href="/limousinenservice-flughafen-munchen/">Limousinenservice zum Flughafen München</a> darum, die Ankunft anhand öffentlich verfügbarer Fluginformationen zu verfolgen, und richtet die Abholzeit an der tatsächlichen Landung aus. Am <a href="https://www.munich-airport.com/">Flughafen München</a> empfängt Sie Ihr Chauffeur am vereinbarten Treffpunkt, hilft beim Gepäck und begleitet Sie zum Fahrzeug.</p>
+              <p>Das gilt für Ankunft und Abreise, für den Flughafen Salzburg (SZG), den Münchner Hauptbahnhof, den Ostbahnhof und den Bahnhof Pasing. Die Fahrt führt von Tür zu Tür, ohne Umsteigen. Bei einer Umleitung an einen anderen Flughafen ist eine Abholung nur nach Bestätigung möglich. Wartezeiten und mögliche Zusatzkosten regeln unsere <a href="/agb/">AGB</a>.</p>
             </div>
           </article>
           <article className="service-editorial-panel service-editorial-private">
@@ -203,8 +121,8 @@ export default function Home() {
             </div>
             <h3>Private Chauffeurfahrten</h3>
             <div className="editorial-text">
-              <p>Nicht jede Fahrt ist für die Arbeit. Vielleicht haben Sie eine Hochzeit, möchten das Oktoberfest München erleben oder das Deutsche Museum besuchen. Unser Event-Chauffeur München sorgt für eine stilvolle und entspannte Anreise und holt Sie direkt an der Hoteltür ab, zum Beispiel im Hotel Bayerischer Hof, im Mandarin Oriental Munich oder im The Charles Hotel Munich.</p>
-              <p>Ein privater Fahrer in München lässt Sie die Stadt in Ihrem eigenen Tempo erleben, etwa den Viktualienmarkt oder die Frauenkirche München. Auch Tagesausflüge zu Schloss Neuschwanstein oder in die Altstadt von Salzburg sind möglich. Familien reisen bei uns mit Platz für Gepäck und Kindersitze. Wenn Sie eine <a href="/limousine-mieten-munchen/">Limousine in München mieten</a> möchten, stehen Ihnen verschiedene Mercedes-Modelle zur Verfügung. Bei Fernfahrten bleibt ein Fahrer die ganze Zeit bei Ihnen.</p>
+              <p>Nicht jede Fahrt ist beruflich: Hochzeit, Oktoberfest oder ein Besuch im Deutschen Museum. Der Event-Chauffeur holt Sie an der Hoteltür ab, etwa im Bayerischen Hof, im Mandarin Oriental oder im The Charles Hotel.</p>
+              <p>Ein privater Fahrer lässt Ihnen Zeit für Viktualienmarkt, Frauenkirche oder einen Tagesausflug nach Neuschwanstein und Salzburg. Familien reisen mit Platz für Gepäck und Kindersitze; für eine <a href="/limousine-mieten-munchen/">Limousine in München</a> stehen mehrere Mercedes-Modelle zur Wahl.</p>
             </div>
           </article>
           <article className="service-editorial-panel service-editorial-event">
@@ -214,21 +132,83 @@ export default function Home() {
             </div>
             <h3>Event-Fahrservice</h3>
             <div className="editorial-text">
-              <p>Mit unserem <a href="/event-chauffeur-munchen/">Event-Fahrservice in München</a> reisen Sie stilvoll und stressfrei zu jeder Veranstaltung. Unser exklusiver Limousinenservice München sorgt für Komfort, Pünktlichkeit und Eleganz. Ob Gala, Hochzeit oder Firmenfeier – wir bieten luxuriöse Fahrzeuge und freundliche Chauffeure. Ihr Chauffeur holt Sie ab, bringt Sie sicher zur Veranstaltung und wartet danach wieder auf Sie. Genießen Sie eine komfortable An- und Abreise ohne Parkplatzsuche.</p>
-              <p>Wir kennen die großen Locations in München gut, von Hotels bis Eventhallen, und planen die Route im Voraus für eine pünktliche Ankunft. Für Hochzeiten kommen wir früh und helfen beim Ein- und Aussteigen. Unsere Mercedes-Flotte bietet das passende Fahrzeug für jeden Anlass, von der eleganten S-Klasse bis zur geräumigen V-Klasse. Buchen Sie einfach per Telefon, E-Mail oder WhatsApp, mit klarem Festpreis vor der Fahrt.</p>
+              <p>Der <a href="/event-chauffeur-munchen/">Event-Fahrservice in München</a> bringt Sie zu Gala, Hochzeit oder Firmenfeier und holt Sie anschließend wieder ab. Wir kennen die großen Locations und planen die Anfahrt mit Zeitpuffer.</p>
+              <p>Für Hochzeiten sind wir früh vor Ort und helfen beim Ein- und Aussteigen. Zur Wahl stehen S-Klasse, E-Klasse und V-Klasse. Anfragen Sie per Telefon, E-Mail oder WhatsApp; den Preis bestätigen wir vor der Fahrt.</p>
             </div>
           </article>
         </div>
+        <div className="service-directory-wrap">
+          <p className="eyebrow">ALLE LEISTUNGEN IM ÜBERBLICK</p>
+          <div className="service-directory">{services.map(s=><Link href={`/${s.slug}/`} key={s.slug}>{s.name}<Arrow diagonal/></Link>)}</div>
+        </div>
       </section>
-      <Process intro="Die Buchung ist unkompliziert. Teilen Sie uns Ihr Fahrziel, die gewünschte Abholzeit und Ihre bevorzugte Fahrzeugklasse mit. Wir kümmern uns um die weitere Planung und bestätigen Ihre Fahrt schnell und zuverlässig."/>
-      <section className="section local-section"><p className="eyebrow">FIRST CLASS CHAUFFEUR SERVICE</p><h2>Für jeden Anlass<br/><em>und Ihren nächsten Moment.</em></h2><div className="local-columns"><p>Ob Flughafen, Hotel, Konferenz oder besondere Abendveranstaltung: Entscheidend ist, dass der Ablauf exakt zu Ihrem Tag passt.</p><div className="service-directory">{services.map(s=><Link href={`/${s.slug}/`} key={s.slug}>{s.name}<Arrow diagonal/></Link>)}</div></div></section>
+      <section className="section intro">
+        <div className="chauffeur-intro-heading">
+          <p className="eyebrow">MOBILITÄT MIT PERSÖNLICHEM ANSPRUCH</p>
+          <h2>Ihr Chauffeurservice <em>in München</em></h2>
+        </div>
+        <div className="editorial-text chauffeur-intro-copy">
+          <p>Ein Chauffeurservice beginnt mit Planung: Abholzeit, Route, Fahrzeugklasse und Gepäck müssen zusammenpassen. Wir klären diese Punkte vor der Fahrt und halten sie in der Buchungsbestätigung fest.</p>
+          <p>Von der Innenstadt und Schwabing bis Bogenhausen und Ismaning stimmen wir Route, Fahrzeug und Abholzeit auf Ihren Tag ab. Bei Verkehrsbehinderungen passen die Chauffeure die Route an und informieren Sie über Änderungen.</p>
+          <p>Fahrten zur Messe München, zur <a href="https://allianz-arena.com/">Allianz Arena</a> und zum Flughafen München gehören ebenso zum Angebot wie Transfers in die umliegenden Regionen. Unser Standort in Ismaning liegt nah am Flughafen.</p>
+        </div>
+        <div className="chauffeur-intro-visual">
+          <Image src="/images/service-chauffeur.webp" alt="Illustration einer schwarzen Limousine mit Chauffeur" fill sizes="(max-width: 760px) 90vw, (max-width: 1680px) 42vw, 670px"/>
+        </div>
+        <div className="chauffeur-intro-action">
+          <Link className="text-link" href="/ueber-uns/">Lernen Sie Munich Limo Service kennen <Arrow diagonal/></Link>
+        </div>
+      </section>
+      <section className="city-section section"><div className="city-visual"><Image src="/images/limousinenservice-muenchen.webp" alt="Illustrative schwarze Limousine mit Chauffeur am Münchner Marienplatz in der Abenddämmerung" fill sizes="(max-width: 760px) 100vw, 50vw"/><span>FIRST CLASS · CHAUFFEUR SERVICE</span></div><div className="city-copy"><p className="eyebrow">CITY-TO-CITY TRANSFERS</p><h2>München ist der Start.<br/><em>Ihr Ziel geht weiter.</em></h2><p className="editorial-text">Ob Marienplatz, Englischer Garten, Schloss Nymphenburg oder BMW Welt – wir bringen Sie zu Ihren gewünschten Zielen. Auch längere Fahrten nach Augsburg, Ingolstadt und Rosenheim organisieren wir gerne. Das gilt auch für unseren <a href="/limousinenservice-munchen-salzburg/">Limousinenservice von München nach Salzburg</a>.</p><div className="routes">{['Frankfurt','Stuttgart','Nürnberg','Salzburg'].map(c=><Link href="/kontakt/#anfrage" key={c}><span>München</span><Arrow/><span>{c}</span><Arrow diagonal/></Link>)}</div><small>Routenbeispiele · Verfügbarkeit und Konditionen auf Anfrage</small></div></section>
+      <section className="section quality-section" aria-labelledby="quality-title">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">WAS UNS WICHTIG IST</p>
+            <h2 id="quality-title">Warum <em>Munich Limo Service?</em></h2>
+          </div>
+          <p>Wer einen Limousinenservice bucht, erwartet Zuverlässigkeit, Diskretion und einen klaren Ablauf. Diese Erwartung bestimmt jede Fahrt – von der Fahrzeugwahl bis zur Ankunft.</p>
+        </div>
+        <div className="quality-grid">
+          <div className="quality-panel quality-quote">
+            <span className="quality-quote-mark" aria-hidden="true">„</span>
+            <p>Gut zu wissen:</p>
+            <blockquote>„Mit Ihrer Flugnummer sind am Flughafen München 60 Minuten Wartezeit ab der Landung enthalten. Danach berechnen wir je angefangene 15 Minuten 25,00 Euro.“</blockquote>
+          </div>
+          <div className="quality-panel quality-experience">
+            <span className="editorial-icon"><HomepageIcon type="award"/></span>
+            <p><strong>24/7</strong> Anfragen möglich</p>
+          </div>
+          <div className="quality-panel quality-planning">
+            <span className="editorial-icon"><Icon type="route"/></span>
+            <div className="editorial-text">
+              <p>Wir organisieren private und geschäftliche Fahrten in München und Umgebung. Wir planen vorausschauend, reagieren auf Änderungen und halten Absprachen schriftlich fest.</p>
+              <p>Für mehrere Stationen an einem Tag eignet sich der <a href="/chauffeurservice-stundenweise-munchen/">stundenweise Chauffeurservice in München</a>. Abgerechnet wird der vereinbarte Zeitraum.</p>
+            </div>
+          </div>
+          <div className="quality-panel quality-safety">
+            <span className="editorial-icon"><HomepageIcon type="shield"/></span>
+            <div className="editorial-text">
+              <p>Gepflegte Fahrzeuge, erfahrene Fahrer und klare Absprachen sind die Grundlage. Die Chauffeure bleiben auch bei hohem Verkehrsaufkommen ruhig. Vor der Buchung erhalten Sie klare Angaben zu Fahrt, Fahrzeug und Preis.</p>
+            </div>
+          </div>
+        </div>
+        <div className="trust-benefits">
+          {benefits.map(([title, text], index) => (
+            <div key={title}>
+              <span aria-hidden="true">0{index + 1}</span>
+              <div><h3>{title}</h3><p>{text}</p></div>
+            </div>
+          ))}
+        </div>
+      </section>
       <FAQ items={homepageFaq} heading={<>Häufig gestellte <em>Fragen</em></>}/>
       <section className="section booking-section" id="buchung" aria-labelledby="booking-title">
         <div className="booking-editorial">
-          <h2 id="booking-title">Jetzt Limousinenservice <em>buchen</em></h2>
+          <p className="eyebrow">INDIVIDUELLES ANGEBOT</p>
+          <h2 id="booking-title">Individuelles Angebot <em>anfragen</em></h2>
           <div className="editorial-text">
-            <p>Planen Sie Ihre nächste Fahrt bequem im Voraus. Buchen Sie jetzt Ihren Limousinenservice München. Reisen Sie ruhig zum Flughafen, zu einem Termin oder zu einem großen Event. Rufen Sie uns an unter <a href="tel:+498937049601">+49 89 37049601</a>. Schreiben Sie uns eine E-Mail an <a href="mailto:info@munichlimoservice.com">info@munichlimoservice.com</a>. Oder senden Sie uns eine Nachricht über WhatsApp. Unser Kundenservice steht Ihnen rund um die Uhr zur Verfügung. Unser Büro befindet sich am Carl-Zeiss-Ring 15a, 85737 Ismaning.</p>
-            <p>Sind Sie sich nicht sicher, welches Auto zu Ihrer Fahrt passt, oder haben Sie eine Frage zu Kindersitzen, mehreren Stopps oder Stundenpreisen? Unser Team beantwortet diese Fragen, bevor Sie buchen, damit Sie das richtige Fahrzeug mit Sicherheit wählen.</p>
+            <p>Für Standardfahrten nutzen Sie unsere <a href="/book-online/">Online-Buchung mit Preisberechnung</a>. Dieses Formular ist für Sonderwünsche gedacht: komplexe Routen mit mehreren Stopps, besondere Anforderungen oder individuell geplante Fahrten.</p>
+            <p>Nennen Sie uns Ihre Wünsche telefonisch unter <a href="tel:+498937049601">+49 89 37049601</a>, per E-Mail an <a href="mailto:info@munichlimoservice.com">info@munichlimoservice.com</a> oder über WhatsApp. Unser Büro in Ismaning ist rund um die Uhr erreichbar. Für jede Fahrt gelten unsere <a href="/agb/">Allgemeingeschäftsbedingungen</a>.</p>
           </div>
           <ul className="booking-contacts">
             <li>
@@ -262,7 +242,7 @@ export default function Home() {
         </div>
         <BookingForm/>
       </section>
-      <CTA><p className="editorial-text">Fordern Sie jetzt Ihr kostenloses Angebot an. Spüren Sie den Unterschied eines echten Premium-Chauffeurservices.</p></CTA>
+      <CTA><p className="editorial-text">Standardfahrt online buchen oder ein individuelles Angebot für Sonderwünsche anfragen.</p></CTA>
     </main>
   );
 }

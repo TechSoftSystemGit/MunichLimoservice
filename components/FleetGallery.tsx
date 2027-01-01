@@ -13,7 +13,7 @@ export default function FleetGallery({slug,name}:{slug:string;name:string}){
  return <div ref={loop.ref} className="fleet-gallery" {...loop.interactionProps} role="region" aria-roledescription="Karussell" aria-label={`${name} Bildergalerie`}>
   <div className="fleet-gallery-window" id={id}>
    {previous!==null&&<Image src={`/images/studio-${slug}-${views[previous].slug}.webp`} alt="" aria-hidden="true" fill sizes="(max-width:900px) 100vw, 62vw" className="gallery-image gallery-exit"/>}
-   <Image key={selected} src={`/images/studio-${slug}-${views[selected].slug}.webp`} alt={`${name}: illustrative ${views[selected].name}`} fill priority={selected===0} sizes="(max-width:900px) 100vw, 62vw" className={`gallery-image ${animated?'gallery-enter':''}`}/>
+   <Image key={selected} src={`/images/studio-${slug}-${views[selected].slug}.webp`} alt={`${name}: illustrative ${views[selected].name}`} fill preload={selected===0} sizes="(max-width:900px) 100vw, 62vw" className={`gallery-image ${animated?'gallery-enter':''}`}/>
    <button className="gallery-playback" type="button" aria-label={`Galerie ${loop.paused?'starten':'pausieren'}`} aria-pressed={loop.paused} disabled={loop.reduced} onClick={()=>loop.setPaused(!loop.paused)}><PlaybackIcon paused={loop.paused||loop.reduced}/></button>
    <div className="gallery-navigation"><button type="button" aria-label="Vorheriges Galeriebild" onClick={()=>loop.select(selected-1)}>←</button><button type="button" aria-label="Nächstes Galeriebild" onClick={()=>loop.select(selected+1)}>→</button></div>
   </div>
