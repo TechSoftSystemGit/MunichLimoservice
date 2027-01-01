@@ -10,9 +10,10 @@ import {
   formatDate,
   getPost,
   posts,
+  postDescription,
   readingTime,
   relatedPosts,
-  serviceLinks,
+  serviceLinksForPost,
 } from '@/lib/blog';
 import styles from '../blog.module.css';
 
@@ -33,12 +34,12 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
   const image = business.siteUrl ? business.siteUrl + post.image : undefined;
   return {
     title,
-    description: post.excerpt,
+    description: postDescription(post),
     alternates: url ? {canonical: url} : undefined,
     robots: {index: ready && business.siteUrl === origin, follow: true},
     openGraph: {
       title,
-      description: post.excerpt,
+      description: postDescription(post),
       url,
       siteName: business.name,
       locale: 'de_DE',
@@ -49,7 +50,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
       section: post.category,
       images: image ? [{url: image, alt: post.imageAlt}] : undefined,
     },
-    twitter: {card: 'summary_large_image', title, description: post.excerpt, images: image ? [image] : undefined},
+    twitter: {card: 'summary_large_image', title, description: postDescription(post), images: image ? [image] : undefined},
   };
 }
 
@@ -66,12 +67,12 @@ function ArticleSchema({slug}:{slug:string}) {
         mainEntityOfPage: {'@type': 'WebPage', '@id': url},
         url,
         headline: post.title,
-        description: post.excerpt,
+        description: postDescription(post),
         image: absolute(post.image),
         datePublished: post.date,
         dateModified: post.modified,
-        author: {'@type': 'Organization', name: business.name, url: origin},
-        publisher: {'@type': 'Organization', name: business.name, url: origin},
+        author: {'@type': 'Organization', '@id': origin + '/#organization', name: business.name, url: origin},
+        publisher: {'@type': 'Organization', '@id': origin + '/#organization', name: business.name, url: origin},
         articleSection: post.category,
         inLanguage: 'de-DE',
         wordCount: post.words,
@@ -100,7 +101,7 @@ export default async function BlogPostPage({params}:{params:Promise<{slug:string
   if (!post) notFound();
 
   const body = articleHtml(post);
-  const links = serviceLinks[post.category] ?? serviceLinks.Ratgeber;
+  const links = serviceLinksForPost(post);
   const related = relatedPosts(post);
   const toc = post.toc;
 
@@ -132,10 +133,11 @@ export default async function BlogPostPage({params}:{params:Promise<{slug:string
         <Image
           src={post.image}
           alt={post.imageAlt}
-          width={1600}
-          height={900}
-          priority
-          sizes="(max-width: 1240px) 94vw, 1160px"
+          width={post.imageWidth}
+          height={post.imageHeight}
+          preload
+          fetchPriority="high"
+          sizes={`(max-width: 1240px) 94vw, ${Math.min(1160, post.imageWidth)}px`}
         />
         <figcaption>{post.imageAlt}</figcaption>
       </figure>
@@ -198,7 +200,7 @@ export default async function BlogPostPage({params}:{params:Promise<{slug:string
           {related.map(item => (
             <article className={styles.relatedCard} key={item.slug}>
               <Link href={`/blog/${item.slug}/`}>
-                <Image src={item.image} alt={item.imageAlt} width={640} height={480} sizes="(max-width: 720px) 88vw, 340px"/>
+                <Image src={item.image} alt={item.imageAlt} width={item.imageWidth} height={item.imageHeight} sizes="(max-width: 720px) 88vw, 340px"/>
                 <span>{item.category}</span>
                 <h3>{item.title}</h3>
               </Link>

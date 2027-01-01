@@ -102,6 +102,7 @@ const links: Record<string, string> = {
   'Privater Fahrer München': '/limousine-mieten-munchen/',
   'Messe München': 'https://messe-muenchen.de/',
   'Allianz Arena': 'https://allianz-arena.com/en',
+  'Messe München Anreise': '/blog/messe-munchen-anreise/',
 };
 
 const glyphs: Record<string, ReactNode> = {

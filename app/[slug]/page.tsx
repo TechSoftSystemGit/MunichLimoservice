@@ -9,10 +9,10 @@ import BookingForm from '@/components/BookingForm';
 import FleetTabs from '@/components/FleetTabs';
 import documents from '@/lib/legal-documents.json';
 
-const extra:Record<string,{name:string;title:string;description:string}> = {
+const extra:Record<string,{name:string;title:string;description:string;seoTitle?:string}> = {
   fuhrpark:{name:'Fleet',title:'Der passende Rahmen für Ihre Reise.',description:'Fleet für Ihre Chauffeurfahrt: von Business Class bis Business Van. Entdecken Sie Planungsbeispiele und fragen Sie Ihre Wunschklasse bei Munich Limo Service an.'},
-  'ueber-uns':{name:'Über uns',title:'Persönlich unterwegs. Mit Munich Limo Service.',description:'Lernen Sie Munich Limo Service kennen: Chauffeur- und Transferanfragen mit persönlicher Abstimmung. Für Geschäftsreisen, private Wege und besondere Anlässe.'},
-  kontakt:{name:'Kontakt',title:'Kontakt. Ihre Fahrt beginnt hier.',description:'Kontaktieren Sie Munich Limo Service. Fragen Sie Ihren Chauffeurservice, Flughafentransfer oder eine individuelle Fahrt mit Ihren Reisedaten an.'},
+  'ueber-uns':{name:'Über uns',title:'Persönlich unterwegs. Mit Munich Limo Service.',seoTitle:'Über Munich Limo Service | Chauffeurservice in München',description:'Lernen Sie Munich Limo Service kennen: Chauffeur- und Transferanfragen mit persönlicher Abstimmung. Für Geschäftsreisen, private Wege und besondere Anlässe.'},
+  kontakt:{name:'Kontakt',title:'Kontakt. Ihre Fahrt beginnt hier.',seoTitle:'Kontakt & Fahrtanfrage | Chauffeurservice München',description:'Kontaktieren Sie Munich Limo Service. Fragen Sie Ihren Chauffeurservice, Flughafentransfer oder eine individuelle Fahrt mit Ihren Reisedaten an.'},
   impressum:{name:'Impressum',title:'Impressum',description:'Anbieterinformationen und Unternehmensangaben für Munich Limo Service.'},
   datenschutz:{name:'Datenschutz',title:'Datenschutzhinweise',description:'Informationen zur Verarbeitung personenbezogener Daten bei Munich Limo Service.'},
 };
@@ -24,7 +24,7 @@ export async function generateMetadata({params}:{params:Promise<{slug:string}>})
   const {slug}=await params;
   const e=extra[slug];
   if(!e)return {};
-  const m=createMetadata(`${e.name} | Munich Limo Service`,e.description,`/${slug}/`);
+  const m=createMetadata(e.seoTitle ?? `${e.name} | Munich Limo Service`,e.description,`/${slug}/`);
   if(['impressum','datenschutz'].includes(slug))m.robots={index:false,follow:true};
   return m;
 }
@@ -56,6 +56,11 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
         <h2>Aufmerksamkeit beginnt<br/><em>vor der Abfahrt.</em></h2>
         <div className="about-columns"><p>Munich Limo Service ist Ihr Ansprechpartner für Chauffeur- und Transferanfragen. Wir richten die Planung an Ihrem Anlass aus: an der Geschäftsreise, dem privaten Besuch oder einem besonderen Tag.</p><p>Unser Anspruch sind Zuverlässigkeit, Pünktlichkeit und Diskretion. Dazu gehören klare Absprachen zu Abholort und Zeit, ein passender Fahrzeugwunsch und ein persönlich abgestimmtes Angebot. Welche Leistungen Ihre Fahrt umfasst, wird vor der Buchung festgehalten.</p></div>
         <Link href="/chauffeurservice-stundenweise-munchen/" className="text-link">Chauffeurservice kennenlernen <Arrow diagonal/></Link>
+      </section>
+      <section className="section about-content" aria-labelledby="about-provider-title">
+        <p className="eyebrow">ANBIETER &amp; KONTAKT</p>
+        <h2 id="about-provider-title">Wer hinter <em>Munich Limo Service steht.</em></h2>
+        <div className="about-columns"><p>Anbieter ist die {business.legalName} mit Sitz in {business.locality} bei München. Der Serviceauftritt auf dieser Website läuft unter der Marke {business.name}. Die vollständigen Anbieterangaben stehen im <Link href="/impressum/">Impressum</Link>.</p><p>Sie erreichen uns telefonisch unter <a href={`tel:${business.phoneInternational}`}>{business.phoneDisplay}</a>, per E-Mail an <a href={`mailto:${business.email}`}>{business.email}</a> oder über das <Link href="/kontakt/#anfrage">Anfrageformular</Link>. Adresse, Verfügbarkeit und Preis bestätigen wir persönlich.</p></div>
       </section>
       <Process/>
       <CTA/>

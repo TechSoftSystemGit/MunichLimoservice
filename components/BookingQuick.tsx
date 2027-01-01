@@ -34,7 +34,7 @@ export default function BookingQuick({
         <div className="booking-quick-aside">
           <p>{lead}</p>
           <p className="booking-quick-help">
-            Lieber persönlich? <a href="/kontakt/#anfrage">Fahrt anfragen</a> oder{' '}
+            Lieber persönlich? <a href="/kontakt/#anfrage">Individuelles Angebot anfragen</a> oder{' '}
             <a href="/book-online/">alle Buchungsschritte ansehen</a>.
           </p>
         </div>

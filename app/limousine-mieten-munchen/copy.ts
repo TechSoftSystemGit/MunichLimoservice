@@ -38,7 +38,7 @@ export const copy = {
 
   heroIntro: [
     'Sie möchten eine Limousine in München mieten, die Komfort, Verlässlichkeit und erstklassigen Service verbindet? Munich Limo Service bietet Ihnen exklusive Fahrten mit professionellen Chauffeuren und einer hochwertigen Mercedes-Flotte – ob für ein Geschäftstreffen, einen privaten Anlass, einen Flughafentransfer oder eine Stadtrundfahrt.',
-    'Seit mehr als zehn Jahren begleiten wir Geschäftsreisende, Familien, Hochzeitspaare und internationale Gäste in München, Bayern und darüber hinaus. Unsere erfahrenen Chauffeure kennen die Stadt und sorgen für eine angenehme Reise – vom Flughafen München bis zum Marienplatz oder zu Ihrem Hotel.',
+    'Wir begleiten Geschäftsreisende, Familien, Hochzeitspaare und internationale Gäste in München, Bayern und darüber hinaus. Unsere Chauffeure kennen die Stadt und sorgen für eine angenehme Reise – vom Flughafen München bis zum Marienplatz oder zu Ihrem Hotel.',
   ],
 
   occasionIntro:
@@ -94,7 +94,7 @@ export const copy = {
   rentalIntro: [
     'Wenn Sie bei Munich Limo Service eine Limousine mieten, erhalten Sie mehr als nur ein hochwertiges Fahrzeug: Unser [[Limousinenservice München]] verbindet exklusiven Fahrkomfort mit persönlicher Betreuung und einem erfahrenen Chauffeur. Fahrzeug und Chauffeur werden gemeinsam bereitgestellt; Sie übernehmen nicht selbst das Steuer. Unser Standort in Ismaning ermöglicht eine gute Anbindung an München und den Flughafen.',
     'Ob Sie eine Fahrt durch Schwabing, Maxvorstadt und Bogenhausen planen oder einen wichtigen Termin über die A8 erreichen möchten – unsere Fahrer kennen die wichtigsten Straßen und Verkehrsverbindungen der Region. Auch bei längeren Fahrten und individuellen Reiseplänen unterstützen wir Sie gerne. Für einen flexiblen Tagesablauf mit mehreren Stopps eignet sich auch unser [[Chauffeurservice stundenweise München]].',
-    'Wir berücksichtigen Ihre gewünschte Abholzeit, Ihre Route und die passende Fahrzeugklasse. So können Sie Ihre Fahrt entspannt genießen, während wir uns um die Organisation und den Transport kümmern.',
+    'Wir berücksichtigen Ihre gewünschte Abholzeit, Ihre Route und die passende Fahrzeugklasse. So können Sie Ihre Fahrt entspannt genießen, während wir uns um die Organisation und den Transport kümmern. Was eine Fahrt mit Chauffeur kostet, erklärt unser Ratgeber [[Was kostet ein Limousinenservice in München?]].',
   ],
 
   rentalFacts: [
@@ -272,7 +272,7 @@ export const copy = {
     'Wenn Sie bei Munich Limo Service buchen, wissen Sie, welche Leistungen für Ihre Fahrt abgestimmt sind. Die folgenden Punkte gehören zum vereinbarten Rahmen. Flughafenspezifische Leistungen gelten für Abholungen am Flughafen und werden im Angebot bestätigt.',
 
   inclusionsGeneral: [
-    'Professioneller, lizenzierter Chauffeur',
+    'Professioneller Chauffeur',
     'Geeignetes, gepflegtes Mercedes-Fahrzeug',
     'Abholung und Route nach vorheriger Abstimmung',
     'Unterstützung mit dem Gepäck, soweit möglich',
@@ -314,7 +314,7 @@ export const copy = {
   ],
 
   bookingIntro:
-    'Sie verdienen eine Fahrt, die sich ruhig, sicher und gut organisiert anfühlt. Munich Limo Service bringt Erfahrung aus mehr als zehn Jahren, eine moderne Mercedes-Flotte und erfahrene Chauffeure mit. Jede Anfrage beginnt mit Ihren Angaben; wir prüfen die Verfügbarkeit und stimmen Fahrzeug, Route und Preis mit Ihnen ab.',
+    'Sie verdienen eine Fahrt, die sich ruhig, sicher und gut organisiert anfühlt. Munich Limo Service bringt eine Mercedes-Flotte und erfahrene Chauffeure mit. Jede Anfrage beginnt mit Ihren Angaben; wir prüfen die Verfügbarkeit und stimmen Fahrzeug, Route und Preis mit Ihnen ab.',
 
   bookingText:
     'Buchen Sie noch heute Ihre Limousine in München. Fordern Sie Ihr unverbindliches Angebot per E-Mail oder WhatsApp an und erleben Sie den Komfort eines persönlich abgestimmten Chauffeurservice. Eine Fahrt gilt erst nach unserer Bestätigung als gebucht.',

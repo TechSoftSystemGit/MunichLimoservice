@@ -3,27 +3,27 @@ export const copy = {
     "title": "Limousinenservice Flughafen München – Exklusiver Flughafentransfer",
     "body": [
       "Ein später Flug. Ein müder Körper. Ein Fahrer, der sich nicht auskennt. Fast jeder Reisende kennt diese Sorgen. Mit unserem Limousinenservice Flughafen München müssen Sie sich darüber keine Gedanken mehr machen. Munich Limo Service bringt Sie sicher, pünktlich und stilvoll zum Flughafen München (MUC).",
-      "Selbstverständlich holen wir Sie auch nach der Landung wieder ab. Seit mehr als zehn Jahren befördern wir Geschäftsleute, Familien, Hochzeitsgäste und VIPs durch München, Bayern und ganz Deutschland. Unser Standort befindet sich in Ismaning, nur wenige Minuten vom Flughafen entfernt."
+      "Selbstverständlich holen wir Sie auch nach der Landung wieder ab. Wir befördern Geschäftsleute, Familien, Hochzeitsgäste und internationale Gäste durch München, Bayern und ganz Deutschland. Unser Standort befindet sich in Ismaning, nur wenige Minuten vom Flughafen entfernt."
     ]
   },
   "intro": {
     "title": "Premium Limousinenservice für den Flughafen München",
     "body": [
-      "Ein zuverlässiger Limousinenservice Flughafen München macht Ihre Reise von Anfang an angenehmer. Ob Sie geschäftlich unterwegs sind, einen Familienurlaub planen oder einen wichtigen Termin wahrnehmen müssen – mit unserem professionellen Chauffeurservice erreichen Sie den Flughafen München (MUC) entspannt und pünktlich.",
-      "Unser Chauffeurservice Flughafen München bietet Ihnen komfortable Fahrzeuge, erfahrene Fahrer und eine persönliche Betreuung. Wir holen Sie direkt an Ihrer gewünschten Adresse, Ihrem Hotel oder Ihrem Büro ab und bringen Sie ohne unnötige Zwischenstopps zum Flughafen. Selbstverständlich stehen wir Ihnen auch für die Abholung nach Ihrer Landung zur Verfügung.",
-      "Dank unserer langjährigen Erfahrung und unseres Standorts in Ismaning kennen wir die wichtigsten Zufahrtswege rund um den Flughafen München. So können Sie sich auf eine angenehme Fahrt verlassen, während wir uns um die Organisation und den reibungslosen Ablauf kümmern."
+      "Ein zuverlässiger Flughafentransfer macht Ihre Reise von Anfang an angenehmer. Ob Sie geschäftlich unterwegs sind, einen Familienurlaub planen oder einen wichtigen Termin wahrnehmen müssen – mit unserem professionellen Chauffeurservice erreichen Sie den Flughafen München (MUC) entspannt und pünktlich.",
+      "Unser Chauffeurservice bietet Ihnen komfortable Fahrzeuge, erfahrene Fahrer und eine persönliche Betreuung. Wir holen Sie direkt an Ihrer gewünschten Adresse, Ihrem Hotel oder Ihrem Büro ab und bringen Sie ohne unnötige Zwischenstopps zum Flughafen. Selbstverständlich stehen wir Ihnen auch für die Abholung nach Ihrer Landung zur Verfügung.",
+      "Dank unseres Standorts in Ismaning kennen wir die wichtigsten Zufahrtswege rund um den Flughafen München. So können Sie sich auf eine angenehme Fahrt verlassen, während wir uns um die Organisation und den reibungslosen Ablauf kümmern."
     ]
   },
   "airportTransfer": {
     "title": "Flughafentransfer München Limousine",
     "body": [
-      "Unser Flughafentransfer München Limousine Service ist unkompliziert und zuverlässig. Sie teilen uns einfach Ihre Flugnummer mit. Wir verfolgen Ihren Flug in Echtzeit. Egal, ob Ihr Flug früher oder später landet, wir passen die Abholzeit automatisch für Sie an. Ihr Fahrer wartet bereits an der richtigen Stelle auf Sie. Kein Stress. Kein langes Suchen. Keine unangenehmen Überraschungen."
+      "Unser Flughafentransfer München Limousine Service ist unkompliziert und zuverlässig. Sie nennen uns Ihre Flugnummer. Wir bemühen uns, die Ankunft anhand öffentlich verfügbarer Fluginformationen zu verfolgen, und richten die Abholzeit an der tatsächlichen Landung aus. Der Treffpunkt steht in der Buchungsbestätigung. Am Flughafen München sind 60 Minuten Wartezeit ab der Landung enthalten; danach berechnen wir je angefangene 15 Minuten 25,00 Euro."
     ]
   },
   "executive": {
     "title": "Executive Chauffeur München für Geschäftsreisende",
     "body": [
-      "Geschäftsreisende haben oft wenig Zeit und viel Stress. Ein Executive Chauffeur München gibt Ihnen ruhige Zeit, um sich auf Ihr nächstes Meeting vorzubereiten. Unsere Fahrzeuge, wie die Mercedes-Benz E-Klasse oder S-Klasse, verfügen über WLAN, einen ruhigen Bereich und genügend Platz zum Arbeiten. Viele unserer Kunden fahren direkt in das Münchner Geschäftsviertel, nach Werksviertel München oder zu Meetings im ICM."
+      "Geschäftsreisende haben oft wenig Zeit und viel Stress. Ein Executive Chauffeur München gibt Ihnen ruhige Zeit, um sich auf Ihr nächstes Meeting vorzubereiten. Für Ihre Fahrt fragen Sie die Mercedes-Benz E-Klasse oder S-Klasse an. Teilen Sie uns mit, welche Ausstattung Ihnen für die Arbeit unterwegs wichtig ist; wir bestätigen die verfügbare Ausstattung im Angebot. Viele unserer Kunden fahren direkt in das Münchner Geschäftsviertel, nach Werksviertel München oder zu Meetings im ICM."
     ]
   },
   "reliable": {
@@ -41,7 +41,7 @@ export const copy = {
   "chauffeurs": {
     "title": "Professionelle Chauffeure",
     "body": [
-      "Jeder Fahrer ist gepflegt gekleidet, kennt sich in der Gegend bestens aus und spricht mehr als eine Sprache. Einige unserer Fahrer haben bereits Mitglieder von Königshäusern aus dem Nahen Osten, Abgeordnete des Europäischen Parlaments sowie Mitglieder von Quintessentially chauffiert."
+      "Jeder Fahrer ist gepflegt gekleidet und kennt sich in der Gegend aus. Teilen Sie uns bei der Anfrage mit, falls Sie einen Fahrer mit bestimmten Sprachkenntnissen benötigen."
     ]
   },
   "availability": {
@@ -51,15 +51,15 @@ export const copy = {
     ]
   },
   "tracking": {
-    "title": "Flugüberwachung in Echtzeit",
+    "title": "Beobachtung der Ankunft",
     "body": [
-      "Wir überprüfen jeden Flug in Echtzeit. Eine Verspätung oder eine vorzeitige Landung hat keinerlei Auswirkungen auf unseren Service."
+      "Mit Ihrer Flugnummer bemühen wir uns, die Ankunft zu verfolgen, und richten die Abholung an der tatsächlichen Landezeit aus. Bei Annullierung, Umbuchung oder Umleitung informieren Sie uns bitte unverzüglich; eine Abholung an einem Ausweichflughafen ist nur nach Bestätigung möglich. Die Einzelheiten zu Wartezeit und Flugänderungen stehen in unseren AGB."
     ]
   },
   "prices": {
-    "title": "Festpreise ohne versteckte Kosten",
+    "title": "Festpreis nach Bestätigung",
     "body": [
-      "Sie kennen den Preis, bevor die Fahrt beginnt. Keine Überraschungen. Keine zusätzlichen Gebühren später."
+      "Sie erhalten den Preis vor der Fahrt schriftlich. Er gilt für die in der Buchungsbestätigung genannten Fahrten und Leistungen. Zusätzliche Stopps, Routenänderungen, Mauten und zusätzliche Wartezeit werden nach unseren AGB gesondert berechnet."
     ]
   },
   "journey": {
@@ -105,14 +105,14 @@ export const copy = {
   "booking": {
     "title": "Buchen Sie Ihren Limousinenservice Flughafen München noch heute",
     "body": [
-      "Sie verdienen eine Fahrt ohne Stress, ohne Wartezeiten und ohne versteckte Kosten. Munich Limo Service steht seit mehr als 10 Jahren für Sicherheit, Pünktlichkeit und echten Komfort. Benötigen Sie unseren Limousinenservice München für alltägliche Fahrten? Oder einen speziellen Limousinenservice Flughafen München für Ihre nächste Reise? Wir sind für Sie da, Tag und Nacht.",
+      "Sie verdienen eine Fahrt ohne Stress, ohne Wartezeiten und ohne versteckte Kosten. Munich Limo Service steht für Pünktlichkeit, Diskretion und Komfort. Benötigen Sie unseren Limousinenservice für alltägliche Fahrten? Oder einen speziellen Transfer für Ihre nächste Reise? Wir sind für Sie da, Tag und Nacht.",
       "Rufen Sie uns an unter +49 89 37049601, schreiben Sie uns eine E-Mail an info@munichlimoservice.com oder buchen Sie ganz einfach über WhatsApp oder unser Kontaktformular. Buchen Sie jetzt Ihre Fahrt und erleben Sie selbst, wie unkompliziert ein Flughafentransfer sein kann."
     ]
   }
 };
 
 export const trustHighlights = [
-  "Über 10 Jahre Erfahrung",
+  "Persönlich abgestimmte Fahrten",
   "Professionelle Chauffeure",
   "Flughafentransfer rund um die Uhr"
 ];
@@ -129,15 +129,23 @@ export const faq: [string, string][] = [
   ],
   [
     "Was passiert, wenn mein Flug Verspätung hat?",
-    "Wir prüfen Ihren Flug die ganze Zeit. Wenn Ihr Flug zu spät oder zu früh landet, ändern wir Ihre Abholzeit. Ihr Fahrer wartet trotzdem auf Sie. Sie warten nie allein."
+    "Nennen Sie uns Ihre Flugnummer. Dann bemühen wir uns, die Ankunft anhand öffentlich verfügbarer Fluginformationen zu verfolgen, und richten die Abholzeit an der tatsächlichen Landung aus. Bei einer richtigen Flugnummer beginnt die enthaltene Wartezeit mit der Landung und beträgt 60 Minuten. Bei einer falschen oder fehlenden Flugnummer beginnt sie mit der bestätigten Abholzeit. Danach berechnen wir je angefangene 15 Minuten 25,00 Euro. Bei Annullierung, Umbuchung oder Umleitung informieren Sie uns bitte unverzüglich; eine Abholung an einem Ausweichflughafen ist nur nach Bestätigung möglich."
+  ],
+  [
+    "Wie lange ist die Wartezeit am Flughafen enthalten?",
+    "Bei einer Flughafenabholung sind 60 Minuten Wartezeit ab der Landung enthalten, wenn Sie eine richtige Flugnummer angegeben haben. Ohne Flugnummer beginnt die Wartezeit mit der bestätigten Abholzeit. Für jede weitere angefangene 15 Minuten berechnen wir 25,00 Euro. Eine unbegrenzte Wartezeit ist nicht vereinbart."
+  ],
+  [
+    "Entstehen bei Zwischenstopps zusätzliche Kosten?",
+    "Bitte nennen Sie alle Zwischenstopps bei der Anfrage. Je nach Route und Dauer können zusätzliche Kosten entstehen. Maut- und Straßenkosten aufgrund einer Routenänderung oder eines Zwischenstopps werden gesondert berechnet."
   ],
   [
     "Wie viel kostet ein Limousinenservice Flughafen München?",
-    "Wir sagen Ihnen den Preis, bevor die Fahrt beginnt. Es gibt keine versteckten Kosten. Sie zahlen später nicht mehr, auch nicht bei Stau."
+    "Der Preis richtet sich nach Strecke, Fahrzeugklasse, Termin und Leistungsumfang. Sie erhalten ihn vor der Fahrt schriftlich, zusammen mit den enthaltenen Leistungen. Ein bestätigter Festpreis gilt für die in der Buchungsbestätigung genannten Fahrten."
   ],
   [
     "Welches Fahrzeug soll ich für meinen Flughafentransfer wählen?",
-    "Das hängt davon ab, wie viele Personen mitfahren. Die Mercedes E-Class oder S-Class eignet sich gut für 1 bis 3 Personen mit 2 Koffern. Die Mercedes V-Class eignet sich gut für größere Gruppen. Sie bietet Platz für bis zu 7 Personen mit 7 Koffern."
+    "Das hängt von Fahrzeugklasse, Sitzkonfiguration und Gepäck ab. Die Mercedes E-Klasse und S-Klasse eignen sich für kleinere Gruppen, die V-Klasse für größere Gruppen. Nennen Sie uns Personen- und Gepäckzahl; wir schlagen eine passende Klasse vor und bestätigen die Kapazität im Angebot."
   ],
   [
     "Kann ich einen Limousinenservice Flughafen München kurzfristig buchen?",

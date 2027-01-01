@@ -6,7 +6,7 @@ export const copy = {
     'Ob Sie einen Termin auf dem Münchner Messegelände wahrnehmen oder einen Geschäftspartner im Münchner Geschäftsviertel treffen – wir bringen Sie zu Ihrem Ziel.',
   ],
   experience: [
-    'Wenn ein Flug oder ein wichtiger Termin ansteht, ist eine gut geplante Fahrt besonders wertvoll. Unser VIP Chauffeurservice München berücksichtigt Ihren Zeitplan und die aktuelle Verkehrslage. Ihr Chauffeur kennt München und stimmt die Route auf Ihre Fahrt ab.',
+    'Wenn ein Flug oder ein wichtiger Termin ansteht, ist eine gut geplante Fahrt besonders wertvoll. Unser Service berücksichtigt Ihren Zeitplan und die aktuelle Verkehrslage. Ihr Chauffeur kennt München und stimmt die Route auf Ihre Fahrt ab.',
     'Im Fahrzeug haben Sie Ruhe, um Ihre E-Mails zu lesen, sich auf ein Meeting vorzubereiten oder sich zurückzulehnen. So können Sie sich vor dem nächsten Termin auf das Wesentliche konzentrieren.',
   ],
   executive: [
@@ -30,10 +30,10 @@ export const copy = {
   partner: 'Wenn Sie einen privaten Chauffeur für Ihre Geschäftsreise suchen, finden Sie passende Optionen unter [[Privater Fahrer München]]. Sie erreichen uns über das Anfrageformular, telefonisch, per E-Mail oder WhatsApp. Fragen Sie Flughafenfahrten und Geschäftstermine möglichst früh an. Kurzfristige Fahrten sind möglich, wenn ein Fahrzeug frei ist.',
   tailored: [
     'Für eine ruhige Einzelfahrt eignet sich eine Business-Limousine, für ein ganzes Team ein geräumiger Van. Ob Ihr Team zum Oktoberfest München oder zu einer Firmenveranstaltung fährt: Wir richten die Planung an Ihrem Zeitplan, Ihren Gästen und Ihrem Budget aus.',
-    'Nennen Sie uns für eine Roadshow die Reihenfolge Ihrer Termine, die Adressen und die geplanten Zeitfenster. Für mehrere Stopps können Sie den [[Chauffeurservice stundenweise München]] anfragen. Für eine direkte Fahrt genügt die gewünschte Abhol- und Zieladresse. Bei einer Gruppenfahrt oder einem Firmenevent hilft uns die Personenzahl, den Fahrzeugbedarf einzuschätzen.',
+    'Nennen Sie uns für eine Roadshow die Reihenfolge Ihrer Termine, die Adressen und die geplanten Zeitfenster. Für mehrere Stopps können Sie den [[Chauffeurservice stundenweise München]] anfragen. Für eine direkte Fahrt genügt die gewünschte Abhol- und Zieladresse. Bei einer Gruppenfahrt oder einem Firmenevent hilft uns die Personenzahl, den Fahrzeugbedarf einzuschätzen. Wie Sie mehrere Termine an einem Tag planen, erklärt unser Ratgeber [[Fahrservice für mehrere Termine]].',
   ],
   local: [
-    'Mit unserem VIP Chauffeurservice München fahren Sie direkt zu Ihrem Ziel. Unsere Chauffeure kennen Maxvorstadt, Schwabing, Bogenhausen, Neuhausen, Sendling, Haidhausen, Lehel und Giesing. Auch Freising, Garching, Dachau, Augsburg, Ingolstadt, Rosenheim und Regensburg fahren wir an.',
+    'Mit unserem Chauffeurservice fahren Sie direkt zu Ihrem Ziel. Unsere Chauffeure kennen Maxvorstadt, Schwabing, Bogenhausen, Neuhausen, Sendling, Haidhausen, Lehel und Giesing. Auch Freising, Garching, Dachau, Augsburg, Ingolstadt, Rosenheim und Regensburg fahren wir an.',
     'Längere Fahrten führen etwa nach Berchtesgaden, Bad Reichenhall und zum Chiemsee. Für eine Fahrt über die A8 nach Österreich können Sie unseren [[Limousinenservice München Salzburg]] anfragen.',
   ],
   fleet: 'Nach einem langen Arbeitstag macht die passende Fahrzeugklasse einen Unterschied. Wenn Sie für Ihre Geschäftsreise ein Fahrzeug mit Chauffeur suchen, finden Sie weitere Optionen unter [[Limousine mieten München]].',

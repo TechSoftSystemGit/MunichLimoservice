@@ -1,0 +1,134 @@
+{
+  "home-mobile": {
+    "performance": 98,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 2405,
+    "cls": 0,
+    "tbtMs": 45,
+    "fcpMs": 1014,
+    "siMs": 2137
+  },
+  "home-desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 568,
+    "cls": 0,
+    "tbtMs": 0,
+    "fcpMs": 281,
+    "siMs": 281
+  },
+  "airport-mobile": {
+    "performance": 98,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 2424,
+    "cls": 0,
+    "tbtMs": 18,
+    "fcpMs": 1009,
+    "siMs": 1009
+  },
+  "airport-desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 557,
+    "cls": 0,
+    "tbtMs": 0,
+    "fcpMs": 267,
+    "siMs": 267
+  },
+  "fleet-mobile": {
+    "performance": 99,
+    "accessibility": 97,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 2184,
+    "cls": 0,
+    "tbtMs": 12,
+    "fcpMs": 814,
+    "siMs": 814
+  },
+  "fleet-desktop": {
+    "performance": 100,
+    "accessibility": 97,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 503,
+    "cls": 0,
+    "tbtMs": 0,
+    "fcpMs": 222,
+    "siMs": 314
+  },
+  "blog-post-mobile": {
+    "performance": 98,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 2337,
+    "cls": 0,
+    "tbtMs": 72,
+    "fcpMs": 1065,
+    "siMs": 1065
+  },
+  "blog-post-desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 584,
+    "cls": 0,
+    "tbtMs": 0,
+    "fcpMs": 278,
+    "siMs": 278
+  },
+  "booking-mobile": {
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 2044,
+    "cls": 0,
+    "tbtMs": 30,
+    "fcpMs": 800,
+    "siMs": 800
+  },
+  "booking-desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 479,
+    "cls": 0,
+    "tbtMs": 0,
+    "fcpMs": 221,
+    "siMs": 221
+  },
+  "contact-mobile": {
+    "performance": 98,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 2202,
+    "cls": 0,
+    "tbtMs": 115,
+    "fcpMs": 934,
+    "siMs": 934
+  },
+  "contact-desktop": {
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcpMs": 503,
+    "cls": 0,
+    "tbtMs": 0,
+    "fcpMs": 226,
+    "siMs": 226
+  }
+}

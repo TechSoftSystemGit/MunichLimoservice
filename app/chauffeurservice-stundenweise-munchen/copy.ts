@@ -5,14 +5,14 @@ export const copy = {
   intro: [
     'Sie wählen selbst, wie viele Stunden Sie brauchen. Ein freundlicher Fahrer bleibt während des vereinbarten Zeitraums bei Ihnen. Sie müssen sich keine Sorgen um Parkplätze oder Verkehr machen. Den Preis für die abgestimmte Fahrt kennen Sie vor Fahrtbeginn.',
     'Vielleicht sind Sie gerade am Flughafen München gelandet. Oder Sie haben einen Termin im Munich Business District. Vielleicht möchten Sie auch ein paar Stunden am Marienplatz oder im Englischen Garten verbringen. Unser stundenweiser Fahrservice richtet sich nach Ihrem Tag – nicht umgekehrt.',
-    'Munich Limo Service ist seit mehr als zehn Jahren im Münchner Chauffeurservice tätig. Wir begleiten Geschäftsleute, Familien und internationale Gäste in München und Bayern. Ein verspätetes Taxi kann Pläne durcheinanderbringen; in einer fremden Stadt selbst zu fahren ist oft stressig. Deshalb halten wir die Organisation einfach: Sie nennen uns Ihren Zeitplan, wir stimmen Fahrt und Fahrzeug mit Ihnen ab. Ihre Zeit ist wichtig. Sie sollten sich während Ihrer Fahrt gut aufgehoben fühlen.',
+    'Munich Limo Service ist im Münchner Chauffeurservice tätig. Wir begleiten Geschäftsleute, Familien und internationale Gäste in München und Bayern. Ein verspätetes Taxi kann Pläne durcheinanderbringen; in einer fremden Stadt selbst zu fahren ist oft stressig. Deshalb halten wir die Organisation einfach: Sie nennen uns Ihren Zeitplan, wir stimmen Fahrt und Fahrzeug mit Ihnen ab. Ihre Zeit ist wichtig. Sie sollten sich während Ihrer Fahrt gut aufgehoben fühlen.',
   ],
 
   planningIntro:
     'Jeder Tag ist anders. Jeder Termin braucht etwas anderes. Manchmal brauchen Sie einen Fahrer für ein wichtiges Meeting, manchmal für einen ruhigen Tag in der Stadt. Manchmal kommen Sie spät am Flughafen an und brauchen sofort ein Auto. Deshalb bieten wir keine Lösung von der Stange, sondern mehrere Services, die sich flexibel an Ihren Alltag anpassen. Ob Sie für einige Stunden oder einen ganzen Tag planen, spielt keine Rolle. Wir haben für jeden Fall den passenden Service. Sie wählen, was zu Ihnen passt. Wir kümmern uns um den Rest.',
 
   furtherIntro:
-    'Menschen entscheiden sich für unseren [[Chauffeurservice München]], weil wir echte Probleme lösen. Niemand wartet gerne in einer Taxischlange. Niemand möchte den Fahrpreis raten. Und niemand möchte mit einem Fahrer unterwegs sein, der den Weg nicht kennt. Wir nehmen Ihnen diese Sorgen ab. Sie erhalten geschulte Fahrer, klar kalkulierte Preise auf Anfrage sowie Fahrzeuge, die gepflegt und einsatzbereit sind.',
+    'Menschen entscheiden sich für unseren [[Chauffeurservice München]], weil wir echte Probleme lösen. Niemand wartet gerne in einer Taxischlange. Niemand möchte den Fahrpreis raten. Und niemand möchte mit einem Fahrer unterwegs sein, der den Weg nicht kennt. Wir nehmen Ihnen diese Sorgen ab. Sie erhalten geschulte Fahrer, klar kalkulierte Preise auf Anfrage sowie Fahrzeuge, die gepflegt und einsatzbereit sind. Ob sich für Ihren Tag eher eine Einzelfahrt oder eine Stundenbuchung eignet, erklärt unser Ratgeber [[Chauffeur Stundenbuchung]].',
 
   executive:
     'Geschäftsreisen laufen schnell ab. In einem Moment sind Sie auf der [[Messe München]]. Im nächsten Moment müssen Sie zum ICM – International Congress Center Munich. Oder Sie haben einen Termin in der Nähe des Werksviertels. Unser [[Executive Chauffeur München]] bringt Sie zu Ihren Terminen in der Stadt. Dieser Service ist ideal für vielbeschäftigte Messetage wie BAU Munich, EXPO REAL oder ISPO Munich. Er eignet sich auch für Hotelaufenthalte im Hotel Bayerischer Hof oder im The Charles Hotel Munich. Sie steigen aus dem Auto. Wir übernehmen das Fahren. Sie gehen ruhig und vorbereitet in Ihren nächsten Termin.',
@@ -86,7 +86,7 @@ export const copy = {
     },
     {
       title: 'Professionelle Chauffeure',
-      text: 'Jeder Fahrer besitzt eine Lizenz und eine gute Ausbildung. Unsere Chauffeure kleiden sich angemessen. Viele sprechen mehr als eine Sprache, was Gästen aus anderen Ländern hilft.',
+      text: 'Unsere Chauffeure kleiden sich angemessen und stimmen den Ablauf persönlich mit Ihnen ab. Teilen Sie uns bei der Anfrage mit, falls Sie einen Fahrer mit bestimmten Sprachkenntnissen benötigen.',
     },
     {
       title: 'Klar kalkulierte Preise',
@@ -107,7 +107,7 @@ export const copy = {
   ],
 
   loyalty:
-    'Viele Gäste nutzen unseren stundenweisen Service regelmäßig und über Jahre. Das freut uns – und ist Ansporn, die Abstimmung bei jeder Anfrage neu sorgfältig zu übernehmen. Ob derselbe Fahrer und dasselbe Fahrzeug verfügbar sind, bestätigen wir jeweils im Angebot.',
+    'Wir stimmen die Abstimmung bei jeder Anfrage sorgfältig ab. Ob derselbe Fahrer und dasselbe Fahrzeug verfügbar sind, bestätigen wir jeweils im Angebot.',
 
   fleetIntro:
     'Für Ihren Tag stehen drei Fahrzeugklassen zur Auswahl. Welche Klasse zu Route, Personen- und Gepäckzahl passt, stimmen wir mit Ihnen ab. Die Fahrzeuge werden gepflegt und klimatisiert bereitgestellt. Weitere Fahrzeugoptionen finden Sie unter [[Limousine mieten München]].',
@@ -143,8 +143,8 @@ export const copy = {
     'Viele Kunden buchen unseren privaten Fahrer München regelmäßig. Wenn Ihnen ein vertrauter Fahrer und ein bekanntes Fahrzeug wichtig sind, teilen Sie uns das bei der Anfrage mit. Wir bemühen uns, Ihren Wunsch zu berücksichtigen; die Verfügbarkeit bestätigen wir im Angebot. Regelmäßige Fahrten zwischen Münchner Hauptbahnhof, Bahnhof München-Pasing und Städten wie Rosenheim oder Augsburg stimmen wir auf Ihren Ablauf ab.',
 
   booking: [
-    'Sie verdienen eine Fahrt, die Ihre Zeit, Ihr Budget und Ihren Komfort respektiert. Munich Limo Service hat seinen Sitz in Ismaning. Seit vielen Jahren arbeiten wir daran, Menschen vertrauenswürdige Fahrten in München und Bayern anzubieten. Vielleicht brauchen Sie eine schnelle Stadtfahrt, einen Executive Chauffeur München für einen ganzen Arbeitstag oder einen Chauffeurservice München für einen besonderen Anlass. Unser Team ist bereit zu helfen.',
-    'Rufen Sie uns an unter +49 1577 7779110. Schreiben Sie uns eine E-Mail an info@munichlimoservice.com. Oder senden Sie uns eine Nachricht über WhatsApp, um die Verfügbarkeit zu prüfen. Buchen Sie noch heute Ihren stundenweisen Chauffeur. Genießen Sie eine komfortable Fahrt in München und Bayern.',
+    'Sie verdienen eine Fahrt, die Ihre Zeit, Ihr Budget und Ihren Komfort respektiert. Munich Limo Service hat seinen Sitz in Ismaning. Wir arbeiten daran, Menschen vertrauenswürdige Fahrten in München und Bayern anzubieten. Vielleicht brauchen Sie eine schnelle Stadtfahrt, einen Executive Chauffeur München für einen ganzen Arbeitstag oder einen Chauffeurservice München für einen besonderen Anlass. Unser Team ist bereit zu helfen.',
+    'Rufen Sie uns an unter +49 89 37049601. Schreiben Sie uns eine E-Mail an info@munichlimoservice.com. Oder senden Sie uns eine Nachricht über WhatsApp, um die Verfügbarkeit zu prüfen. Buchen Sie noch heute Ihren stundenweisen Chauffeur. Genießen Sie eine komfortable Fahrt in München und Bayern.',
   ],
 } as const;
 

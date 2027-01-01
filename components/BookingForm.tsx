@@ -48,12 +48,14 @@ export default function BookingForm({
   const [sending, setSending] = useState(false);
   const [service, setService] = useState<string>(initialService);
   const [vehicleClass, setVehicleClass] = useState('');
+  const [extrasOpen, setExtrasOpen] = useState(false);
   const [state, setState] = useState<SubmitState>({status: 'idle'});
 
   useEffect(() => {
     const requested = new URLSearchParams(window.location.search).get('klasse');
     if (requested && (fleetOptions as readonly string[]).includes(requested)) {
       setVehicleClass(requested);
+      setExtrasOpen(true);
     }
   }, []);
 
@@ -122,6 +124,13 @@ export default function BookingForm({
     window.open(whatsappHref, '_blank', 'noopener,noreferrer');
   }
 
+  function openExtrasForInvalidField(field: HTMLInputElement) {
+    if (!extrasOpen) {
+      setExtrasOpen(true);
+      requestAnimationFrame(() => field.focus());
+    }
+  }
+
   const errorText =
     state.status === 'error'
       ? state.code === 'validation'
@@ -136,6 +145,7 @@ export default function BookingForm({
       ref={formRef}
       className="booking-form"
       onSubmit={submit}
+      aria-busy={sending}
       onChange={() => {
         if (sending) return;
         if (state.status !== 'idle') setState({status: 'idle'});
@@ -145,119 +155,174 @@ export default function BookingForm({
     >
       <div className="form-head">
         <div>
-          <p className="eyebrow">IHRE REISEDETAILS</p>
+          <p className="eyebrow">INDIVIDUELLES ANGEBOT</p>
           <h2>
-            Fahrt <em>anfragen.</em>
+            Anfrage <em>vorbereiten.</em>
           </h2>
         </div>
-        <span>Unverbindliche Anfrage</span>
+        <span>Unverbindliches Angebot</span>
       </div>
 
       {vehicleClass && (
         <div className="selected-class">
-          Gewünschte Fleet: <strong>{vehicleClass}</strong>
+          Gewünschte Fahrzeugklasse: <strong>{vehicleClass}</strong>
         </div>
       )}
 
-      <fieldset className="form-grid booking-fields" disabled={sending}>
-        <label>
-          Fleet
-          <select
-            name="Fleet"
-            value={vehicleClass}
-            onChange={e => setVehicleClass(e.target.value)}
-          >
-            <option value="">Keine Präferenz</option>
-            {fleetOptions.map(name => (
-              <option key={name} value={name}>{name}</option>
-            ))}
-          </select>
-        </label>
-        <label>
-          Service
-          <select
-            name="Service"
-            value={service}
-            onChange={e => setService(e.target.value)}
-          >
-            {options.map(o => (
-              <option key={o} value={o}>{o}</option>
-            ))}
-          </select>
-        </label>
-        <label>
-          Abholort
-          <input
-            name="Abholort"
-            placeholder="Adresse, Hotel oder Flughafen"
-            required
-            maxLength={300}
-          />
-        </label>
-        <label>
-          Ziel
-          <input
-            name="Ziel"
-            placeholder="Wohin möchten Sie fahren?"
-            required={service !== 'Stundenbuchung'}
-            maxLength={300}
-          />
-        </label>
-        <label>
-          Datum
-          <input
-            name="Datum"
-            type="date"
-            required
-            min={new Date().toLocaleDateString('en-CA')}
-          />
-        </label>
-        <label>
-          Uhrzeit
-          <input name="Uhrzeit" type="time" required />
-        </label>
-        <label>
-          Personen
-          <input name="Personen" type="number" min="1" max="200" defaultValue="1" required />
-        </label>
-        <label>
-          Gepäckstücke
-          <input name="Gepäckstücke" type="number" min="0" max="200" defaultValue="0" required />
-        </label>
-        {service === 'Flughafentransfer' && (
+      <fieldset className="booking-fields" disabled={sending}>
+        <p className="form-step-label" id="booking-step-1">
+          Schritt 1 · Ihre Fahrt
+        </p>
+        <div className="form-grid" role="group" aria-labelledby="booking-step-1">
           <label>
-            Flugnummer
-            <input name="Flugnummer" placeholder="z. B. LH 192" maxLength={30} />
+            Service
+            <select
+              name="Service"
+              value={service}
+              onChange={e => setService(e.target.value)}
+            >
+              {options.map(o => (
+                <option key={o} value={o}>{o}</option>
+              ))}
+            </select>
           </label>
-        )}
-        {service === 'Stundenbuchung' && (
           <label>
-            Gewünschte Stunden
-            <input name="Stunden" type="number" min="1" max="72" required />
+            Abholort
+            <input
+              name="Abholort"
+              placeholder="Adresse, Hotel oder Flughafen"
+              autoComplete="off"
+              required
+              maxLength={300}
+            />
           </label>
-        )}
-        <label>
-          Ihr Name
-          <input name="Name" autoComplete="name" required maxLength={150} />
-        </label>
-        <label>
-          Telefon
-          <input name="Telefon" type="tel" autoComplete="tel" required maxLength={50} />
-        </label>
-        <label>
-          E-Mail
-          <input name="E-Mail" type="email" autoComplete="email" required maxLength={200} />
-        </label>
-        <label className="wide">
-          Ihre Nachricht <span>(optional)</span>
-          <textarea
-            name="Nachricht"
-            placeholder="Weitere Stopps, Fahrzeugwunsch oder besondere Anforderungen"
-            rows={3}
-            maxLength={2000}
-          />
-        </label>
+          <label>
+            Ziel
+            <input
+              name="Ziel"
+              placeholder={service === 'Stundenbuchung' ? 'Optional bei Stundenbuchung' : 'Wohin möchten Sie fahren?'}
+              autoComplete="off"
+              required={service !== 'Stundenbuchung'}
+              maxLength={300}
+            />
+          </label>
+          <label>
+            Datum
+            <input
+              name="Datum"
+              type="date"
+              required
+              min={new Date().toLocaleDateString('en-CA')}
+            />
+          </label>
+          <label>
+            Uhrzeit
+            <input name="Uhrzeit" type="time" required />
+          </label>
+          {service === 'Flughafentransfer' && (
+            <label>
+              Flugnummer
+              <input name="Flugnummer" placeholder="z. B. LH 192" autoComplete="off" maxLength={30} />
+            </label>
+          )}
+          {service === 'Stundenbuchung' && (
+            <label>
+              Gewünschte Stunden
+              <input name="Stunden" type="number" inputMode="numeric" min="1" max="72" required />
+            </label>
+          )}
+          <label>
+            Ihr Name
+            <input name="Name" autoComplete="name" required maxLength={150} />
+          </label>
+          <label>
+            Telefon
+            <input name="Telefon" type="tel" autoComplete="tel" required maxLength={50} />
+          </label>
+          <label className="wide">
+            E-Mail
+            <input name="E-Mail" type="email" autoComplete="email" required maxLength={200} />
+          </label>
+        </div>
       </fieldset>
+
+      <div className="form-extra">
+        <button
+          type="button"
+          className="form-extra-toggle"
+          aria-expanded={extrasOpen}
+          aria-controls="booking-extras"
+          onClick={() => setExtrasOpen(open => !open)}
+        >
+          <span>
+            Weitere Angaben
+            <small>Fahrzeugklasse, Personen, Gepäck und Nachricht · optional</small>
+          </span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"/>
+          </svg>
+        </button>
+        <fieldset
+          className="booking-fields form-extra-panel"
+          id="booking-extras"
+          hidden={!extrasOpen}
+          disabled={sending}
+        >
+          <p className="form-step-label" id="booking-step-2">
+            Schritt 2 · Weitere Angaben
+          </p>
+          <div className="form-grid" role="group" aria-labelledby="booking-step-2">
+            <label className="wide">
+              Fahrzeugklasse
+              <select
+                name="Fleet"
+                value={vehicleClass}
+                onChange={e => setVehicleClass(e.target.value)}
+              >
+                <option value="">Keine Präferenz</option>
+                {fleetOptions.map(name => (
+                  <option key={name} value={name}>{name}</option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Personen
+              <input
+                name="Personen"
+                type="number"
+                inputMode="numeric"
+                min="1"
+                max="200"
+                defaultValue="1"
+                required
+                onInvalid={event => openExtrasForInvalidField(event.currentTarget)}
+              />
+            </label>
+            <label>
+              Gepäckstücke
+              <input
+                name="Gepäckstücke"
+                type="number"
+                inputMode="numeric"
+                min="0"
+                max="200"
+                defaultValue="0"
+                required
+                onInvalid={event => openExtrasForInvalidField(event.currentTarget)}
+              />
+            </label>
+            <label className="wide">
+              Ihre Nachricht <span>(optional)</span>
+              <textarea
+                name="Nachricht"
+                placeholder="Weitere Stopps, Fahrzeugwunsch oder besondere Anforderungen"
+                rows={3}
+                maxLength={2000}
+              />
+            </label>
+          </div>
+        </fieldset>
+      </div>
 
       <label className="honeypot" aria-hidden="true">
         Website
@@ -275,8 +340,8 @@ export default function BookingForm({
 
       <div className="form-bottom">
         <p>
-          Senden Sie Ihre Anfrage direkt per E-Mail an Munich Limo Service oder öffnen Sie Ihre
-          Angaben direkt in WhatsApp.
+          Ihre Anfrage ist unverbindlich. Wir bestätigen Verfügbarkeit und Preis persönlich – per
+          E-Mail oder auf Wunsch direkt über WhatsApp.
         </p>
         <div className="form-actions">
           <button className="button button-brass" type="submit" disabled={sending}>

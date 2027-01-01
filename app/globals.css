@@ -1186,3 +1186,61 @@ main .section.booking-quick { padding-block:32px; }
   .header .logo svg { width:21px; height:30px; }
   .header-actions { gap:5px; }
 }
+
+/* Phase 3: UX, conversion hierarchy and progressive enquiry form */
+.home .booking-editorial .eyebrow { color:#c9d5c1; }
+.hero-special { margin:16px 0 0; font-size:11px; line-height:1.5; }
+.hero-special a { color:#174b44; text-decoration:underline; text-underline-offset:3px; }
+.hero-special a:hover { color:#0f332e; }
+.cta-special { margin:22px 0 0; display:flex; justify-content:center; }
+.home .intro { background:var(--soft); }
+.home .service-directory-wrap { margin-top:clamp(26px, 3.4vw, 44px); padding-top:26px; border-top:1px solid var(--border); }
+.home .service-directory-wrap .eyebrow { margin-bottom:12px; }
+.home .trust-benefits { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(16px, 2vw, 28px); margin-top:clamp(26px, 3vw, 40px); }
+.home .trust-benefits>div { display:flex; gap:16px; border-top:1px solid #d7dfd0; padding-top:20px; }
+.home .trust-benefits>div>span { font-size:10px; color:#63765a; padding-top:3px; }
+.home .trust-benefits h3 { font-size:16px; margin:0 0 8px; font-weight:600; letter-spacing:-.2px; }
+.home .trust-benefits p { font-size:12.5px; line-height:1.65; color:var(--muted); margin:0; }
+.form-step-label { margin:0 0 14px; font-size:10px; font-weight:600; letter-spacing:1.4px; text-transform:uppercase; color:#52624d; }
+.booking-form .booking-fields + .form-extra { margin-top:24px; }
+.form-extra-toggle { display:flex; width:100%; align-items:center; justify-content:space-between; gap:16px; min-height:52px; padding:12px 16px; border:1px dashed #b6c4ac; border-radius:8px; background:#f7f9f4; color:#243a29; text-align:left; font-size:12px; font-weight:600; transition:background .2s ease,border-color .2s ease; }
+.form-extra-toggle:hover { background:#eef3e9; border-color:#8c9d80; }
+.form-extra-toggle small { display:block; margin-top:2px; font-size:10.5px; font-weight:400; color:#5b6a55; }
+.form-extra-toggle svg { transform-origin:center; transition:transform .2s ease; }
+.form-extra-toggle[aria-expanded="true"] svg { transform:rotate(180deg); }
+.form-extra-panel { margin-top:16px; padding:18px; border:1px solid #d6dfcf; border-radius:10px; background:#fafbf8; }
+.form-extra-panel .form-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 20px; }
+.booking-embed-fallback { position:absolute; inset:0; z-index:3; max-width:none; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; background:#fff; }
+.booking-embed-fallback p { max-width:62ch; }
+@media(max-width:960px) {
+  .home .trust-benefits { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:700px) {
+  .form-extra-panel { padding:16px 14px; }
+}
+@media(max-width:560px) {
+  .form-extra-panel .form-grid { grid-template-columns:minmax(0,1fr); }
+  .home .trust-benefits { grid-template-columns:minmax(0,1fr); gap:16px; }
+  .cta-special .text-link { width:100%; justify-content:space-between; }
+}
+@media(max-width:400px) {
+  .form-extra-toggle { padding:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .form-extra-toggle svg { transition:none; }
+}
+
+/* Phase 3: keep the expanded primary CTA and long service names inside narrow layouts. */
+@media(max-width:560px) {
+  .form-grid label:has(select[name="Service"]) { grid-column:1 / -1; }
+}
+@media(min-width:701px) and (max-width:780px) {
+  .header-actions .header-booking svg { display:none; }
+  .header-actions .header-booking { padding-inline:14px; }
+}
+@media(min-width:1051px) and (max-width:1240px) {
+  .sticky-header-slot .header { gap:16px; padding-inline:4%; }
+  .sticky-header-slot .desktop-nav, .sticky-header-slot.is-scrolled .desktop-nav { gap:14px; font-size:10px; }
+  .header-actions .button { gap:10px; font-size:10px; padding-inline:12px; }
+  .sticky-header-slot.is-scrolled .header { padding-inline:20px; gap:14px; }
+}

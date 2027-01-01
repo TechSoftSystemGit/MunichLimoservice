@@ -1,7 +1,7 @@
-import type { NextConfig } from 'next';
-import { redirects } from './lib/redirects';
+import { redirects } from './lib/redirects.mjs';
 
-const config: NextConfig = {
+/** @type {import('next').NextConfig} */
+const config = {
   trailingSlash: true,
   poweredByHeader: false,
   experimental: { inlineCss: true },

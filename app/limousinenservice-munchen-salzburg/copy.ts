@@ -7,7 +7,7 @@ export const hero = {
 
 export const journey = {
   intro:
-    'Wir holen Sie zum vereinbarten Zeitpunkt ab. Danach können Sie sich in einem sauberen und komfortablen Fahrzeug entspannen, während sich Ihr Chauffeur um die Fahrt kümmert. Unser Team verfügt über mehr als zehn Jahre Erfahrung. Wir kennen die Straßen, den Verkehr und die kleinen Details, die eine Reise angenehm und stressfrei machen.',
+    'Wir holen Sie zum vereinbarten Zeitpunkt ab. Danach können Sie sich in einem sauberen und komfortablen Fahrzeug entspannen, während sich Ihr Chauffeur um die Fahrt kümmert. Wir kennen die Straßen, den Verkehr und die kleinen Details, die eine Reise angenehm und stressfrei machen.',
   stages: [
     {
       title: 'Abholung in München',
@@ -57,7 +57,7 @@ export const cities = {
 
 export const why = {
   intro:
-    'Menschen entscheiden sich für unseren Chauffeurservice München, weil wir echte Probleme lösen. Niemand wartet gerne in einer Taxischlange. Niemand möchte den Fahrpreis erraten. Und niemand möchte mit einem Fahrer unterwegs sein, der den Weg nicht kennt. Wir nehmen Ihnen diese Sorgen ab. Sie erhalten geschulte Fahrer, klare Preise auf Anfrage sowie Fahrzeuge, die sauber und einsatzbereit sind.',
+    'Gute Planung nimmt Reisenden viele Sorgen ab. Deshalb prüfen wir Ihre Flugzeiten, planen die Route entlang der A8 und halten Abholzeit sowie Zwischenstopps im Angebot fest. Sie erhalten geschulte Chauffeure und gepflegte Fahrzeuge, die vor der Fahrt kontrolliert werden.',
   homeLink:
     'Mehr über unseren [[Chauffeurservice München]] und die Art, wie wir Fahrten vorbereiten, finden Sie auf der Startseite.',
   benefits: [
@@ -74,7 +74,7 @@ export const why = {
     {
       title: 'Premium-Fahrzeuge & erfahrene Chauffeure',
       text:
-        'Jeder Fahrer ist ein ausgebildeter und lizenzierter Chauffeur. Sie tragen gepflegte Kleidung und bieten einen erstklassigen Service. Viele unserer Chauffeure sprechen mehr als eine Sprache, sodass sich Gäste aus anderen Ländern jederzeit wohlfühlen. Jedes Fahrzeug wird regelmäßig gereinigt und vor der Fahrt überprüft, damit Sie eine sichere und komfortable Reise genießen können.',
+        'Unsere Chauffeure kleiden sich gepflegt und stimmen den Service auf Ihre Reise ab. Teilen Sie uns bei der Anfrage mit, falls Sie einen Fahrer mit bestimmten Sprachkenntnissen benötigen. Jedes Fahrzeug wird vor der Fahrt überprüft, damit Sie eine komfortable Reise genießen können.',
     },
   ],
 };
@@ -106,7 +106,7 @@ export const solutions = {
       eyebrow: 'PRIVATSPHÄRE · DISKRETION',
       title: 'Executive Chauffeur München',
       paragraphs: [
-        'Für CEOs, Regierungsvertreter und andere besondere Gäste bietet unser Executive Chauffeur München Privatsphäre, pünktliche Abholung und eine stilvolle Fahrt in einem Premium-Fahrzeug. Wir haben bereits Besitzer von Privatjets, Mitglieder königlicher Familien aus dem Nahen Osten sowie Mitglieder des Europäischen Parlaments chauffiert. Jeder Gast erhält von uns den gleichen hohen Servicestandard.',
+        'Für CEOs, Regierungsvertreter und andere besondere Gäste bietet unser Executive Chauffeur München Privatsphäre, abgestimmte Abholung und eine stilvolle Fahrt in einem Premium-Fahrzeug. Jeder Gast erhält von uns den gleichen hohen Servicestandard.',
         'Mehr zum [[Executive Chauffeur München]].',
       ],
     },
@@ -159,7 +159,7 @@ export const advantages = {
   paragraphs: [
     'Ein zuverlässiger Limousinenservice bedeutet weniger Überraschungen. Sie erhalten eine feste Abholzeit. Ihr Chauffeur kennt die Strecke bereits. Sie fahren in einem komfortablen Fahrzeug, das für lange Fahrten gebaut wurde, wie die Mercedes-Benz E-Klasse, die Mercedes-Benz S-Klasse oder die geräumige Mercedes-Benz V-Klasse für Gruppen und Familien.',
     'Hochzeiten, Geschäftsreisen, Hoteltransfers und Stadtfahrten werden einfacher, wenn ein erfahrenes Team die gesamte Fahrt von Anfang bis Ende übernimmt.',
-    'Für private Wege fragen Sie bitte einen privaten Fahrer an. Die konkrete Fahrzeugwahl und der Ablauf werden im Angebot abgestimmt.',
+    'Für private Wege fragen Sie bitte einen privaten Fahrer an. Die konkrete Fahrzeugwahl und der Ablauf werden im Angebot abgestimmt. Was eine Fahrt mit Chauffeur kostet, erklärt unser Ratgeber [[Was kostet ein Limousinenservice in München?]].'
   ],
   tags: [
     'Feste Abholzeit',
@@ -196,18 +196,18 @@ export const airport = {
 };
 
 export const trust = {
-  statement: 'Unsere Kunden kommen immer wieder zu uns zurück.',
+  statement: 'Unser Anspruch: persönliche Betreuung bei jeder Fahrt.',
   text:
-    'Wir behandeln jede Fahrt mit derselben Sorgfalt – ganz gleich, ob sie kurz oder lang ist. Wir beantworten Anrufe schnell. Wir bestätigen Ihre Buchung klar und zuverlässig. Eine pünktliche Abholung ist unser Anspruch. Geschäftskunden vertrauen uns bei ihren Dienstreisen. Familien verlassen sich bei Flughafentransfers mit kleinen Kindern und viel Gepäck auf uns. Hochzeitsgäste vertrauen darauf, entspannt und pünktlich anzukommen.',
+    'Wir behandeln jede Fahrt mit derselben Sorgfalt – ganz gleich, ob sie kurz oder lang ist. Wir beantworten Anrufe schnell. Wir bestätigen Ihre Buchung klar und zuverlässig. Eine pünktliche Abholung ist unser Anspruch. Wir begleiten Geschäftskunden bei Dienstreisen, Familien bei Flughafentransfers mit kleinen Kindern und viel Gepäck sowie Hochzeitsgäste, die entspannt ankommen möchten.',
   text2:
-    'Dieses Vertrauen basiert auf mehr als zehn Jahren sorgfältiger Arbeit an unserem Standort in Ismaning bei München, Deutschland.',
+    'Grundlage ist sorgfältige Arbeit an unserem Standort in Ismaning bei München, Deutschland.',
   link:
     'Für Veranstaltungen fragen Sie unseren [[Event Chauffeur München]] an; für private Wege steht Ihnen der Service [[Privater Fahrer München]] zur Verfügung.',
   audiences: [
     ['Geschäftskunden', 'Dienstreisen, Messen und Termine mit klarem Zeitplan.'],
     ['Familien', 'Flughafentransfers mit Kindern und viel Gepäck.'],
     ['Hochzeitsgäste', 'Entspannt und pünktlich zum besonderen Anlass.'],
-    ['Stammkunden', 'Wiederkehrende Fahrten mit vertrauter Abstimmung.'],
+    ['Wiederkehrende Fahrten', 'Mehrere Termine mit abgestimmter Planung.'],
   ],
 };
 
@@ -218,7 +218,7 @@ export const booking = {
   note:
     'Im Formular ist der Service City-to-City vorausgewählt. Für eine Flughafenabholung wählen Sie dort Flughafentransfer.',
   disclaimer:
-    'Eine Anfrage ist keine bestätigte Buchung. Route, Fahrzeug, Preis und Konditionen halten wir im Angebot fest.',
+    'Eine Anfrage ist unverbindlich. Route, Fahrzeug, Preis und Konditionen stimmen wir im Angebot mit Ihnen ab.',
   final:
     'Die Buchung ist einfach. Schreiben Sie uns auf unserer Website. Rufen Sie uns an: {{phone}}. Schreiben Sie uns eine E-Mail: info@munichlimoservice.com. Oder schreiben Sie uns auf WhatsApp. Für Flughafenfahrten bitten wir um eine frühe Buchung. Für Geschäftsfahrten ebenfalls. Ist ein Fahrzeug frei, helfen wir auch spontan. Anfragen erreichen uns rund um die Uhr, sieben Tage die Woche. Die Verfügbarkeit bestätigen wir persönlich.',
   closing:

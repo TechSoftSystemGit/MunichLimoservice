@@ -49,6 +49,7 @@ const links: Record<string, string> = {
   'Limousine mieten München': origin + '/limousine-mieten-munchen/',
   'Messe München': 'https://messe-muenchen.de/',
   'Sehenswürdigkeiten in München': 'https://www.munich.travel/',
+  'Chauffeur Stundenbuchung': '/blog/chauffeur-stundenbuchung/',
 };
 
 const glyphs: Record<string, ReactNode> = {
